@@ -1,7 +1,7 @@
-export default function Domen() {
+export default function VDS() {
   return (
     <>
-    <h1 className="text-3xl font-bold">Domen</h1>
+    <h1 className="text-3xl font-bold">VDS</h1>
     </>
   );
 }
