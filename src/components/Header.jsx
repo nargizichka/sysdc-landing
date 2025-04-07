@@ -88,18 +88,20 @@ function Header() {
   ];
 
   return (
-    <Navbar className="sticky top-0 z-10 h-max max-w-full my-[50px] px-[80px] shadow-none">
+    <Navbar className="sticky top-0 z-10 h-max max-w-full my-[50px] p-4 lg:px-[80px] shadow-none">
       <div className="flex items-center justify-between text-blue-gray-900">
         <Link href="/">
-          <img className="h-[60px]" src="/project_logo.png" alt="" />
+          <img className="h-7 lg:h-[60px]" src="/project_logo.png" alt="" />
         </Link>
         <div className="mr-4 hidden lg:block">{navList}</div>
-        <div className="hidden flex-wrap items-center gap-2 lg:flex">
+        <div className="flex-wrap items-center gap-2 flex">
           <Menu open={openMenu} handler={setOpenMenu}>
             <MenuHandler>
-              <Button className="hidden hover:shadow-none lg:flex items-center w-[125px] h-[59px] rounded-full bg-transparent text-black font-semibold border-none shadow-none">
+              <Button className="text-sm p-0 lg:text-base hover:shadow-none flex items-center w-[60px] lg:w-[125px] h-[30px] lg:h-[59px] rounded-full bg-transparent text-black font-semibold border-none shadow-none">
                 <span>{countries.find(({ name }) => name === lang)?.name}</span>
-                <div className={`${openMenu ? "rotate-180" : ""} transition-all`}>
+                <div
+                  className={`${openMenu ? "rotate-180" : ""} transition-all`}
+                >
                   <svg
                     width="25"
                     height="24"
@@ -127,7 +129,7 @@ function Header() {
                 </div>
               </Button>
             </MenuHandler>
-            <MenuList className="hidden max-h-72 w-20 lg:block">
+            <MenuList className="max-h-72 w-20">
               {countries.map(({ name, flag }) => (
                 <MenuItem
                   key={name}
@@ -139,26 +141,65 @@ function Header() {
               ))}
             </MenuList>
           </Menu>
-          <Button className="hidden lg:inline-block w-[125px] h-[59px] rounded-full bg-custom-pink font-semibold border-none shadow-none">
+          <Button className="-order-1 lg:order-1 text-xs p-0 lg:text-base inline-block w-[60px] lg:w-[125px] h-[30px] lg:h-[59px]  rounded-full bg-custom-pink font-semibold border-none shadow-none">
             <span>Kirish</span>
           </Button>
-        </div>
-        <IconButton
-          variant="text"
-          className="lg:hidden"
-          onClick={() => setOpenNav(!openNav)}
+          <div className="flex lg:hidden items-center bg-white rounded-full">
+        <svg
+          width="25"
+          height="24"
+          viewBox="0 0 25 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          {openNav ? "close" : "open"}
-        </IconButton>
+          <g clip-path="url(#clip0_698_7571)">
+            <path
+              d="M11.9706 21C17.2173 21 21.4706 16.7467 21.4706 11.5C21.4706 6.25329 17.2173 2 11.9706 2C6.72388 2 2.47058 6.25329 2.47058 11.5C2.47058 16.7467 6.72388 21 11.9706 21Z"
+              stroke="#020F15"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M22.4706 22L20.4706 20"
+              stroke="#020F15"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </g>
+          <defs>
+            <clipPath id="clip0_698_7571">
+              <rect
+                width="24"
+                height="24"
+                fill="white"
+                transform="translate(0.470581)"
+              />
+            </clipPath>
+          </defs>
+        </svg>
       </div>
-      {/* <Collapse open={openNav}>
-        {navList}
-        <div className="flex w-full flex-nowrap items-center gap-x-4 lg:hidden">
-          <Button className="hidden lg:inline-block w-[125px] h-[59px] rounded-full bg-custom-pink font-semibold border-none shadow-none">
-            <span>Kirish</span>
-          </Button>
+          <IconButton
+            variant="text"
+            className="lg:hidden"
+            onClick={() => setOpenNav(!openNav)}
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M3 18V16H21V18H3ZM3 13V11H21V13H3ZM3 8V6H21V8H3Z"
+                fill="#282728"
+              />
+            </svg>
+          </IconButton>
         </div>
-      </Collapse> */}
+      </div>
     </Navbar>
   );
 }
