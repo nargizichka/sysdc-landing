@@ -4,8 +4,8 @@ import Image from "next/image";
 function HeroSection() {
   return (
     <div className="mb-6 lg:mb-8 lg:px-20 w-full bg-white">
-      <div className="relative flex flex-wrap items-center justify-center lg:justify-between lg:pl-[90px] lg:pr-[103px] lg:rounded-[40px] bg-transparent lg:bg-black text-white gap-y-6 gap-x-12 md:justify-between">
-        <div className="relative z-10 w-full lg:w-[545px]  flex flex-col items-center justify-center lg:items-start pt-[73px] pb-[90px] px-7  lg:px-0 lg:py-14">
+      <div className="relative flex items-center justify-center lg:justify-between lg:pl-[90px] lg:pr-[103px] lg:rounded-[40px] bg-transparent lg:bg-black text-white md:justify-between">
+        <div className="relative z-10 w-full lg:w-[545px] overflow-hidden flex flex-col items-center justify-center lg:items-start pt-[73px] pb-[90px] px-7  lg:px-0 lg:py-14">
           <Typography
             as="h1"
             className="font-bold lg:font-extrabold font-outfit text-3xl lg:text-6xl flex flex-col items-center lg:items-start gap-[10px]"
@@ -20,7 +20,7 @@ function HeroSection() {
             Tezlik, xavfsizlik va uzluksiz ish faoliyati bilan mukammal xizmatni
             tanlang!
           </Typography>
-          <div className="flex gap-[10px] mt-12 lg:mt-20">
+          <div className="flex flex-wrap gap-[10px] mt-12 lg:mt-20">
             <Button className="font-inter text-xs p-0 lg:text-xl capitalize inline-block w-[114px] lg:w-[160px] h-[44px] lg:h-[64px]  rounded-full bg-custom-pink font-semibold border-none shadow-none">
               <span>Bog'lanish</span>
             </Button>
