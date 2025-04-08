@@ -11,6 +11,7 @@ module.exports = withMT({
     extend: {
       colors: {
         "custom-pink": "#ee2f5e",
+        "milky-white": "#F5F6FA",
       },
       fontFamily: {
         inter: ['"Inter", sans-serif'],
