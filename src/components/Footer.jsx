@@ -72,17 +72,17 @@ function Footer() {
           <div className="w-full flex flex-col items-end lg:items-start gap-y-6 lg:gap-y-5">
             <Typography
               as="h1"
-              className="w-full lg:w-fit font-semibold text-xl lg:text-[30px] flex flex-col items-start"
+              className="w-full lg:w-fit font-semibold text-xl font-outfit lg:text-[30px] flex flex-col items-start"
             >
               <span>200K mijozlar bizga ishonishgan.</span>
               <span>Siz ham bizga qo'shiling!</span>
             </Typography>
-            <Button className="text-xs p-0 lg:text-base inline-block w-[86px] h-[44px]  lg:w-[125px] lg:h-[59px]  rounded-full bg-white text-black font-semibold border-none shadow-none">
+            <Button className="text-xs p-0 font-inter lg:text-base inline-block w-[86px] h-[44px]  lg:w-[125px] lg:h-[59px]  rounded-full bg-white text-black font-semibold border-none shadow-none">
               <span>Kirish</span>
             </Button>
           </div>
         </div>
-        <ul className="flex flex-col flex-wrap items-start gap-[14px] lg:gap-y-4 gap-x-8">
+        <ul className="flex flex-col flex-wrap items-start gap-[14px] lg:gap-y-4 gap-x-8 font-outfit">
           {links.map((link) => (
             <li key={link.name}>
               <Link

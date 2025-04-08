@@ -12,6 +12,10 @@ module.exports = withMT({
       colors: {
         "custom-pink": "#ee2f5e",
       },
+      fontFamily: {
+        inter: ['"Inter", sans-serif'],
+        outfit: ['"Outfit", sans-serif'],
+      },
     },
   },
   plugins: [],

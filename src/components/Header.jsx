@@ -88,7 +88,7 @@ function Header() {
   ];
 
   return (
-    <Navbar className="sticky top-0 z-10 h-max max-w-full my-[50px] p-4 lg:px-[80px] shadow-none">
+    <Navbar className="sticky top-0 z-20 h-max max-w-full lg:my-[50px] p-4 lg:px-[80px] shadow-none border-none font-inter">
       <div className="flex items-center justify-between text-blue-gray-900">
         <Link href="/">
           <img className="h-7 lg:h-[60px]" src="/project_logo.png" alt="" />
