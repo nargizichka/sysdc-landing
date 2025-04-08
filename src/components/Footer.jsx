@@ -26,7 +26,7 @@ function Footer() {
   }, []);
 
   return (
-    <footer className="mt-[120px] mb-[90px] lg:px-20 w-full bg-white">
+    <footer className="mt-[120px] lg:mb-[90px] lg:px-20 w-full bg-white">
       <div className="flex flex-col lg:flex-row flex-wrap lg:items-end justify-center px-6 py-8 lg:px-[60px] lg:py-[50px] rounded-[40px] bg-black text-white gap-y-6 gap-x-12 text-center md:justify-between">
         <div className="flex flex-col items-start gap-y-6 lg:gap-y-[50px]">
           <svg
@@ -94,7 +94,7 @@ function Footer() {
             </li>
           ))}
         </ul>
-        <ul className="mt-20 flex gap-8 lg:gap-[22px] justify-end">
+        <ul className="mt-[90px] flex gap-8 lg:gap-[22px] justify-end">
           <Typography
             as="a"
             href="#"
@@ -128,8 +128,8 @@ function Footer() {
             className="font-semibold text-[30px] flex flex-col items-start"
           >
             <svg
-              width={isMobile ? "30" : "36"}
-              height={isMobile ? "30" : "36"}
+              width={isMobile ? "24" : "36"}
+              height={isMobile ? "24" : "36"}
               viewBox="0 0 36 36"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
@@ -161,8 +161,8 @@ function Footer() {
             className="font-semibold text-[30px] flex flex-col items-start"
           >
             <svg
-              width={isMobile ? "30" : "36"}
-              height={isMobile ? "30" : "36"}
+              width={isMobile ? "24" : "36"}
+              height={isMobile ? "24" : "36"}
               viewBox="0 0 36 36"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
@@ -179,8 +179,8 @@ function Footer() {
             className="font-semibold text-[30px] flex flex-col items-start"
           >
             <svg
-              width={isMobile ? "30" : "36"}
-              height={isMobile ? "30" : "36"}
+              width={isMobile ? "24" : "36"}
+              height={isMobile ? "24" : "36"}
               viewBox="0 0 36 36"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
