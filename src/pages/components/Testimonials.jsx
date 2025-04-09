@@ -148,7 +148,7 @@ function Testimonials() {
               spaceBetween: 30,
             },
           }}
-          className="h-[296px]"
+          className="h-[296px] touch-pan-y"
         >
           {constants.map((item, index) => (
             <SwiperSlide key={index} className="h-full">

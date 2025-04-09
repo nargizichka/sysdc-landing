@@ -60,10 +60,10 @@ function News() {
   }, []);
 
   return (
-    <div className="w-full p-6 lg:px-20 mt-7">
+    <div className="w-full lg:px-20 mt-7">
       <Typography
         variant="h1"
-        className="font-semibold text-2xl lg:text-[50px] mb-[40px] font-outfit"
+        className="font-semibold px-6 text-2xl lg:text-[50px] mb-[40px] font-outfit"
       >
         Yangiliklar
       </Typography>
@@ -89,12 +89,12 @@ function News() {
               spaceBetween: 30,
             },
           }}
-          className=""
+          className="touch-pan-y"
         >
           {constants.map((item, index) => (
             <SwiperSlide
               key={index}
-              className="flex flex-col items-center h-full relative"
+              className="flex flex-col items-center h-full"
             >
                 {card(item)}
             </SwiperSlide>
