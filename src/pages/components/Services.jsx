@@ -109,7 +109,7 @@ function Services() {
           <li className="flex flex-col items-center">
             <Card
               shadow={false}
-              className="relative grid h-[375px] lg:h-[600px] w-full max-w-[522px] items-end justify-center overflow-hidden"
+              className="relative grid h-[375px] lg:h-[600px] w-full lg:max-w-[522px] items-end justify-center overflow-hidden"
             >
               <CardHeader
                 floated={false}
@@ -143,11 +143,9 @@ function Services() {
           </li>
           <ul className="flex flex-col items-center gap-5">
             <div className="flex gap-5">
-              <Card className="lg:max-w-[414px] min-h-[138px]  shadow-none bg-milky-white">
-                <CardBody className="h-full text-black p-6 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7">
-                    {arrov("#020F15")}
-                  </div>
+              <Card className="lg:max-w-[414px] min-h-[138px]  shadow-none bg-custom-pink">
+                <CardBody className="h-full text-white p-6 flex flex-col justify-end lg:p-[40px] relative">
+                  <div className="absolute right-7 top-7">{arrov("white")}</div>
                   <Typography
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
@@ -156,7 +154,7 @@ function Services() {
                   </Typography>
                   <Typography
                     variant="p"
-                    className="text-xs lg:text-xl font-outfit"
+                    className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
                     Resurslarni to'liq boshqarish imkonini beruvchi virtual
                     serverlar. Kuchli texnik infratuzilmamiz bilan qulaylik va
@@ -206,28 +204,48 @@ function Services() {
           </ul>
         </ul>
         <ul className="flex justify-center gap-5 flex-col lg:flex-row">
-          <li className="flex flex-col items-center">
-            <Card className="max-w-[414px] h-full shadow-none bg-milky-white">
+          <li className="flex items-center gap-5">
+            <Card className="max-w-[414px] flex-1 h-full shadow-none bg-milky-white">
               <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
                 <div className="absolute right-7 top-7">{arrov("#020F15")}</div>
                 <Typography
                   variant="h1"
-                  className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                  className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
                 >
                   SSL <br /> sertifikati
                 </Typography>
                 <Typography
                   variant="p"
-                  className="text-xs lg:text-xl font-outfit"
+                  className="text-xs lg:text-xl font-outfit line-clamp-2"
                 >
                   Saytingiz xavfsizligini oshiring va foydalanuvchilaringiz
                   ishonchini qozoning.
                 </Typography>
               </CardBody>
             </Card>
+            {isMobile && (
+              <Card className="flex-1 h-full shadow-none bg-black">
+                <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
+                  <div className="absolute right-7 top-7">{arrov("white")}</div>
+                  <Typography
+                    variant="h1"
+                    className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                  >
+                    Qo'llab <br /> quvvatlash
+                  </Typography>
+                  <Typography
+                    variant="p"
+                    className="text-xs lg:text-xl font-outfit line-clamp-2"
+                  >
+                    24/7 texnik yordam! Biz sizning barcha muammolaringizni tez
+                    va sifatli hal qilishga tayyormiz.
+                  </Typography>
+                </CardBody>
+              </Card>
+            )}
           </li>
           <li className="flex flex-col items-center">
-            <Card className="max-w-[414px] h-full shadow-none bg-milky-white">
+            <Card className="lg:max-w-[414px] h-full shadow-none bg-milky-white">
               <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
                 <div className="absolute right-7 top-7">{arrov("#020F15")}</div>
                 <Typography
@@ -247,26 +265,28 @@ function Services() {
               </CardBody>
             </Card>
           </li>
-          <li className="flex flex-col items-center">
-            <Card className="max-w-[414px] h-full shadow-none bg-black">
-              <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
-                <div className="absolute right-7 top-7">{arrov("white")}</div>
-                <Typography
-                  variant="h1"
-                  className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
-                >
-                  Qo'llab quvvatlash
-                </Typography>
-                <Typography
-                  variant="p"
-                  className="text-xs lg:text-xl font-outfit"
-                >
-                  24/7 texnik yordam! Biz sizning barcha muammolaringizni tez va
-                  sifatli hal qilishga tayyormiz.
-                </Typography>
-              </CardBody>
-            </Card>
-          </li>
+          {!isMobile && (
+            <li className="flex flex-col items-center">
+              <Card className="max-w-[414px] h-full shadow-none bg-black">
+                <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
+                  <div className="absolute right-7 top-7">{arrov("white")}</div>
+                  <Typography
+                    variant="h1"
+                    className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
+                  >
+                    Qo'llab quvvatlash
+                  </Typography>
+                  <Typography
+                    variant="p"
+                    className="text-xs lg:text-xl font-outfit"
+                  >
+                    24/7 texnik yordam! Biz sizning barcha muammolaringizni tez
+                    va sifatli hal qilishga tayyormiz.
+                  </Typography>
+                </CardBody>
+              </Card>
+            </li>
+          )}
         </ul>
       </div>
     </div>
