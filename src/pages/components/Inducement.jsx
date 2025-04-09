@@ -98,10 +98,10 @@ function Inducement() {
       >
         Nega aynan biz?
       </Typography>
-      <ul className="flex flex-wrap 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
+      <ul className="flex 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
         {constants.map((item, index) => (
           <li key={index} className="flex flex-col items-center">
-            <Card className="max-w-[414px] h-[269px] shadow-none bg-milky-white">
+            <Card className="w-full lg:max-w-[414px] h-[269px] shadow-none bg-milky-white">
               <CardBody className="text-black p-6 lg:p-[30px]">
                 {item.cardPhoto()}
                 <Typography
@@ -110,7 +110,7 @@ function Inducement() {
                 >
                   {item.title}
                 </Typography>
-                <Typography variant="p" className="text-lg font-outfit">
+                <Typography variant="p" className="text-lg font-outfit line-clamp-3">
                   {item.description}
                 </Typography>
               </CardBody>

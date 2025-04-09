@@ -50,7 +50,7 @@ function News() {
 
   useEffect(() => {
     const handleResize = () => {
-      setIsMobile(window.innerWidth < 960);
+      setIsMobile(window.innerWidth < 1320);
     };
 
     handleResize();
@@ -78,6 +78,16 @@ function News() {
           autoplay={{
             delay: 0,
             disableOnInteraction: false,
+          }}
+          breakpoints={{
+            640: {
+              slidesPerView: 2,
+              spaceBetween: 20,
+            },
+            960: {
+              slidesPerView: 3,
+              spaceBetween: 30,
+            },
           }}
           className=""
         >

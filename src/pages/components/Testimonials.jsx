@@ -127,28 +127,35 @@ function Testimonials() {
         Nega aynan biz?
       </Typography>
       {isMobile ? (
-          <Swiper
-            modules={[Autoplay]}
-            spaceBetween={12}
-            slidesPerView={1.5}
-            centeredSlides={true}
-            loop={true}
-            speed={4000}
-            autoplay={{
-              delay: 0,
-              disableOnInteraction: false,
-            }}
-            className="h-[296px]"
-          >
-            {constants.map((item, index) => (
-              <SwiperSlide
-                key={index}
-                className="flex flex-col items-center h-full relative"
-              >
-                {card(item)}
-              </SwiperSlide>
-            ))}
-          </Swiper>
+        <Swiper
+          modules={[Autoplay]}
+          spaceBetween={12}
+          slidesPerView={1.5}
+          centeredSlides={true}
+          loop={true}
+          speed={4000}
+          autoplay={{
+            delay: 0,
+            disableOnInteraction: false,
+          }}
+          breakpoints={{
+            640: {
+              slidesPerView: 2,
+              spaceBetween: 20,
+            },
+            960: {
+              slidesPerView: 3,
+              spaceBetween: 30,
+            },
+          }}
+          className="h-[296px]"
+        >
+          {constants.map((item, index) => (
+            <SwiperSlide key={index} className="h-full">
+              {card(item)}
+            </SwiperSlide>
+          ))}
+        </Swiper>
       ) : (
         <ul className="flex flex-wrap md:flex-nowrap 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
           {constants.map(
