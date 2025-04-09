@@ -175,7 +175,7 @@ function Services() {
                   </Typography>
                   <Typography
                     variant="p"
-                    className="text-xs lg:text-xl font-outfit"
+                    className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
                     Saytingiz uchun qulay va tezkor xosting xizmatlari.
                   </Typography>
@@ -256,7 +256,7 @@ function Services() {
                 </Typography>
                 <Typography
                   variant="p"
-                  className="text-xs lg:text-xl font-outfit"
+                  className="text-xs lg:text-xl font-outfit line-clamp-4"
                 >
                   Mijozlaringizga tez va oson aloqa yo'llarini taqdim eting.
                   Bizning SMS xizmatlarimiz orqali xabarlaringizni istalgan
@@ -278,7 +278,7 @@ function Services() {
                   </Typography>
                   <Typography
                     variant="p"
-                    className="text-xs lg:text-xl font-outfit"
+                    className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
                     24/7 texnik yordam! Biz sizning barcha muammolaringizni tez
                     va sifatli hal qilishga tayyormiz.

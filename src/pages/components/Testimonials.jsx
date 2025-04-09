@@ -127,11 +127,10 @@ function Testimonials() {
         Nega aynan biz?
       </Typography>
       {isMobile ? (
-        <div className="overflow-hidden w-full">
           <Swiper
             modules={[Autoplay]}
             spaceBetween={12}
-            slidesPerView={3.2}
+            slidesPerView={1.5}
             centeredSlides={true}
             loop={true}
             speed={4000}
@@ -139,23 +138,19 @@ function Testimonials() {
               delay: 0,
               disableOnInteraction: false,
             }}
-            allowTouchMove={false}
-            className="h-[296px] w-[200%]"
+            className="h-[296px]"
           >
             {constants.map((item, index) => (
               <SwiperSlide
                 key={index}
-                className="flex flex-col items-center h-full relative -left-[4%]"
+                className="flex flex-col items-center h-full relative"
               >
-                <div className="relative left-1/3 h-full">
-                  {card(item, isMobile)}
-                </div>
+                {card(item)}
               </SwiperSlide>
             ))}
           </Swiper>
-        </div>
       ) : (
-        <ul className="flex flex-wrap 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
+        <ul className="flex flex-wrap md:flex-nowrap 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
           {constants.map(
             (item, index) =>
               index != 3 && (
