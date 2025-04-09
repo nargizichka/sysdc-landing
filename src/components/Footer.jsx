@@ -99,7 +99,7 @@ function Footer() {
             </li>
           ))}
         </ul>
-        <div className="flex flex-col lg:justify-between items-end gap-y-6">
+        <div className="flex flex-col lg:justify-between gap-y-6">
           <ul className="flex flex-1 flex-col items-start gap-[14px] lg:gap-y-4 gap-x-8 font-outfit">
             {linksEnd.map((link) => (
               <li key={link.name}>

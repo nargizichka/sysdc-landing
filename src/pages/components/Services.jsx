@@ -1,0 +1,276 @@
+import {
+  Button,
+  Card,
+  CardBody,
+  CardHeader,
+  Typography,
+} from "@material-tailwind/react";
+import { useEffect, useState } from "react";
+
+function Services() {
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setIsMobile(window.innerWidth < 960);
+    };
+
+    handleResize();
+    window.addEventListener("resize", handleResize);
+
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  const arrov = (color) => {
+    return isMobile ? (
+      <svg
+        width="30"
+        height="30"
+        viewBox="0 0 30 30"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g clip-path="url(#clip0_715_193)">
+          <rect
+            width="30"
+            height="30"
+            rx="15"
+            fill="#BCBCBC"
+            fill-opacity="0.4"
+          />
+          <path
+            d="M20.0085 17.245L20.0085 10.0914L12.855 10.0914"
+            stroke={color}
+            stroke-width="1.5"
+            stroke-miterlimit="10"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M9.99115 20.1088L19.9083 10.1917"
+            stroke={color}
+            stroke-width="1.5"
+            stroke-miterlimit="10"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+        <defs>
+          <clipPath id="clip0_715_193">
+            <rect width="30" height="30" rx="15" fill="white" />
+          </clipPath>
+        </defs>
+      </svg>
+    ) : (
+      <svg
+        width="60"
+        height="60"
+        viewBox="0 0 60 60"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <rect
+          width="60"
+          height="60"
+          rx="30"
+          fill="#BCBCBC"
+          fill-opacity="0.4"
+        />
+        <path
+          d="M26.355 21.4859L38.5161 21.4859L38.5161 33.6469"
+          stroke={color}
+          strokeWidth="1.5"
+          strokeMiterlimit="10"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M21.4866 38.5154L38.3458 21.6562"
+          stroke={color}
+          strokeWidth="1.5"
+          strokeMiterlimit="10"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  };
+
+  return (
+    <div className="w-full p-6 lg:px-20 mt-7">
+      <Typography
+        variant="h1"
+        className="font-semibold text-2xl lg:text-[50px] mb-[40px] font-outfit"
+      >
+        Bizning xizmatlarimiz
+      </Typography>
+      <div className="flex flex-wrap 2xl:flex-nowrap flex-col justify-center gap-5">
+        <ul className="flex justify-center gap-5 flex-col xl:flex-row">
+          <li className="flex flex-col items-center">
+            <Card
+              shadow={false}
+              className="relative grid h-[375px] lg:h-[600px] w-full max-w-[522px] items-end justify-center overflow-hidden"
+            >
+              <CardHeader
+                floated={false}
+                shadow={false}
+                color="transparent"
+                className="absolute inset-0 m-0 h-full w-full rounded-none bg-[url('/serverBackground.jpeg')] bg-cover bg-center"
+              >
+                <div className="to-bg-black-10 absolute inset-0 h-full w-full bg-[#020F15]/20" />
+              </CardHeader>
+
+              <CardBody className="relative p-6 md:py-14 md:px-12">
+                <Button className="font-inter text-xs mb-9 lg:text-xl capitalize inline-block w-[114px] lg:w-[133px] h-[44px] lg:h-[60px]  rounded-full bg-white text-black font-semibold border-none shadow-none">
+                  <span>Ko'proq</span>
+                </Button>
+                <Typography
+                  variant="h2"
+                  className="mb-4 text-white text-2xl text-[40px]"
+                >
+                  Server
+                </Typography>
+                <Typography
+                  variant="p"
+                  color="white"
+                  className=" text-sm lg:text-xl font-extralight leading-[1.5]"
+                >
+                  Bizning serverlarimiz Germaniya, Rossiya va boshqa yirik
+                  davlatlarning ishonchli ma'lumot markazlarida joylashgan.
+                </Typography>
+              </CardBody>
+            </Card>
+          </li>
+          <ul className="flex flex-col items-center gap-5">
+            <div className="flex gap-5">
+              <Card className="lg:max-w-[414px] min-h-[138px]  shadow-none bg-milky-white">
+                <CardBody className="h-full text-black p-6 flex flex-col justify-end lg:p-[40px] relative">
+                  <div className="absolute right-7 top-7">
+                    {arrov("#020F15")}
+                  </div>
+                  <Typography
+                    variant="h1"
+                    className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                  >
+                    VPS/VDS
+                  </Typography>
+                  <Typography
+                    variant="p"
+                    className="text-xs lg:text-xl font-outfit"
+                  >
+                    Resurslarni to'liq boshqarish imkonini beruvchi virtual
+                    serverlar. Kuchli texnik infratuzilmamiz bilan qulaylik va
+                    barqarorlikni ta'minlaymiz.
+                  </Typography>
+                </CardBody>
+              </Card>
+              <Card className="max-w-[305px] min-w-[134px] max-h-[290px] shadow-none bg-milky-white">
+                <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
+                  <div className="absolute right-7 top-7">
+                    {arrov("#020F15")}
+                  </div>
+                  <Typography
+                    variant="h1"
+                    className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                  >
+                    Hosting
+                  </Typography>
+                  <Typography
+                    variant="p"
+                    className="text-xs lg:text-xl font-outfit"
+                  >
+                    Saytingiz uchun qulay va tezkor xosting xizmatlari.
+                  </Typography>
+                </CardBody>
+              </Card>
+            </div>
+            <Card className="max-w-[738px] h-full shadow-none bg-milky-white">
+              <CardBody className="h-full text-black p-6 flex flex-col justify-end lg:p-[40px] relative">
+                <div className="absolute right-7 top-7">{arrov("#020F15")}</div>
+                <Typography
+                  variant="h1"
+                  className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                >
+                  Domen
+                </Typography>
+                <Typography
+                  variant="p"
+                  className="text-xs lg:text-xl font-outfit"
+                >
+                  Brendingiz uchun eng mos va esda qolarli domenni tanlashga
+                  yordam beramiz. Sizga kerakli domenni tez va qulay tarzda
+                  ro'yxatdan o'tkazing!
+                </Typography>
+              </CardBody>
+            </Card>
+          </ul>
+        </ul>
+        <ul className="flex justify-center gap-5 flex-col lg:flex-row">
+          <li className="flex flex-col items-center">
+            <Card className="max-w-[414px] h-full shadow-none bg-milky-white">
+              <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
+                <div className="absolute right-7 top-7">{arrov("#020F15")}</div>
+                <Typography
+                  variant="h1"
+                  className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                >
+                  SSL <br /> sertifikati
+                </Typography>
+                <Typography
+                  variant="p"
+                  className="text-xs lg:text-xl font-outfit"
+                >
+                  Saytingiz xavfsizligini oshiring va foydalanuvchilaringiz
+                  ishonchini qozoning.
+                </Typography>
+              </CardBody>
+            </Card>
+          </li>
+          <li className="flex flex-col items-center">
+            <Card className="max-w-[414px] h-full shadow-none bg-milky-white">
+              <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
+                <div className="absolute right-7 top-7">{arrov("#020F15")}</div>
+                <Typography
+                  variant="h1"
+                  className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                >
+                  SMS
+                </Typography>
+                <Typography
+                  variant="p"
+                  className="text-xs lg:text-xl font-outfit"
+                >
+                  Mijozlaringizga tez va oson aloqa yo'llarini taqdim eting.
+                  Bizning SMS xizmatlarimiz orqali xabarlaringizni istalgan
+                  vaqtda va joyda yetkazing.
+                </Typography>
+              </CardBody>
+            </Card>
+          </li>
+          <li className="flex flex-col items-center">
+            <Card className="max-w-[414px] h-full shadow-none bg-black">
+              <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
+                <div className="absolute right-7 top-7">{arrov("white")}</div>
+                <Typography
+                  variant="h1"
+                  className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                >
+                  Qo'llab quvvatlash
+                </Typography>
+                <Typography
+                  variant="p"
+                  className="text-xs lg:text-xl font-outfit"
+                >
+                  24/7 texnik yordam! Biz sizning barcha muammolaringizni tez va
+                  sifatli hal qilishga tayyormiz.
+                </Typography>
+              </CardBody>
+            </Card>
+          </li>
+        </ul>
+      </div>
+    </div>
+  );
+}
+
+export default Services;
