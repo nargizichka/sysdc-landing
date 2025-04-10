@@ -30,29 +30,28 @@ function Services() {
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <g clip-path="url(#clip0_715_193)">
+        <g clipPath="url(#clip0_715_193)">
           <rect
             width="30"
             height="30"
             rx="15"
             fill="#BCBCBC"
-            fill-opacity="0.4"
+            fillOpacity="0.4"
           />
           <path
             d="M20.0085 17.245L20.0085 10.0914L12.855 10.0914"
             stroke={color}
-            stroke-width="1.5"
-            stroke-miterlimit="10"
-            stroke-linecap="round"
-            stroke-linejoin="round"
+            strokeWidth="1.5"
+            strokeMiterlimit="10"
+            strokeLinecap="round"
+            strokeLinejoin="round"
           />
           <path
             d="M9.99115 20.1088L19.9083 10.1917"
             stroke={color}
-            stroke-width="1.5"
-            stroke-miterlimit="10"
-            stroke-linecap="round"
-            stroke-linejoin="round"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
           />
         </g>
         <defs>
@@ -74,7 +73,7 @@ function Services() {
           height="60"
           rx="30"
           fill="#BCBCBC"
-          fill-opacity="0.4"
+          fillOpacity="0.4"
         />
         <path
           d="M26.355 21.4859L38.5161 21.4859L38.5161 33.6469"
@@ -109,7 +108,7 @@ function Services() {
           <li className="flex flex-col items-center">
             <Card
               shadow={false}
-              className="relative grid h-[375px] lg:h-[600px] w-full lg:max-w-[522px] items-end justify-center overflow-hidden"
+              className="relative grid h-[375px] lg:h-[600px] w-full xl:max-w-[522px] items-end justify-center overflow-hidden"
             >
               <CardHeader
                 floated={false}
@@ -131,7 +130,7 @@ function Services() {
                   Server
                 </Typography>
                 <Typography
-                  variant="p"
+                  variant="paragraph"
                   color="white"
                   className=" text-sm lg:text-xl font-extralight leading-[1.5]"
                 >
@@ -142,10 +141,10 @@ function Services() {
             </Card>
           </li>
           <ul className="flex flex-col items-center gap-5">
-            <div className="flex gap-5">
-              <Card className="lg:max-w-[414px] min-h-[138px]  shadow-none bg-custom-pink">
+            <div className="flex gap-5 w-full xl:w-fit">
+              <Card className="lg:max-w-[414px] xl:max-w-[738px]  2xl:max-w-[414px] min-h-[138px] xl:h-[290px]  shadow-none bg-custom-pink group">
                 <CardBody className="h-full text-white p-6 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7">{arrov("white")}</div>
+                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("white")}</div>
                   <Typography
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
@@ -153,7 +152,7 @@ function Services() {
                     VPS/VDS
                   </Typography>
                   <Typography
-                    variant="p"
+                    variant="paragraph"
                     className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
                     Resurslarni to'liq boshqarish imkonini beruvchi virtual
@@ -162,9 +161,9 @@ function Services() {
                   </Typography>
                 </CardBody>
               </Card>
-              <Card className="max-w-[305px] min-w-[134px] max-h-[290px] shadow-none bg-milky-white">
+              <Card className="xl:hidden 2xl:block 2xl:max-w-[305px] min-w-[134px] max-h-[290px] shadow-none bg-milky-white group">
                 <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7">
+                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
                     {arrov("#020F15")}
                   </div>
                   <Typography
@@ -174,7 +173,7 @@ function Services() {
                     Hosting
                   </Typography>
                   <Typography
-                    variant="p"
+                    variant="paragraph"
                     className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
                     Saytingiz uchun qulay va tezkor xosting xizmatlari.
@@ -182,9 +181,9 @@ function Services() {
                 </CardBody>
               </Card>
             </div>
-            <Card className="max-w-[738px] h-full shadow-none bg-milky-white">
+            <Card className="xl:max-w-[738px] h-full max-h-[290px] shadow-none bg-milky-white group">
               <CardBody className="h-full text-black p-6 flex flex-col justify-end lg:p-[40px] relative">
-                <div className="absolute right-7 top-7">{arrov("#020F15")}</div>
+                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("#020F15")}</div>
                 <Typography
                   variant="h1"
                   className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
@@ -192,7 +191,7 @@ function Services() {
                   Domen
                 </Typography>
                 <Typography
-                  variant="p"
+                  variant="paragraph"
                   className="text-xs lg:text-xl font-outfit"
                 >
                   Brendingiz uchun eng mos va esda qolarli domenni tanlashga
@@ -205,9 +204,9 @@ function Services() {
         </ul>
         <ul className="flex justify-center gap-5 flex-col lg:flex-row">
           <li className="flex items-center gap-5">
-            <Card className="max-w-[414px] flex-1 h-full shadow-none bg-milky-white">
+            <Card className="max-w-[414px] flex-1 h-full shadow-none bg-milky-white group">
               <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
-                <div className="absolute right-7 top-7">{arrov("#020F15")}</div>
+                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("#020F15")}</div>
                 <Typography
                   variant="h1"
                   className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
@@ -215,7 +214,7 @@ function Services() {
                   SSL <br /> sertifikati
                 </Typography>
                 <Typography
-                  variant="p"
+                  variant="paragraph"
                   className="text-xs lg:text-xl font-outfit line-clamp-2"
                 >
                   Saytingiz xavfsizligini oshiring va foydalanuvchilaringiz
@@ -224,9 +223,9 @@ function Services() {
               </CardBody>
             </Card>
             {isMobile && (
-              <Card className="flex-1 h-full shadow-none bg-black">
+              <Card className="flex-1 h-full shadow-none bg-black group">
                 <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7">{arrov("white")}</div>
+                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("white")}</div>
                   <Typography
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
@@ -234,7 +233,7 @@ function Services() {
                     Qo'llab <br /> quvvatlash
                   </Typography>
                   <Typography
-                    variant="p"
+                    variant="paragraph"
                     className="text-xs lg:text-xl font-outfit line-clamp-2"
                   >
                     24/7 texnik yordam! Biz sizning barcha muammolaringizni tez
@@ -245,9 +244,9 @@ function Services() {
             )}
           </li>
           <li className="flex flex-col items-center">
-            <Card className="lg:max-w-[414px] h-full shadow-none bg-milky-white">
+            <Card className="lg:max-w-[414px] h-full shadow-none bg-milky-white group">
               <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
-                <div className="absolute right-7 top-7">{arrov("#020F15")}</div>
+                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("#020F15")}</div>
                 <Typography
                   variant="h1"
                   className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
@@ -255,7 +254,7 @@ function Services() {
                   SMS
                 </Typography>
                 <Typography
-                  variant="p"
+                  variant="paragraph"
                   className="text-xs lg:text-xl font-outfit line-clamp-4"
                 >
                   Mijozlaringizga tez va oson aloqa yo'llarini taqdim eting.
@@ -267,9 +266,9 @@ function Services() {
           </li>
           {!isMobile && (
             <li className="flex flex-col items-center">
-              <Card className="max-w-[414px] h-full shadow-none bg-black">
+              <Card className="max-w-[414px] h-full shadow-none bg-black group">
                 <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7">{arrov("white")}</div>
+                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("white")}</div>
                   <Typography
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
@@ -277,7 +276,7 @@ function Services() {
                     Qo'llab quvvatlash
                   </Typography>
                   <Typography
-                    variant="p"
+                    variant="paragraph"
                     className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
                     24/7 texnik yordam! Biz sizning barcha muammolaringizni tez

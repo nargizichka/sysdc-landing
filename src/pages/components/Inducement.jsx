@@ -110,7 +110,7 @@ function Inducement() {
                 >
                   {item.title}
                 </Typography>
-                <Typography variant="p" className="text-lg font-outfit line-clamp-3">
+                <Typography variant="paragraph" className="text-lg font-outfit line-clamp-3">
                   {item.description}
                 </Typography>
               </CardBody>

@@ -176,7 +176,7 @@ function Clients() {
       >
         {constants.map((item, index) => (
           <SwiperSlide key={index} className="h-full ">
-            <div key={index}>{item()}</div>{" "}
+            <div key={index} className="scale-[60%] md:scale-100">{item()}</div>{" "}
           </SwiperSlide>
         ))}
       </Swiper>

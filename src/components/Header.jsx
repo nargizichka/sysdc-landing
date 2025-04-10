@@ -33,20 +33,20 @@ function Header() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <g clip-path="url(#clip0_698_7571)">
+          <g clipPath="url(#clip0_698_7571)">
             <path
               d="M11.9706 21C17.2173 21 21.4706 16.7467 21.4706 11.5C21.4706 6.25329 17.2173 2 11.9706 2C6.72388 2 2.47058 6.25329 2.47058 11.5C2.47058 16.7467 6.72388 21 11.9706 21Z"
               stroke="#020F15"
-              stroke-width="1.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
             />
             <path
               d="M22.4706 22L20.4706 20"
               stroke="#020F15"
-              stroke-width="1.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
             />
           </g>
           <defs>
@@ -152,20 +152,20 @@ function Header() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <g clip-path="url(#clip0_698_7571)">
+          <g clipPath="url(#clip0_698_7571)">
             <path
               d="M11.9706 21C17.2173 21 21.4706 16.7467 21.4706 11.5C21.4706 6.25329 17.2173 2 11.9706 2C6.72388 2 2.47058 6.25329 2.47058 11.5C2.47058 16.7467 6.72388 21 11.9706 21Z"
               stroke="#020F15"
-              stroke-width="1.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
             />
             <path
               d="M22.4706 22L20.4706 20"
               stroke="#020F15"
-              stroke-width="1.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
             />
           </g>
           <defs>

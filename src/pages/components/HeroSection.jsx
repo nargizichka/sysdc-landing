@@ -31,6 +31,7 @@ function HeroSection() {
         </div>
         <Image
           src="/HeroBack.jpeg"
+          alt="Hero Image"
           width={434}
           height={468}
           className="hidden lg:block"

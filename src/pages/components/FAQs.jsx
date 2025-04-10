@@ -81,7 +81,7 @@ const FAQCard = ({ question, answer }) => {
       <div className="flex items-center justify-between transition-all duration-300">
         <Typography
           variant="h1"
-          className=" text-xs font-normal lg:text-[28px] font-outfit select-none"
+          className=" text-xs font-normal lg:text-[28px] font-outfit select-none leading-8"
         >
           {question}
         </Typography>
