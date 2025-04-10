@@ -91,7 +91,7 @@ const constants = [
 
 function Inducement() {
   return (
-    <div className="w-full p-6 lg:px-20 mt-7">
+    <div className=" max-w-[1440px] mx-auto w-full p-6 lg:px-20 mt-7">
       <Typography
         variant="h1"
         className="font-semibold text-2xl lg:text-[50px] mb-[40px] font-outfit"
@@ -101,7 +101,7 @@ function Inducement() {
       <ul className="flex 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
         {constants.map((item, index) => (
           <li key={index} className="flex flex-col items-center">
-            <Card className="w-full lg:max-w-[414px] h-[269px] shadow-none bg-milky-white">
+            <Card className="w-full lg:max-w-[414px] h-[269px] shadow-none bg-milky-white rounded-[50px]">
               <CardBody className="text-black p-6 lg:p-[30px]">
                 {item.cardPhoto()}
                 <Typography

@@ -24,7 +24,7 @@ const constants = [
 ];
 const card = (item) => {
   return (
-    <Card className="max-w-[24rem] lg:flex-1 overflow-hidden shadow-none">
+    <Card className="max-w-[24rem] lg:flex-1 overflow-hidden shadow-none rounded-[30px]">
       <CardHeader
         floated={false}
         shadow={false}
@@ -60,7 +60,7 @@ function News() {
   }, []);
 
   return (
-    <div className="w-full lg:px-20 mt-7">
+    <div className="max-w-[1440px] mx-auto w-full lg:px-20 mt-7">
       <Typography
         variant="h1"
         className="font-semibold px-6 text-2xl lg:text-[50px] mb-[40px] font-outfit"

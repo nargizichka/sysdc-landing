@@ -10,7 +10,7 @@ function Navigation() {
   ];
 
   return (
-    <div className="w-fit mx-auto bg-black lg:bg-milky-white rounded-[70px] p-1 font-inter">
+    <div className=" max-w-[1440px] mx-auto w-fit mx-auto bg-black lg:bg-milky-white rounded-[70px] p-1 font-inter">
       <ul className="flex items-center lg:hidden">
         <Button className="font-inter text-sm p-0 lg:text-base capitalize inline-block w-[109px] h-[30px] rounded-full bg-white text-black font-semibold border-none shadow-none">
           <span>To'lov usuli</span>

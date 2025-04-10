@@ -2,7 +2,7 @@ import { Button, Typography } from "@material-tailwind/react";
 
 const Form = () => {
   return (
-    <div className="w-full p-6 lg:px-20 mt-7 flex flex-col lg:flex-row  gap-5">
+    <div className="w-full max-w-[1440px] mx-auto p-6 lg:px-20 mt-7 flex flex-col lg:flex-row  gap-5">
       <div className="flex-1">
         <Typography
           variant="h1"
@@ -24,12 +24,12 @@ const Form = () => {
               <div className="w-full min-w-[200px] flex gap-5">
                 <input
                   type="text"
-                  className="bg-milky-white placeholder:text-[#B4B8C7] placeholder:text-lg  flex-1 h-[44px] lg:h-[70px] placeholder:text-slate-400 text-slate-700 text-sm border border-slate-200 rounded-[20px] px-3 py-2 transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow"
+                  className="bg-milky-white placeholder:text-[#B4B8C7] placeholder:text-lg  flex-1 min-w-[100px] h-[44px] lg:h-[70px] placeholder:text-slate-400 text-slate-700 text-sm border border-slate-200 rounded-[20px] px-3 py-2 transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow"
                   placeholder="Ism"
                 />
                 <input
                   type="text"
-                  className="bg-milky-white placeholder:text-[#B4B8C7] placeholder:text-lg   flex-1 h-[44px] lg:h-[70px] placeholder:text-slate-400 text-slate-700 text-sm border border-slate-200 rounded-[20px] px-3 py-2 transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow"
+                  className="bg-milky-white placeholder:text-[#B4B8C7] placeholder:text-lg flex-1 min-w-[100px] h-[44px] lg:h-[70px] placeholder:text-slate-400 text-slate-700 text-sm border border-slate-200 rounded-[20px] px-3 py-2 transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow"
                   placeholder="Familya"
                 />
               </div>

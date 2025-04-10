@@ -172,7 +172,7 @@ function Clients() {
             spaceBetween: 30,
           },
         }}
-        className="mt-[120px] touch-pan-y"
+        className="mt-[120px] touch-pan-y max-w-[1440px] mx-auto"
       >
         {constants.map((item, index) => (
           <SwiperSlide key={index} className="h-full ">

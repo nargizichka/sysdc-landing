@@ -26,7 +26,8 @@ const faqData = [
 
 const downArrow = () => {
   return (
-    <svg className="scale-75 lg:scale-100"
+    <svg
+      className="scale-75 lg:scale-100"
       width="60"
       height="60"
       viewBox="0 0 60 60"
@@ -73,7 +74,7 @@ const FAQCard = ({ question, answer }) => {
 
   return (
     <div
-      className={`border-t-[3px] border-t-[#EAEDF9] cursor-pointer transition-all p-3 lg:py-10 ${
+      className={` border-t-[3px] border-t-[#EAEDF9] cursor-pointer transition-all p-3 lg:py-10 ${
         isExpanded ? "bg-gray-50/50 rounded-b-2xl shadow-sm" : "bg-white"
       }`}
       onClick={toggleExpand}
@@ -107,7 +108,7 @@ const FAQCard = ({ question, answer }) => {
 
 const FAQs = () => {
   return (
-    <div className="w-full p-6 lg:px-20 mt-7">
+    <div className="max-w-[1440px] mx-auto w-full p-6 lg:px-20 mt-7">
       <Typography
         variant="h1"
         className="font-semibold text-2xl lg:text-[50px] mb-[40px] font-outfit"

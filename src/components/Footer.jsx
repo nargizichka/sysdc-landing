@@ -31,7 +31,7 @@ function Footer() {
   }, []);
 
   return (
-    <footer className="mt-[120px] lg:mb-[90px] lg:px-20 w-full bg-white">
+    <footer className="max-w-[1440px] mx-auto mt-[120px] lg:mb-[90px] lg:px-20 w-full bg-white">
       <div className="flex flex-col lg:flex-row flex-wrap justify-center px-6 py-8 lg:px-[60px] lg:py-[50px] rounded-[40px] bg-black text-white gap-y-6 gap-x-12 text-center md:justify-between">
         <div className="flex flex-col lg:justify-between items-start gap-y-6">
           <svg

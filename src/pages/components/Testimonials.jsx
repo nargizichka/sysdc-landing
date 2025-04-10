@@ -70,7 +70,7 @@ const card = (item, isMobile) => {
     <Card
       color="transparent"
       shadow={false}
-      className="w-full max-w-[26rem] h-full bg-milky-white p-6 lg:px-10 lg:py-[27px] flex flex-col"
+      className="w-full max-w-[26rem] h-full bg-milky-white p-6 lg:px-10 lg:py-[27px] flex flex-col rounded-[40px]"
     >
       <div className="mb-[34px]">{icon(isMobile)}</div>
       <CardBody className="p-0 flex-1 border-b border-[#CFD3E6]">
@@ -119,7 +119,7 @@ function Testimonials() {
   }, []);
 
   return (
-    <div className="w-full py-6 lg:px-20 mt-7">
+    <div className="max-w-[1440px] mx-auto w-full py-6 lg:px-20 mt-7">
       <Typography
         variant="h1"
         className="font-semibold px-6 lg:px-0 text-2xl lg:text-[50px] mb-[40px] font-outfit"
