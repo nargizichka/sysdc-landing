@@ -1,5 +1,6 @@
 import Clients from "./components/Clients";
 import FAQs from "./components/FAQs";
+import Form from "./components/Form";
 import HeroSection from "./components/HeroSection";
 import Inducement from "./components/Inducement";
 import Navigation from "./components/Navigation";
@@ -18,6 +19,7 @@ export default function Home() {
     <Testimonials/>
     <Clients/>
     <FAQs/>
+    <Form/>
     </>
   );
 }
