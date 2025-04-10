@@ -73,7 +73,7 @@ const card = (item, isMobile) => {
       className="w-full max-w-[26rem] h-full bg-milky-white p-6 lg:px-10 lg:py-[27px] flex flex-col rounded-[40px]"
     >
       <div className="mb-[34px]">{icon(isMobile)}</div>
-      <CardBody className="p-0 flex-1 border-b border-[#CFD3E6]">
+      <CardBody className="p-0 pb-4 flex-1 border-b border-[#CFD3E6]">
         <Typography className="font-outfit text-xs lg:text-lg font-normal text-[#020F15] line-clamp-5">
           {item.body}
         </Typography>
