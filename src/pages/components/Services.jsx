@@ -6,7 +6,7 @@ import {
   Typography,
 } from "@material-tailwind/react";
 import { useEffect, useState } from "react";
-
+import { UpArrowIcon } from "./icons";
 function Services() {
   const [isMobile, setIsMobile] = useState(false);
 
@@ -20,80 +20,6 @@ function Services() {
 
     return () => window.removeEventListener("resize", handleResize);
   }, []);
-
-  const arrov = (color) => {
-    return isMobile ? (
-      <svg
-        width="30"
-        height="30"
-        viewBox="0 0 30 30"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <g clipPath="url(#clip0_715_193)">
-          <rect
-            width="30"
-            height="30"
-            rx="15"
-            fill="#BCBCBC"
-            fillOpacity="0.4"
-          />
-          <path
-            d="M20.0085 17.245L20.0085 10.0914L12.855 10.0914"
-            stroke={color}
-            strokeWidth="1.5"
-            strokeMiterlimit="10"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-          <path
-            d="M9.99115 20.1088L19.9083 10.1917"
-            stroke={color}
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-        </g>
-        <defs>
-          <clipPath id="clip0_715_193">
-            <rect width="30" height="30" rx="15" fill="white" />
-          </clipPath>
-        </defs>
-      </svg>
-    ) : (
-      <svg
-        width="60"
-        height="60"
-        viewBox="0 0 60 60"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <rect
-          width="60"
-          height="60"
-          rx="30"
-          fill="#BCBCBC"
-          fillOpacity="0.4"
-        />
-        <path
-          d="M26.355 21.4859L38.5161 21.4859L38.5161 33.6469"
-          stroke={color}
-          strokeWidth="1.5"
-          strokeMiterlimit="10"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-        <path
-          d="M21.4866 38.5154L38.3458 21.6562"
-          stroke={color}
-          strokeWidth="1.5"
-          strokeMiterlimit="10"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-      </svg>
-    );
-  };
 
   return (
     <div className="max-w-[1440px] mx-auto w-full p-6 lg:px-20 mt-7">
@@ -144,7 +70,12 @@ function Services() {
             <div className="flex gap-5 w-full xl:w-fit">
               <Card className="lg:max-w-[414px] xl:max-w-[738px]  2xl:max-w-[414px] min-h-[138px] xl:h-[290px]  shadow-none bg-custom-pink group rounded-[40px]">
                 <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("white")}</div>
+                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+                    <UpArrowIcon
+                      color="white"
+                      classNmae="scale-50 lg:scale-100"
+                    />
+                  </div>
                   <Typography
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
@@ -164,7 +95,10 @@ function Services() {
               <Card className="xl:hidden 2xl:block 2xl:max-w-[305px] min-w-[134px] max-h-[290px] shadow-none bg-milky-white group rounded-[40px]">
                 <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
                   <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
-                    {arrov("#020F15")}
+                    <UpArrowIcon
+                      color="#020F15"
+                      classNmae="scale-50 lg:scale-100"
+                    />
                   </div>
                   <Typography
                     variant="h1"
@@ -183,7 +117,12 @@ function Services() {
             </div>
             <Card className="xl:max-w-[738px] h-full max-h-[290px] shadow-none bg-milky-white group rounded-[40px]">
               <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
-                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("#020F15")}</div>
+                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+                  <UpArrowIcon
+                    color="#020F15"
+                    classNmae="scale-50 lg:scale-100"
+                  />
+                </div>
                 <Typography
                   variant="h1"
                   className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
@@ -206,7 +145,12 @@ function Services() {
           <li className="flex items-center gap-5">
             <Card className="max-w-[414px] flex-1 h-full shadow-none bg-milky-white group rounded-[40px]">
               <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
-                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("#020F15")}</div>
+                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+                  <UpArrowIcon
+                    color="#020F15"
+                    classNmae="scale-50 lg:scale-100"
+                  />
+                </div>
                 <Typography
                   variant="h1"
                   className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
@@ -225,7 +169,12 @@ function Services() {
             {isMobile && (
               <Card className="flex-1 h-full shadow-none bg-black group rounded-[40px]">
                 <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("white")}</div>
+                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+                    <UpArrowIcon
+                      color="white"
+                      classNmae="scale-50 lg:scale-100"
+                    />
+                  </div>
                   <Typography
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
@@ -246,7 +195,12 @@ function Services() {
           <li className="flex flex-col items-center">
             <Card className="lg:max-w-[414px] h-full shadow-none bg-milky-white group rounded-[40px]">
               <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
-                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("#020F15")}</div>
+                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+                  <UpArrowIcon
+                    color="#020F15"
+                    classNmae="scale-50 lg:scale-100"
+                  />
+                </div>
                 <Typography
                   variant="h1"
                   className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
@@ -268,7 +222,12 @@ function Services() {
             <li className="flex flex-col items-center">
               <Card className="max-w-[414px] h-full shadow-none bg-black group rounded-[40px]">
                 <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">{arrov("white")}</div>
+                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+                    <UpArrowIcon
+                      color="white"
+                      classNmae="scale-50 lg:scale-100"
+                    />
+                  </div>
                   <Typography
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
