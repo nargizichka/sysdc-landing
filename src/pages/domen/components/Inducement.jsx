@@ -52,7 +52,7 @@ const features = [
 
 function Inducement() {
   return (
-    <div className=" max-w-[1440px] mx-auto w-full p-6 lg:px-20">
+    <div className=" max-w-[1440px] mx-auto w-full p-6 lg:px-20 mb-6 lg:mb-[120px]">
       <Typography
         variant="h1"
         className="font-semibold text-2xl lg:text-[50px] mb-[20px] font-outfit"
