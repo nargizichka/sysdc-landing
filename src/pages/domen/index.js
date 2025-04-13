@@ -1,7 +1,19 @@
+import Inducement from "./components/Inducement";
+import DomainHeader from "./components/DomainHeader";
+import Offers from "./components/Offers";
+import SearchBar from "./components/SearchBar";
+import Navigation from "@/components/Navigation";
+import FAQs from "./components/FAQs";
+
 export default function Domen() {
   return (
     <>
-    <h1 className="text-3xl font-bold">Domen</h1>
+      <DomainHeader />
+      <SearchBar />
+      <Navigation />
+      <Offers />
+      <Inducement />
+      <FAQs/>
     </>
   );
 }
