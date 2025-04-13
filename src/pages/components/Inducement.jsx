@@ -1,4 +1,5 @@
-import { Card, CardBody, Typography } from "@material-tailwind/react";
+import { Typography } from "@material-tailwind/react";
+import InducementCard from "@/components/ui/InducementCard";
 import { LoyaltyIcon, SpeedIcon, BudgetIcon } from "./icons";
 
 const constants = [
@@ -34,23 +35,11 @@ function Inducement() {
       <ul className="flex 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
         {constants.map(({ title, description, icon: Icon }, index) => (
           <li key={index} className="flex flex-col items-center">
-            <Card className="w-full lg:max-w-[414px] h-[269px] shadow-none bg-milky-white rounded-[50px]">
-              <CardBody className="text-black p-6 lg:p-[30px]">
-                <Icon />
-                <Typography
-                  variant="h1"
-                  className="mb-2.5 mt-[25px] font-semibold text-xl lg:text-[32px] font-outfit"
-                >
-                  {title}
-                </Typography>
-                <Typography
-                  variant="paragraph"
-                  className="text-lg font-outfit line-clamp-3"
-                >
-                  {description}
-                </Typography>
-              </CardBody>
-            </Card>
+            <InducementCard
+              title={title}
+              description={description}
+              icon={Icon}
+            />
           </li>
         ))}
       </ul>
