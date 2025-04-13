@@ -38,7 +38,7 @@ function HeroSection() {
         ></Image>
         <div
           className="block lg:hidden w-full h-full absolute bg-cover blur-sm bg-center bg-no-repeat"
-          style={{ backgroundImage: "url('/HeroBack.jpeg')" }}
+          style={{ backgroundImage: "url('/images/HeroBack.jpeg')" }}
         ></div>
       </div>
     </div>

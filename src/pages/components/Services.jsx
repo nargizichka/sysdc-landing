@@ -40,7 +40,7 @@ function Services() {
                 floated={false}
                 shadow={false}
                 color="transparent"
-                className="absolute inset-0 m-0 h-full w-full rounded-none bg-[url('/serverBackground.jpeg')] bg-cover bg-center"
+                className="absolute inset-0 m-0 h-full w-full rounded-none bg-[url('/images/serverBackground.jpeg')] bg-cover bg-center"
               >
                 <div className="to-bg-black-10 absolute inset-0 h-full w-full bg-[#020F15]/20" />
               </CardHeader>
