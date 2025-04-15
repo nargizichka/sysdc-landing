@@ -27,5 +27,5 @@ const subDesc = () => {
   );
 };
 
-const ComSearchBar = () => <SearchBar subInfo={subDesc()} />;
-export default ComSearchBar;
+const InnerSearchBar = () => <SearchBar subInfo={subDesc()} />;
+export default InnerSearchBar;

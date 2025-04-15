@@ -18,7 +18,7 @@ export function DomainCard({ name, priceRubl = "", priceSom = "" }) {
           color="black"
           className="font-outfit text-[32px] font-semibold"
         >
-          {name}
+          .{name}
         </Typography>
         <div>
           {priceRubl && (
@@ -42,7 +42,7 @@ export function DomainCard({ name, priceRubl = "", priceSom = "" }) {
         </div>
       </CardBody>
       <CardFooter className="p-0">
-        <Link href="#" className="inline-block">
+        <Link href={`/domen/${name}`} className="inline-block">
           <Typography
             variant="small"
             color="black"
