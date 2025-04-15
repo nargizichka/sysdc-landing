@@ -1,6 +1,7 @@
 import AddsCard from "./AddsCard";
 import { Button } from "@material-tailwind/react";
 import DomainCard from "./DomainCard";
+import { useState } from "react";
 
 const Offers = () => {
   const domains = [
@@ -20,22 +21,33 @@ const Offers = () => {
     { id: 14, name: ".mum", price_rub: "194.35", price_som: "29.152.50", outstandsing: false },
   ];
 
-  const filterBy = [
-    { name: "Barcha zonalar", isActive: false },
-    { name: "Ommabop", isActive: true },
-    { name: "Mintaqaviy", isActive: false },
-    { name: "Talim, Biznes", isActive: false },
-    { name: "Turmush tarzi", isActive: false },
-    { name: "IT, OAV", isActive: false },
-    { name: "Koproq", isActive: false },
+  const filterTitles = [
+    { id: 1, name: "Barcha zonalar", isActive: false },
+    { id: 2, name: "Ommabop", isActive: true },
+    { id: 3, name: "Mintaqaviy", isActive: false },
+    { id: 4, name: "Talim, Biznes", isActive: false },
+    { id: 5, name: "Turmush tarzi", isActive: false },
+    { id: 6, name: "IT, OAV", isActive: false },
+    { id: 7, name: "Koproq", isActive: false },
   ];
+
+  const [filterBy, setFilterBy] = useState(filterTitles);
+
+  const handleFilterClick = (id) => {
+    const updatedFilterBy = filterBy.map((link) => ({
+      ...link,
+      isActive: link.id == id,
+    }));
+    setFilterBy(updatedFilterBy);
+  };
 
   return (
     <div className="max-w-[1440px] mx-auto my-6 lg:mb-[120px] lg:mt-[42px] lg:px-20 w-full">
       <div className="w-full mb-[42px] flex gap-6">
-        {filterBy.map((link, index) => (
+        {filterBy.map((link) => (
           <Button
-            key={index}
+            onClick={() => handleFilterClick(link.id)}
+            key={link.id}
             className={` flex-1 p-[10px] font-medium text-outfit text-lg transition-all rounded-[10px] capitalize shadow-none ${
               link.isActive
                 ? "bg-custom-pink text-white"
