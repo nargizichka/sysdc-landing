@@ -69,8 +69,8 @@ function Inducement() {
         asoslangan dasturlar.
       </Typography>
       <ul className="flex flex-wrap justify-center gap-5 flex-col lg:flex-row">
-        {features.map(({ title, description, icon: Icon }, index) => (
-          <li key={index} className="flex flex-col items-center">
+        {features.map(({ id, title, description, icon: Icon }) => (
+          <li key={id} className="flex flex-col items-center">
             <InducementCard
               title={title}
               description={description}

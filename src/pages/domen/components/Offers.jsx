@@ -60,7 +60,7 @@ const Offers = () => {
       </div>
       <div className="w-full flex justify-between items-center flex-wrap gap-5">
         {domains.map((domain) => (
-          <div className="flex gap-5" key={Math.random()}>
+          <div className="flex gap-5" key={domain.id}>
             <DomainCard
               name={domain.name}
               priceRubl={domain.price_rub}
