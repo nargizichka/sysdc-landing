@@ -20,18 +20,26 @@ export function DomainCard({ name, priceRubl = "", priceSom = "" }) {
         >
           {name}
         </Typography>
-        <Typography variant="paragraph" color="black">
+        <div>
           {priceRubl && (
-            <span className="block mb-1 text-xs font-outfit font-normal">
+            <Typography
+              variant="paragraph"
+              color="black"
+              className="block mb-1 text-xs font-outfit font-normal"
+            >
               {priceRubl}₽
-            </span>
+            </Typography>
           )}
           {priceSom && (
-            <span className="text-lg font-bold font-outfit">
+            <Typography
+              variant="paragraph"
+              color="black"
+              className="text-lg font-bold font-outfit"
+            >
               {priceSom} so'm
-            </span>
+            </Typography>
           )}
-        </Typography>
+        </div>
       </CardBody>
       <CardFooter className="p-0">
         <Link href="#" className="inline-block">
