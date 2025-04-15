@@ -33,7 +33,7 @@ function Navigation() {
             <Link
               href={link.href}
               className={` font-normal text-base transition-colors p-[20px] rounded-full ${
-                pathname === link.href
+                pathname.includes(link.href) && link.href !== "/"
                   ? "bg-white border border-[#C7C6D2]"
                   : "hover:text-blue-500 focus:text-blue-500"
               }`}
