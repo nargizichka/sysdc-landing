@@ -2,7 +2,7 @@ import { Typography } from "@material-tailwind/react";
 
 const DomainHeader = ({ title = " Domenni ro'yxatdan o'tkazish" }) => {
   return (
-    <div className="max-w-[1440px] mx-auto mb-6 lg:mb-12 lg:px-20 w-ful flex flex-col items-center gap-[10px]">
+    <div className="max-w-[1440px] mx-auto mb-6 lg:mb-12 lg:px-20 w-full flex flex-col items-center gap-[10px]">
       <Typography
         as="h1"
         className="font-extrabold lg:font-semibold font-outfit text-[30px] lg:text-[70px]"
