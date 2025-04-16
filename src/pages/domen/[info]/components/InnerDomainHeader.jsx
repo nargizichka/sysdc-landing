@@ -2,6 +2,7 @@ import { useRouter } from "next/router";
 import DomainHeader from "../../components/DomainHeader";
 
 const InnerDomainHeader = (params) => {
+  // const { info } = params;
   const router = useRouter();
   const { info } = router.query;
 
@@ -9,7 +10,7 @@ const InnerDomainHeader = (params) => {
 
   const title = () => (
     <span className="text-center">
-      <span className="text-custom-pink">{info.toUpperCase()}</span> domenlarini ro'yxatdan
+      <span className="text-custom-pink">{info && info.toUpperCase()}</span> domenlarini ro'yxatdan
       o'tkazish
     </span>
   );
