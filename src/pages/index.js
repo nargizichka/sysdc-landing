@@ -11,17 +11,17 @@ import Testimonials from "./components/Testimonials";
 export default function Home() {
   return (
     <>
-      <div className="container w-90%  mx-auto">
-        <HeroSection />
-        <Navigation />
-        <Inducement />
-        <Services />
-        <News />
-        <Testimonials />
-        <Clients />
-        <FAQs />
-        <Form />
-      </div>
+
+      <HeroSection />
+      <Navigation />
+      <Inducement />
+      <Services />
+      <News />
+      <Testimonials />
+      <Clients />
+      <FAQs />
+      <Form />
+
     </>
   );
 }
