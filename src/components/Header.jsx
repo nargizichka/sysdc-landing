@@ -25,33 +25,57 @@ function Header() {
   }, []);
 
   const NavList = () => {
+
     const inputRef = useRef(null);
 
+    const [isFocused, setIsFocused] = useState(false);
+
     const handleFocus = () => {
-      inputRef.current.focus();
+      setIsFocused(true);
     };
 
+    const handleBlur = () => {
+      setIsFocused(false);
+    };
+
+
     return (
-      <div className="p-[7px] hidden lg:flex bg-black rounded-full">
+      <div className="p-[7px] hidden lg:flex bg-black rounded-full items-center w-[400px]">
         <div
-          className="flex items-center pl-5 bg-white rounded-full relative cursor-text"
-          onClick={handleFocus}
+          className={`flex items-center bg-white rounded-full relative cursor-text transition-all duration-300 overflow-hidden ${isFocused ? "flex-[1]" : "w-[125px]"}`}
+          onClick={() => inputRef.current?.focus()}
         >
-          <SearchIcon className="scale-150" />
+          <SearchIcon className="scale-150 ml-5" />
           <input
             ref={inputRef}
             placeholder="Qidirish"
-            className="w-[125px] h-[46px] transition-all focus:w-[385px] outline-none pl-[15px] pr-5 py-[11px] rounded-full placeholder:text-black"
+            onFocus={handleFocus}
+            onBlur={handleBlur}
+            className="h-[46px] w-full outline-none pl-[15px] pr-5 py-[11px] rounded-full placeholder:text-black bg-white"
             type="text"
           />
         </div>
-        <Link href="/" className="text-white px-[15px] py-[11px] text-center">
-          To'lov usuli
-        </Link>
-        <Link href="/" className="text-white px-[15px] py-[11px]">
-          Hamkorlar
-        </Link>
+
+        {/* Кнопки — остаются на месте, просто исчезают визуально */}
+        <div
+          className={`flex gap-2 ml-2 transition-opacity duration-300 ${isFocused ? "hidden" : "opacity-100 visible"
+            }`}
+        >
+          <Link
+            href="/"
+            className="text-white px-[15px] py-[11px] text-center whitespace-nowrap"
+          >
+            To'lov usuli
+          </Link>
+          <Link
+            href="/"
+            className="text-white px-[15px] py-[11px] whitespace-nowrap"
+          >
+            Hamkorlar
+          </Link>
+        </div>
       </div>
+
     );
   };
 
