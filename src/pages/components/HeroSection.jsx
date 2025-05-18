@@ -30,7 +30,7 @@ function HeroSection() {
           </div>
         </div>
         <Image
-          src="/HeroBack.jpeg"
+          src="/images/HeroBack.jpeg"
           alt="Hero Image"
           width={434}
           height={468}
