@@ -15,7 +15,7 @@ function Navigation() {
   ].filter(Boolean);
 
   return (
-    <div className=" max-w-[1440px] mx-auto w-fit bg-black lg:bg-milky-white rounded-[70px] p-1 font-inter border border-[#C7C6D2]">
+    <div className=" sticky z-50 top-[120px] max-w-[1440px] mx-auto w-fit bg-black lg:bg-milky-white rounded-[70px] p-1 font-inter border border-[#C7C6D2]">
       <ul className="flex items-center lg:hidden">
         <Button className="font-inter text-sm p-0 lg:text-base capitalize inline-block w-[109px] h-[30px] rounded-full bg-white text-black font-semibold border-none shadow-none">
           <span>To'lov usuli</span>
@@ -32,11 +32,10 @@ function Navigation() {
           <li key={link.name}>
             <Link
               href={link.href}
-              className={` font-normal text-base transition-colors p-[20px] rounded-full ${
-                pathname.includes(link.href) && link.href !== "/"
+              className={` font-normal text-base transition-colors p-[20px] rounded-full ${pathname.includes(link.href) && link.href !== "/"
                   ? "bg-white border border-[#C7C6D2]"
                   : "hover:text-blue-500 focus:text-blue-500"
-              }`}
+                }`}
             >
               {link.name}
             </Link>
