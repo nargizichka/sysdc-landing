@@ -29,13 +29,16 @@ function HeroSection() {
             </Button>
           </div>
         </div>
-        <Image
-          src="/images/HeroBack.jpeg"
-          alt="Hero Image"
-          width={434}
-          height={468}
-          className="hidden lg:block"
-        ></Image>
+        <div
+          className="
+    hidden lg:block
+    absolute top-0 right-10
+    w-[414px] h-[438px]
+    bg-[url('/images/HeroBack.jpeg')] bg-cover bg-center
+    
+  "
+        ></div>
+
         <div
           className="block lg:hidden w-full h-full absolute bg-cover blur-sm bg-center bg-no-repeat"
           style={{ backgroundImage: "url('/images/HeroBack.jpeg')" }}

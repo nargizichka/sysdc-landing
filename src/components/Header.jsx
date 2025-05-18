@@ -40,7 +40,7 @@ function Header() {
 
 
     return (
-      <div className="p-[7px] hidden lg:flex bg-black rounded-full items-center w-[400px]">
+      <div className="p-[7px] hidden md:hidden lg:flex bg-black rounded-full items-center w-[400px]">
         <div
           className={`flex items-center bg-white rounded-full relative cursor-text transition-all duration-300 overflow-hidden ${isFocused ? "flex-[1]" : "w-[125px]"}`}
           onClick={() => inputRef.current?.focus()}

@@ -79,40 +79,48 @@ const OvalCard = () => {
   );
 };
 
-const Registration = () => {
-  return (
-    <div className="max-w-[1440px] mx-auto w-full p-6 lg:px-20 mb-6 lg:mb-[120px]">
-      <Typography
-        variant="h1"
-        className="font-semibold text-2xl lg:text-[50px] leading-[100%] mb-[40px] font-outfit"
-      >
-        Bepul ro'yxatdan o'tish <br />
-        va domenni yangilash
-      </Typography>
-      <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-5">
-        <OvalCard />
-        <BigCard
-          title="Domen uchun SSL sertifikati"
-          desc="Saytingizni himoya qilish va serp pozitsiyalarini yaxshilash uchun SSL-ni domenga o'rnating. Tegishli SSL - ni tanlang-bepul Let's Encrypt-dan Rapid CA tomonidan moliyaviy kafolatlangan sertifikatlargacha."
-          subdesc="Va SSL Timeweb Pro sertifikatiga buyurtma berishda biz barcha o'rnatish va sozlashni o'zimizga olamiz."
-          imgSettings={{
-            src: "/images/domain_lock.png",
-            size: 458,
-            position: "-bottom-40 -right-20 scale-[120%]",
-          }}
-          link={{ href: "#", title: "Sertifikatni tanlang" }}
-        />
-        <BigCard
-          title="Universal boshqarish paneli"
-          desc="Sizning barcha xizmatlaringiz bitta boshqaruv panelida. Bizning panelimizning qulay interfeysida domenlar, xosting, saytlar, pochta, SSL va boshqa xizmatlar bilan ishlang."
-          imgSettings={{
-            src: "/images/domain_folder.png",
-            size: 458,
-            position: "-bottom-32 -right-12",
-          }}
-        />
+const
+  Registration = () => {
+    return (
+      <div className="max-w-[1440px] mx-auto w-full p-6 lg:px-20 mb-6 lg:mb-[120px]">
+        <Typography
+          variant="h1"
+          className="font-semibold text-2xl lg:text-[50px] leading-[100%] mb-[40px] font-outfit"
+        >
+          Bepul ro'yxatdan o'tish <br />
+          va domenni yangilash
+        </Typography>
+        <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <OvalCard />
+          <BigCard
+            title="Domen uchun SSL sertifikati"
+            desc="Saytingizni himoya qilish va serp pozitsiyalarini yaxshilash uchun SSL-ni domenga o'rnating. Tegishli SSL - ni tanlang — bepul Let's Encrypt-dan Rapid CA tomonidan moliyaviy kafolatlangan sertifikatlargacha."
+            subdesc="Va SSL Timeweb Pro sertifikatiga buyurtma berishda biz barcha o'rnatish va sozlashni o'zimizga olamiz."
+            imgSettings={{
+              src: "/images/domain_lock.png",
+              size: 458,
+              position: "-bottom-40 -right-20 scale-[120%]",
+              className: "absolute z-0",
+            }}
+            link={{
+              href: "#",
+              title: "Sertifikatni tanlang",
+              className: "relative z-50",
+            }}
+          />
+
+          <BigCard
+            title="Universal boshqarish paneli"
+            desc="Sizning barcha xizmatlaringiz bitta boshqaruv panelida. Bizning panelimizning qulay interfeysida domenlar, xosting, saytlar, pochta, SSL va boshqa xizmatlar bilan ishlang."
+            imgSettings={{
+              src: "/images/domain_folder.png",
+              size: 458,
+              position: "-bottom-32 -right-12",
+
+            }}
+          />
+        </div>
       </div>
-    </div>
-  );
-};
+    );
+  };
 export default Registration;

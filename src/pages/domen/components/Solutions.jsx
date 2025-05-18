@@ -39,9 +39,9 @@ const BigCard = () => {
           ))}
         </ul>
       </CardBody>
-      <CardFooter className="p-0 mt-[207px]">
+      <CardFooter className="relative p-0 mt-[207px]">
         <Link href="#">
-          <Button className="text-xs px-[30px] py-[20px] lg:text-[20px] inline-block rounded-full bg-custom-pink font-semibold border-none shadow-none normal-case">
+          <Button className="text-xs px-[30px] py-[20px] lg:text-[20px] inline-block rounded-full bg-custom-pink font-semibold border-none shadow-none normal-case z-10 relative">
             <span>Domenni o'tkazish</span>
           </Button>
         </Link>
@@ -50,9 +50,10 @@ const BigCard = () => {
           alt="Box Image"
           width={450}
           height={450}
-          className="absolute -right-16 -bottom-16"
+          className="absolute -right-16 -bottom-16 z-0"
         />
       </CardFooter>
+
     </Card>
   );
 };
@@ -89,7 +90,7 @@ export const SmallCard = ({ title, desc, imgSettings }) => {
 
 const OvalCard = () => {
   return (
-    <Card className="w-full col-span-2 shadow-none bg-milky-white rounded-[30px] p-6 lg:p-[30px]">
+    <Card className="w-full lg:col-span-2 shadow-none bg-milky-white rounded-[30px] p-6 lg:p-[30px]">
       <CardBody className="text-black p-0 flex justify-between items-end">
         <div className="flex flex-col">
           <Typography
