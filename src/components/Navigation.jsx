@@ -16,7 +16,7 @@ function Navigation() {
 
   return (
     <div className=" sticky z-50 top-[120px] max-w-[1440px] mx-auto w-fit bg-black lg:bg-milky-white rounded-[70px] p-1 font-inter border border-[#C7C6D2]">
-      <ul className="flex items-center lg:hidden">
+      {/* <ul className="flex items-center lg:hidden">
         <Button className="font-inter text-sm p-0 lg:text-base capitalize inline-block w-[109px] h-[30px] rounded-full bg-white text-black font-semibold border-none shadow-none">
           <span>To'lov usuli</span>
         </Button>
@@ -26,7 +26,7 @@ function Navigation() {
         >
           Hamkorlar
         </Link>
-      </ul>
+      </ul> */}
       <ul className="hidden lg:flex items-center gap-[14px] lg:gap-y-4 gap-x-8 font-outfit">
         {navLinks.map((link) => (
           <li key={link.name}>
