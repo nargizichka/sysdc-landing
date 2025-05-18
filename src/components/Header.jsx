@@ -56,7 +56,7 @@ function Header() {
           />
         </div>
 
-        {/* Кнопки — остаются на месте, просто исчезают визуально */}
+
         <div
           className={`flex gap-2 ml-2 transition-opacity duration-300 ${isFocused ? "hidden" : "opacity-100 visible"
             }`}
