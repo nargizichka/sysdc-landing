@@ -1,155 +1,291 @@
+'use client';
+
+import React from "react";
 import {
+  ThemeProvider,
   Navbar,
+  Collapse,
+  Typography,
   Button,
   IconButton,
   Menu,
   MenuHandler,
   MenuList,
   MenuItem,
+  Tabs,
+  TabsHeader,
+  Tab,
 } from "@material-tailwind/react";
-import { DownArrowIcon, BurgerMenu, SearchIcon } from "./icons";
-import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+
+import {
+  Bars3Icon,
+  ChevronDownIcon,
+  XMarkIcon,
+} from "@heroicons/react/24/outline";
+import {
+  Square3Stack3DIcon,
+  UserCircleIcon,
+  Cog6ToothIcon,
+  MagnifyingGlassIcon,
+} from "@heroicons/react/24/solid";
+
 import Image from "next/image";
 
-function Header() {
-  const [openMenu, setOpenMenu] = useState(false);
-  const [openNav, setOpenNav] = useState(false);
-  const [lang, setLang] = useState("O'zb");
-
-  useEffect(() => {
-    window.addEventListener(
-      "resize",
-      () => window.innerWidth >= 960 && setOpenNav(false)
-    );
-  }, []);
-
-  const NavList = () => {
-
-    const inputRef = useRef(null);
-
-    const [isFocused, setIsFocused] = useState(false);
-
-    const handleFocus = () => {
-      setIsFocused(true);
-    };
-
-    const handleBlur = () => {
-      setIsFocused(false);
-    };
-
-
-    return (
-      <div className="p-[7px] hidden md:hidden lg:flex bg-black rounded-full items-center w-[400px]">
-        <div
-          className={`flex items-center bg-white rounded-full relative cursor-text transition-all duration-300 overflow-hidden ${isFocused ? "flex-[1]" : "w-[125px]"}`}
-          onClick={() => inputRef.current?.focus()}
-        >
-          <SearchIcon className="scale-150 ml-5" />
-          <input
-            ref={inputRef}
-            placeholder="Qidirish"
-            onFocus={handleFocus}
-            onBlur={handleBlur}
-            className="h-[46px] w-full outline-none pl-[15px] pr-5 py-[11px] rounded-full placeholder:text-black bg-white"
-            type="text"
-          />
-        </div>
-
-
-        <div
-          className={`flex gap-2 ml-2 transition-opacity duration-300 ${isFocused ? "hidden" : "opacity-100 visible"
-            }`}
-        >
-          <Link
-            href="/"
-            className="text-white px-[15px] py-[11px] text-center whitespace-nowrap"
-          >
-            To'lov usuli
-          </Link>
-          <Link
-            href="/"
-            className="text-white px-[15px] py-[11px] whitespace-nowrap"
-          >
-            Hamkorlar
-          </Link>
-        </div>
-      </div>
-
-    );
-  };
-
-  const countries = [
-    {
-      name: "O'zb",
-    },
-    {
-      name: "Rus",
-    },
-    {
-      name: "Eng",
-    },
-  ];
-
+function LanguageMenu({ lang, setLang, openMenu, setOpenMenu }) {
   return (
-    <Navbar className="sticky top-0 z-20 h-max max-w-full lg:my-[50px] p-4 lg:px-[80px] shadow-none border-none font-inter">
-      <div className="max-w-[1440px] mx-auto flex items-center justify-between text-blue-gray-900">
-        <Link href="/">
-          <Image
-            width={92}
-            height={28}
-            className="lg:h-[60px] lg:w-auto"
-            src="/images/project_logo.png"
-            alt="logo"
+    <Menu open={openMenu} handler={setOpenMenu}>
+      <MenuHandler>
+        <Button
+          size="md"
+          variant="text"
+          className="flex items-center gap-2 border-0 font-inter text-base  font-semibold justify-center"
+        >
+          {lang}
+          <ChevronDownIcon
+            strokeWidth={2.5}
+            className={`h-3.5 w-3.5 transition-transform ${openMenu ? "rotate-180" : ""
+              }`}
           />
-        </Link>
-        <div className="mr-4 hidden lg:block">
-          <NavList />
-        </div>
-        <div className="items-center gap-2 flex">
-          <Menu open={openMenu} handler={setOpenMenu}>
-            <MenuHandler>
-              <Button className="text-sm p-0 lg:text-base hover:shadow-none flex items-center justify-center w-[60px] lg:w-[125px] h-[30px] lg:h-[59px] rounded-full bg-transparent text-black font-semibold border-none shadow-none">
-                <span>{countries.find(({ name }) => name === lang)?.name}</span>
-                <div
-                  className={`${openMenu ? "rotate-180" : ""} transition-all`}
-                >
-                  <DownArrowIcon />
-                </div>
-              </Button>
-            </MenuHandler>
-            <MenuList className="max-h-72 w-20">
-              {countries.map(({ name, flag }) => (
-                <MenuItem
-                  key={name}
-                  className="flex items-center gap-2"
-                  onClick={() => setLang(name)}
-                >
-                  {flag} {name}
-                </MenuItem>
-              ))}
-            </MenuList>
-          </Menu>
-          <Button className="-order-1 lg:order-1 text-xs p-0 lg:text-base inline-block w-[60px] lg:w-[125px] h-[30px] lg:h-[59px]  rounded-full bg-custom-pink font-semibold border-none shadow-none">
-            <span>Kirish</span>
-          </Button>
-          <IconButton
-            variant="text"
-            className="lg:hidden"
-            onClick={() => setOpenNav(!openNav)}
+        </Button>
+      </MenuHandler>
+      <MenuList className="max-h-72 w-20">
+        {["O'ZB", "English", "Spain"].map((name) => (
+          <MenuItem
+            key={name}
+            onClick={() => setLang(name)}
+            className="flex items-center gap-2"
           >
-            <SearchIcon />
-          </IconButton>
-          <IconButton
-            variant="text"
-            className="lg:hidden"
-            onClick={() => setOpenNav(!openNav)}
-          >
-            <BurgerMenu />
-          </IconButton>
-        </div>
-      </div>
-    </Navbar>
+            {name}
+          </MenuItem>
+        ))}
+      </MenuList>
+    </Menu>
   );
 }
+
+function LoginButton() {
+  return (
+    <Button className="rounded-full w-[125px] h-[59px] bg-[#EE2F5E] py-2 px-8 text-base font-inter font-semibold normal-case flex items-center justify-center tracking-wider">
+      Kirish
+    </Button>
+  );
+}
+
+function Header() {
+  const [openMenuDesktop, setOpenMenuDesktop] = React.useState(false);
+  const [openMenuMobile, setOpenMenuMobile] = React.useState(false);
+
+  const [openNav, setOpenNav] = React.useState(false);
+  const [lang, setLang] = React.useState("O'ZB");
+  const [activeTab, setActiveTab] = React.useState("To'lov usuli");
+  const [isInputFocused, setIsInputFocused] = React.useState(false);
+
+  React.useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth >= 960) setOpenNav(false);
+    };
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  const tabsData = [
+    { label: "Izlash", value: "Izlash", icon: MagnifyingGlassIcon },
+    { label: "To'lov usuli", value: "To'lov usuli", icon: UserCircleIcon },
+    { label: "Hamkorlar", value: "Hamkorlar", icon: Cog6ToothIcon },
+  ];
+
+  const theme = {
+    tab: {
+      defaultProps: {
+        className: "",
+        activeClassName: "",
+        disabled: false,
+      },
+      styles: {
+        base: {
+          tab: {
+            initial: {
+              display: "flex",
+              alignItems: "items-center",
+              justifyContent: "justify-center",
+              textAlign: "text-center",
+              width: "w-full",
+              height: "h-full",
+              position: "relative",
+              bg: "bg-transparent",
+              py: "py-1",
+              px: "px-2",
+              color: "text-white",
+              fontSmoothing: "antialiased",
+              fontFamily: "font-inter",
+              fontSize: "text-base",
+              fontWeight: "font-normal",
+              lineHeight: "leading-relaxed",
+              userSelect: "select-none",
+              cursor: "cursor-pointer",
+            },
+
+            disabled: {
+              opacity: "opacity-50",
+              cursor: "cursor-not-allowed",
+              pointerEvents: "pointer-events-none",
+              userSelect: "select-none",
+            },
+          },
+          indicator: {
+            position: "absolute",
+            inset: "inset-0",
+            zIndex: "z-10",
+            height: "h-full",
+            bg: "bg-white",
+            color: "text-gray-900",
+            borderRadius: "rounded-full",
+            boxShadow: "shadow",
+          },
+        },
+      },
+    },
+    tabsHeader: {
+      defaultProps: {
+        className: "",
+      },
+      styles: {
+        base: {
+          display: "flex",
+          position: "relative",
+          bg: "bg-black",
+          bgOpacity: "none",
+          borderRadius: "rounded-full",
+          p: "p-1",
+        },
+        horizontal: {
+          flexDirection: "flex-row",
+        },
+        vertical: {
+          flexDirection: "flex-col",
+        },
+      },
+    },
+    tabPanel: {
+      defaultProps: {
+        className: "",
+      },
+      styles: {
+        base: {
+          width: "w-full",
+          height: "h-max",
+          color: "text-black",
+          p: "p-4",
+          fontSmoothing: "antialiased",
+          fontFamily: "font-sans",
+          fontSize: "text-base",
+          fontWeight: "font-light",
+          lineHeight: "leading-relaxed",
+        },
+      },
+    },
+  };
+
+  const tabsList = (
+    <ThemeProvider value={theme}>
+      <Tabs value={activeTab} className="sm:mt-3 w-full">
+        <TabsHeader className="w-full sm:w-[400px] md:w-[460px] xs:mt-3 lg:w-[470px] h-14 sm:h-16 px-2 py-1 sm:p-2 mx-auto gap-2 transition-all">
+          {/* Инпут  Izlash */}
+          <div className={`flex items-center bg-white text-black rounded-full px-3 py-1 w-full transition-all duration-300 ${isInputFocused ? "w-full" : "flex-2"}`}>
+
+            <MagnifyingGlassIcon className="w-6 h-6 mr-2" />
+            <input
+              type="text"
+              placeholder="Izlash..."
+              onFocus={() => setIsInputFocused(true)}
+              onBlur={() => setIsInputFocused(false)}
+              className={`bg-transparent outline-none w-full text-sm sm:text-base transition-all duration-300 ${isInputFocused ? "opacity-100" : "opacity-50"
+                }`}
+            />
+          </div>
+
+
+          {!isInputFocused &&
+            tabsData.slice(1).map(({ label, value, icon }) => (
+              <Tab
+                key={value}
+                value={value}
+                onClick={() => setActiveTab(value)}
+                className={activeTab === value ? "text-gray-900" : ""}
+              >
+                <div className="flex flex-col sm:flex-row items-center justify-center gap-2 font-inter font-semibold text-sm sm:text-base md:text-[17px]">
+                  {React.createElement(icon, {
+                    className: "w-4 h-4 sm:w-5 sm:h-5",
+                  })}
+                  {label}
+                </div>
+
+              </Tab>
+            ))}
+        </TabsHeader>
+      </Tabs>
+    </ThemeProvider>
+  );
+
+  return (
+    <ThemeProvider>
+      <Navbar className=" sticky z-50 top-0 mx-auto w-full border-none shadow-none font-inter px-0 mt-2">
+        <div className="mx-auto flex max-w-[1280px] items-center justify-between  text-blue-gray-900">
+          <Typography as="a" href="#" className="font-medium block w-[120px] sm:w-[150px] md:w-[180px] lg:w-[196px]">
+            <div className="relative w-full h-auto">
+              <Image
+                src="/photos/Logo.svg"
+                alt="Логотип"
+                layout="responsive"
+                width={196}
+                height={60}
+              />
+            </div>
+          </Typography>
+
+
+          <div className="hidden lg:block">{tabsList}</div>
+
+          {/* Desktop version */}
+          <div className="hidden items-center gap-2 lg:flex">
+            <LanguageMenu
+              lang={lang}
+              setLang={setLang}
+              openMenu={openMenuDesktop}
+              setOpenMenu={setOpenMenuDesktop}
+            />
+            <LoginButton />
+          </div>
+
+          <IconButton
+            variant="text"
+            className="lg:hidden"
+            onClick={() => setOpenNav(!openNav)}
+          >
+            {openNav ? (
+              <XMarkIcon className="h-6 w-6" strokeWidth={2} />
+            ) : (
+              <Bars3Icon className="h-6 w-6" strokeWidth={2} />
+            )}
+          </IconButton>
+        </div>
+
+        {/* Mobile version */}
+        <Collapse open={openNav}>
+          {tabsList}
+          <div className="flex w-full flex-nowrap items-center justify-center gap-x-4 lg:hidden mt-4 px-4">
+            <LoginButton />
+            <LanguageMenu
+              lang={lang}
+              setLang={setLang}
+              openMenu={openMenuMobile}
+              setOpenMenu={setOpenMenuMobile}
+            />
+          </div>
+        </Collapse>
+      </Navbar>
+    </ThemeProvider>
+  );
+}
+
 export default Header;

@@ -1,57 +1,172 @@
-import { Button } from "@material-tailwind/react";
-import { useRouter } from "next/router";
+import { Button, Tab, Tabs, TabsHeader, ThemeProvider } from "@material-tailwind/react";
 import Link from "next/link";
+import React from "react";
 
 function Navigation() {
-    const router = useRouter();
-    const pathname = router.pathname;
 
-    const navLinks = [
-        pathname !== "/" && { name: "Home", href: "/" },
-        { name: "Domen", href: "/domen" },
-        { name: "Hosting", href: "/hosting" },
-        { name: "Server", href: "/server" },
-        { name: "VPS/VDS", href: "#" },
-    ].filter(Boolean);
+    const [activeTab, setActiveTab] = React.useState("hosting");
+
+    const data = [
+        {
+            label: "Home",
+            value: "home",
+        },
+        {
+            label: "Domen",
+            value: "domen",
+        },
+        {
+            label: "Hosting",
+            value: "hosting",
+        },
+        {
+            label: "Server",
+            value: "server",
+        },
+        {
+            label: "VPS/VDS",
+            value: "vps/vds",
+        },
+    ];
+
+    const theme = {
+        tab: {
+            defaultProps: {
+                className: "",
+                activeClassName: "  ",
+                disabled: false,
+            },
+            styles: {
+                base: {
+                    tab: {
+                        initial: {
+                            display: "flex",
+                            alignItems: "items-center",
+                            justifyContent: "justify-center",
+                            textAlign: "text-center",
+                            width: "w-24",
+                            height: "h-14",
+                            position: "relative",
+                            bg: "bg-transparent",
+                            py: "py-1",
+                            px: "px-2",
+                            color: "text-black",
+                            fontSmoothing: "antialiased",
+                            fontFamily: "font-inter",
+                            fontSize: "text-base",
+                            fontWeight: "font-medium",
+                            lineHeight: "leading-relaxed",
+                            userSelect: "select-none",
+                            cursor: "cursor-pointer",
+                        },
+
+                        disabled: {
+                            opacity: "opacity-50",
+                            cursor: "cursor-not-allowed",
+                            pointerEvents: "pointer-events-none",
+                            userSelect: "select-none",
+                        },
+                    },
+                    indicator: {
+                        position: "absolute",
+                        inset: "inset-0",
+                        zIndex: "z-10",
+                        height: "h-full",
+                        bg: "bg-white",
+                        color: "text-white",
+                        borderRadius: "rounded-full",
+                        boxShadow: "shadow",
+                        borderRadius: "rounded-full",
+                        border: "border-2 border-gray-300",
+                    },
+                },
+            },
+        },
+        tabsHeader: {
+            defaultProps: {
+                className: "",
+            },
+            styles: {
+                base: {
+                    display: "flex",
+                    position: "relative",
+                    bg: "bg-[#F5F6FA]",
+                    bgOpacity: "none",
+                    borderRadius: "rounded-full",
+                    p: "p-1",
+                },
+                horizontal: {
+                    flexDirection: "flex-row",
+                },
+                vertical: {
+                    flexDirection: "flex-col",
+                },
+            },
+        },
+        tabPanel: {
+            defaultProps: {
+                className: "",
+            },
+            styles: {
+                base: {
+                    width: "w-full",
+                    height: "h-max",
+                    color: "text-black",
+                    p: "p-4",
+                    fontSmoothing: "antialiased",
+                    fontFamily: "font-inter",
+                    fontSize: "text-base",
+                    fontWeight: "font-medium",
+                    lineHeight: "leading-relaxed",
+                },
+            },
+        },
+    };
 
     return (
-        <div
-            className=" sticky z-50 top-[120px] max-w-[1440px] mx-auto max-w-[635px] bg-milky-white rounded-[70px] p-1 font-inter border border-[#C7C6D2]"
-        >
-            <ul className=" rounded-[50px]
-                            flex flex-row items-center justify-between gap-x-4 sm:gap-x-6 md:gap-x-8 font-outfit
-                            overflow-x-auto overflow-y-hidden whitespace-nowrap overflow-x-auto no-scrollbar
-                            scrollbar-hide
-                            lg:justify-start"
-                style={{ WebkitOverflowScrolling: 'touch' }}
-            >
-                {navLinks.map((link) => (
-                    <li key={link.name} className="inline-block flex-shrink-0">
-                        <Link
-                            href={link.href}
-                            className={`font-normal transition-colors p-2 sm:p-2 md:p-4 rounded-full whitespace-nowrap text-xs sm:text-sm md:text-base
-            ${pathname.includes(link.href) && link.href !== "/"
-                                    ? "bg-white border border-[#C7C6D2]"
-                                    : "hover:text-blue-500 focus:text-blue-500"
-                                }
-          `}
-                        >
-                            {link.name}
+        <div className="variatButtons sticky top-[120px] z-50 max-w-[660px] w-full sm:w-bg-white border-gray-200 mt-7 mx-auto">
+
+            <ThemeProvider value={theme}>
+                <Tabs value={activeTab} className="rounded-full gap-2 w-full border-2 border-gray-300">
+                    <TabsHeader className="min-h-[65px] flex flex-row items-center justify-between overflow-x-auto no-scrollbar gap-2">
+
+                        {data.map(({ label, value }) => (
+                            <Link key={value} href={`/${value}`} passHref>
+                                <Tab
+                                    key={value}
+                                    value={value}
+                                    onClick={() => setActiveTab(value)}
+                                    className={`flex-1 min-w-0 whitespace-nowrap px-2 sm:px-4 ${activeTab === value ? "text-gray-900" : ""
+                                        }`}
+                                >
+                                    <div
+                                        className="w-full text-center font-inter font-semibold text-xs sm:text-sm md:text-base"
+                                    >
+                                        {label}
+                                    </div>
+                                </Tab>
+                            </Link>
+                        ))}
+
+                        <Link href="/contact" passHref>
+                            <Button
+                                className="rounded-full bg-[#EE2F5E] py-1 px-4 
+               w-[90px] sm:w-[100px] md:w-[110px] lg:w-[119px] 
+               h-[45px] sm:h-[50px] md:h-[55px] lg:h-[57px] 
+               text-sm sm:text-base md:text-base 
+               font-inter font-semibold normal-case 
+               flex items-center justify-center tracking-wide"
+                            >
+                                Bog'lanish
+                            </Button>
                         </Link>
-                    </li>
-                ))}
-                <Button className="font-inter p-1 sm:p-2 md:p-3 rounded-full bg-custom-pink font-semibold border-none shadow-none flex-shrink-0
-      text-xs sm:text-sm md:text-base
-      w-[80px] sm:w-[100px] md:w-[114px]
-      h-[36px] sm:h-[44px] md:h-[57px]
-    ">
-                    <span>Bog'lanish</span>
-                </Button>
-            </ul>
+
+                    </TabsHeader>
+
+                </Tabs>
+            </ThemeProvider>
         </div>
-
-
-
     );
 }
+
 export default Navigation;
