@@ -196,7 +196,7 @@ function Header() {
             className={`flex items-center bg-white text-black rounded-full px-3 py-1 overflow-hidden transition-all duration-700
     ${isInputFocused
                 ? "w-full sm:w-[400px] md:w-[460px] lg:w-[470px]"
-                : "w-[200px] sm:w-[250px]"
+                : "w-[250px] sm:w-[300px]"
               }
   `}
           >

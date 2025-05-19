@@ -124,7 +124,7 @@ function Navigation() {
     };
 
     return (
-        <div className="variatButtons sticky top-[120px] z-50 max-w-[660px] w-full sm:w-bg-white border-gray-200 mt-7 mx-auto">
+        <div className="variatButtons sticky top-[620px] z-50 max-w-[660px] w-full sm:w-bg-white border-gray-200 mt-7 mx-auto">
 
             <ThemeProvider value={theme}>
                 <Tabs value={activeTab} className="rounded-full gap-2 w-full border-2 border-gray-300">
