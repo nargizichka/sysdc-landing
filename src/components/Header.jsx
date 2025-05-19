@@ -81,6 +81,34 @@ function Header() {
   const [isInputFocused, setIsInputFocused] = React.useState(false);
   const inputRef = useRef(null);
 
+  const handleIconClick = () => {
+    if (inputRef.current) {
+      inputRef.current.focus();
+    }
+  };
+
+  const handleBlur = () => {
+    setTimeout(() => {
+
+      if (
+        document.activeElement !== inputRef.current &&
+        !document.activeElement?.closest("button")
+      ) {
+        setIsInputFocused(false);
+      }
+    }, 150);
+  };
+
+  const handleClear = (e) => {
+    e.preventDefault();
+    if (inputRef.current) {
+      inputRef.current.value = "";
+      inputRef.current.blur();
+    }
+    setIsInputFocused(false);
+  };
+
+
   React.useEffect(() => {
     const handleResize = () => {
       if (window.innerWidth >= 960) setOpenNav(false);
@@ -194,29 +222,29 @@ function Header() {
           {/* Инпут  Izlash */}
           <div
             className={`flex items-center bg-white text-black rounded-full px-3 py-1 overflow-hidden transition-all duration-700
-    ${isInputFocused
+        ${isInputFocused
                 ? "w-full sm:w-[400px] md:w-[460px] lg:w-[470px]"
                 : "w-[250px] sm:w-[300px]"
               }
-  `}
+      `}
           >
-            <MagnifyingGlassIcon className="w-5 h-5 shrink-0" />
+            <div onClick={handleIconClick} className="cursor-pointer">
+              <MagnifyingGlassIcon className="w-5 h-5 shrink-0" />
+            </div>
 
             <input
+              ref={inputRef}
               type="text"
               placeholder="Izlash..."
               onFocus={() => setIsInputFocused(true)}
-              onBlur={() => setTimeout(() => setIsInputFocused(false), 100)}
+              onBlur={handleBlur}
               className={`bg-transparent outline-none ml-2 text-sm sm:text-base w-full transition-opacity duration-500
-      ${isInputFocused ? "opacity-100" : "opacity-70"}`}
+          ${isInputFocused ? "opacity-100" : "opacity-70"}`}
             />
 
             {isInputFocused && (
               <button
-                onMouseDown={(e) => {
-                  e.preventDefault();
-                  setIsInputFocused(false);
-                }}
+                onMouseDown={handleClear}
                 className="ml-2 text-gray-600 hover:text-black transition-opacity duration-300 opacity-100"
               >
                 ✖
