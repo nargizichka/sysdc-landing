@@ -9,7 +9,7 @@ function Navigation() {
     const data = [
         {
             label: "Home",
-            value: "home",
+            value: "",
         },
         {
             label: "Domen",
@@ -21,11 +21,11 @@ function Navigation() {
         },
         {
             label: "Server",
-            value: "server",
+            value: "servers-rental",
         },
         {
             label: "VPS/VDS",
-            value: "vps/vds",
+            value: "vds",
         },
     ];
 
