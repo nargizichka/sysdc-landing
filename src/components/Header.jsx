@@ -1,6 +1,6 @@
 'use client';
 
-import React from "react";
+import React, { useRef } from "react";
 import {
   ThemeProvider,
   Navbar,
@@ -79,6 +79,35 @@ function Header() {
   const [lang, setLang] = React.useState("O'ZB");
   const [activeTab, setActiveTab] = React.useState("To'lov usuli");
   const [isInputFocused, setIsInputFocused] = React.useState(false);
+  const inputRef = useRef(null);
+
+  const handleIconClick = () => {
+    if (inputRef.current) {
+      inputRef.current.focus();
+    }
+  };
+
+  const handleBlur = () => {
+    setTimeout(() => {
+
+      if (
+        document.activeElement !== inputRef.current &&
+        !document.activeElement?.closest("button")
+      ) {
+        setIsInputFocused(false);
+      }
+    }, 150);
+  };
+
+  const handleClear = (e) => {
+    e.preventDefault();
+    if (inputRef.current) {
+      inputRef.current.value = "";
+      inputRef.current.blur();
+    }
+    setIsInputFocused(false);
+  };
+
 
   React.useEffect(() => {
     const handleResize = () => {
@@ -191,18 +220,40 @@ function Header() {
       <Tabs value={activeTab} className="sm:mt-3 w-full">
         <TabsHeader className="w-full sm:w-[400px] md:w-[460px] xs:mt-3 lg:w-[470px] h-14 sm:h-16 px-2 py-1 sm:p-2 mx-auto gap-2 transition-all">
           {/* Инпут  Izlash */}
-          <div className={`flex items-center bg-white text-black rounded-full px-3 py-1 w-full transition-all duration-300 ${isInputFocused ? "w-full" : "flex-2"}`}>
+          <div
+            className={`flex items-center bg-white text-black rounded-full px-3 py-1 overflow-hidden transition-all duration-700
+        ${isInputFocused
+                ? "w-full sm:w-[400px] md:w-[460px] lg:w-[470px]"
+                : "w-[250px] sm:w-[300px]"
+              }
+      `}
+          >
+            <div onClick={handleIconClick} className="cursor-pointer">
+              <MagnifyingGlassIcon className="w-5 h-5 shrink-0" />
+            </div>
 
-            <MagnifyingGlassIcon className="w-6 h-6 mr-2" />
             <input
+              ref={inputRef}
               type="text"
               placeholder="Izlash..."
               onFocus={() => setIsInputFocused(true)}
-              onBlur={() => setIsInputFocused(false)}
-              className={`bg-transparent outline-none w-full text-sm sm:text-base transition-all duration-300 ${isInputFocused ? "opacity-100" : "opacity-50"
-                }`}
+              onBlur={handleBlur}
+              className={`bg-transparent outline-none ml-2 text-sm sm:text-base w-full transition-opacity duration-500
+          ${isInputFocused ? "opacity-100" : "opacity-70"}`}
             />
+
+            {isInputFocused && (
+              <button
+                onMouseDown={handleClear}
+                className="ml-2 text-gray-600 hover:text-black transition-opacity duration-300 opacity-100"
+              >
+                ✖
+              </button>
+            )}
           </div>
+
+
+
 
 
           {!isInputFocused &&
