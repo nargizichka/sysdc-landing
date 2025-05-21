@@ -282,7 +282,7 @@ function Header() {
     <ThemeProvider>
       <Navbar className=" sticky z-50 top-0 mx-auto w-full border-none shadow-none font-inter px-0 mt-2">
         <div className="mx-auto flex max-w-[1280px] items-center justify-between  text-blue-gray-900">
-          <Typography as="a" href="#" className="font-medium block w-[120px] sm:w-[150px] md:w-[180px] lg:w-[196px]">
+          <Typography as="a" href="/" className="font-medium block w-[120px] sm:w-[150px] md:w-[180px] lg:w-[196px]">
             <div className="relative w-full h-auto">
               <Image
                 src="/photos/Logo.svg"

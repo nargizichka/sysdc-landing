@@ -4,12 +4,12 @@ import React from "react";
 
 function Navigation() {
 
-    const [activeTab, setActiveTab] = React.useState("hosting");
+    const [activeTab, setActiveTab] = React.useState("");
 
     const data = [
         {
             label: "Home",
-            value: "home",
+            value: "",
         },
         {
             label: "Domen",
