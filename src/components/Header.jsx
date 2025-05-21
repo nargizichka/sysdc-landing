@@ -77,7 +77,7 @@ function Header() {
 
   const [openNav, setOpenNav] = React.useState(false);
   const [lang, setLang] = React.useState("O'ZB");
-  const [activeTab, setActiveTab] = React.useState("To'lov usuli");
+  const [activeTab, setActiveTab] = React.useState("");
   const [isInputFocused, setIsInputFocused] = React.useState(false);
   const inputRef = useRef(null);
 
@@ -118,9 +118,9 @@ function Header() {
   }, []);
 
   const tabsData = [
-    { label: "Izlash", value: "Izlash", icon: MagnifyingGlassIcon },
-    { label: "To'lov usuli", value: "To'lov usuli", icon: UserCircleIcon },
-    { label: "Hamkorlar", value: "Hamkorlar", icon: Cog6ToothIcon },
+    { label: "Izlash", value: "Izlash", },
+    { label: "To'lov usuli", value: "To'lov usuli", },
+    { label: "Hamkorlar", value: "Hamkorlar", },
   ];
 
   const theme = {
@@ -219,7 +219,7 @@ function Header() {
     <ThemeProvider value={theme}>
       <Tabs value={activeTab} className="sm:mt-3 w-full">
         <TabsHeader className="w-full sm:w-[400px] md:w-[460px] xs:mt-3 lg:w-[470px] h-14 sm:h-16 px-2 py-1 sm:p-2 mx-auto gap-2 transition-all">
-          {/* Инпут  Izlash */}
+          {/* Input Izlash */}
           <div
             className={`flex items-center bg-white text-black rounded-full px-3 py-1 overflow-hidden transition-all duration-700
         ${isInputFocused
@@ -257,17 +257,15 @@ function Header() {
 
 
           {!isInputFocused &&
-            tabsData.slice(1).map(({ label, value, icon }) => (
+            tabsData.slice(1).map(({ label, value }) => (
               <Tab
                 key={value}
                 value={value}
                 onClick={() => setActiveTab(value)}
                 className={activeTab === value ? "text-gray-900" : ""}
               >
-                <div className="flex flex-col sm:flex-row items-center justify-center gap-2 font-inter font-semibold text-sm sm:text-base md:text-[17px]">
-                  {React.createElement(icon, {
-                    className: "w-4 h-4 sm:w-5 sm:h-5",
-                  })}
+                <div className="flex flex-col sm:flex-row items-center justify-center gap-1 font-inter font-semibold text-sm sm:text-base md:text-[17px]">
+
                   {label}
                 </div>
 
