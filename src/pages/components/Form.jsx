@@ -2,7 +2,7 @@ import { Button, Typography } from "@material-tailwind/react";
 
 const Form = () => {
   return (
-    <div className="w-full max-w-[1440px] mx-auto p-6 lg:px-20 mt-7 flex flex-col lg:flex-row  gap-5">
+    <div className="w-full max-w-[1440px] mx-auto py-6  mt-7 flex flex-col lg:flex-row  gap-5">
       <div className="flex-1">
         <Typography
           variant="h1"
