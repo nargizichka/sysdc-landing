@@ -14,3 +14,14 @@
     scrollbar-width: none;
 
 }
+
+.align-content {
+  @apply max-w-[1332px] w-[93vw] mx-auto;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  color: black  ;
+}
