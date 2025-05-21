@@ -3,7 +3,7 @@ import Image from "next/image";
 
 function HeroSection() {
   return (
-    <div className="max-w-[1440px] mx-auto mb-6 lg:mb-8 lg:px-20 w-full bg-white">
+    <div className="max-w-[1440px] mx-auto mb-6 lg:mb-8  w-full bg-white">
       <div className="relative flex items-center justify-center lg:justify-between lg:pl-[90px] lg:pr-[103px] lg:rounded-[40px] bg-transparent lg:bg-black text-white md:justify-between">
         <div className="relative z-10 w-full lg:w-[545px] overflow-hidden flex flex-col items-center justify-center lg:items-start pt-[73px] pb-[90px] px-7  lg:px-0 lg:py-14">
           <Typography
