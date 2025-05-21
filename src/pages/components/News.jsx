@@ -60,10 +60,10 @@ function News() {
   }, []);
 
   return (
-    <div className="max-w-[1440px] mx-auto w-full lg:px-20 mt-7">
+    <div className="max-w-[1440px] mx-auto w-full  mt-7">
       <Typography
         variant="h1"
-        className="font-semibold px-6 text-2xl lg:text-[50px] mb-[40px] font-outfit"
+        className="font-semibold  text-2xl lg:text-[50px] mb-[40px] font-outfit"
       >
         Yangiliklar
       </Typography>
@@ -96,7 +96,7 @@ function News() {
               key={index}
               className="flex flex-col items-center h-full"
             >
-                {card(item)}
+              {card(item)}
             </SwiperSlide>
           ))}
         </Swiper>
