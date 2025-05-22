@@ -10,14 +10,16 @@ import Registration from "./components/Registration";
 export default function Domen() {
   return (
     <>
-      <DomainHeader />
-      <SearchBar />
-      <Navigation />
-      <Offers />
-      <Solutions />
-      <Registration />
-      <Inducement />
-      <FAQs />
+      <div>
+        <DomainHeader />
+        <SearchBar />
+        <Navigation />
+        <Offers />
+        <Solutions />
+        <Registration />
+        <Inducement />
+        <FAQs />
+      </div>
     </>
   );
 }

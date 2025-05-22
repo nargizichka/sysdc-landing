@@ -11,16 +11,17 @@ import Testimonials from "./components/Testimonials";
 export default function Home() {
   return (
     <>
-
-      <HeroSection />
-      <Navigation />
-      <Inducement />
-      <Services />
-      <News />
-      <Testimonials />
-      <Clients />
-      <FAQs />
-      <Form />
+      <div>
+        <HeroSection />
+        <Navigation />
+        <Inducement />
+        <Services />
+        <News />
+        <Testimonials />
+        <Clients />
+        <FAQs />
+        <Form />
+      </div>
     </>
   );
 }
