@@ -7,6 +7,17 @@ module.exports = withMT({
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
-  theme: {},
-  plugins: [],
+  theme: {
+    extend: {
+      colors: {
+        "custom-pink": "#ee2f5e",
+        "milky-white": "#F5F6FA",
+      },
+      fontFamily: {
+        inter: ['"Inter", sans-serif'],
+        outfit: ['"Outfit", sans-serif'],
+      },
+    },
+  },
+  plugins: [require("@tailwindcss/line-clamp")],
 });
