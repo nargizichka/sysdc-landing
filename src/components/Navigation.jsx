@@ -14,19 +14,19 @@ function Navigation() {
         },
         {
             label: "Domen",
-            value: "domen",
+            value: "/domen",
         },
         {
             label: "Hosting",
-            value: "hosting",
+            value: "/hosting",
         },
         {
             label: "Server",
-            value: "servers-rental",
+            value: "/servers-rental",
         },
         {
             label: "VPS/VDS",
-            value: "vds",
+            value: "/vds",
         },
     ];
 
@@ -133,7 +133,7 @@ function Navigation() {
                     <TabsHeader className="min-h-[65px] flex flex-row items-center justify-between overflow-x-auto no-scrollbar gap-2">
 
                         {data.map(({ label, value }) => (
-                            <Link key={value} href={`/${value}`} passHref>
+                            <Link key={value} href={value} passHref>
                                 <Tab
                                     key={value}
                                     value={value}
