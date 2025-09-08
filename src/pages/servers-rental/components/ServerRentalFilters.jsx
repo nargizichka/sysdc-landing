@@ -170,7 +170,7 @@ function ServerRentalFilters() {
             <Button
               size="sm"
               variant="outlined"
-              className="flex items-center justify-between w-full h-[60px] text-lg sm:text-xl md:text-2xl font-medium font-outfit normal-case px-4"
+              className="bg-white flex items-center justify-between w-full h-[60px] text-lg sm:text-xl md:text-2xl font-medium font-outfit normal-case px-4"
             >
               <div className="flex items-center gap-2">
                 <img
@@ -382,7 +382,7 @@ function ServerRentalFilters() {
       <div className="months w-full max-w-[954px] ">
         <ThemeProvider value={theme}>
           <Tabs value={activeTab} onChange={(value) => setActiveTab(value)}>
-            <TabsHeader className="h-[60px] flex items-center justify-between w-full max-w-[954px]">
+            <TabsHeader className="h-[60px] flex items-center justify-between max-w-[954px] mx-2">
               {data.map(({ label, value }) => (
                 <Tab
                   key={value}
