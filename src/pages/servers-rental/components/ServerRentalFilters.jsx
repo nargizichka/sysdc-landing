@@ -163,7 +163,7 @@ function ServerRentalFilters() {
   };
 
   return (
-    <div className="bg-[#F5F6FA]   flex justify-between rounded-3xl w-full max-w-[1280px] mx-auto p-4 mt-12 ">
+    <div className="bg-[#F5F6FA] md:flex md:justify-between rounded-3xl w-full max-w-[1280px] mx-auto p-4 mt-12 ">
       <div className="flex flex-col gap-4 w-full max-w-[272px]">
         <Menu open={openMenu} handler={setOpenMenu}>
           <MenuHandler>
@@ -382,7 +382,7 @@ function ServerRentalFilters() {
       <div className="months w-full max-w-[954px] ">
         <ThemeProvider value={theme}>
           <Tabs value={activeTab} onChange={(value) => setActiveTab(value)}>
-            <TabsHeader className="h-[60px] flex items-center justify-between w-full max-w-[954px]">
+            <TabsHeader className="h-[60px] flex items-center justify-between w-full max-w-[954px] mt-6 sm:mt-0">
               {data.map(({ label, value }) => (
                 <Tab
                   key={value}
