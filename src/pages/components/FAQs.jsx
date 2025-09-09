@@ -27,12 +27,12 @@ const faqData = [
 
 const FAQs = () => {
   return (
-    <div className="max-w-[1440px] mx-auto w-full py-6  mt-7">
+    <div className="max-w-[1440px] mx-auto w-full py-2  mt-2">
       <Typography
         variant="h1"
-        className="font-semibold text-2xl lg:text-[50px] mb-[40px] font-outfit"
+        className="font-semibold text-2xl lg:text-[50px] mb-[35px] font-outfit"
       >
-        Ko'p so'raladigan savollar
+        Ko&apos;p so&apos;raladigan savollar
       </Typography>
       <ul className="flex 2xl:flex-nowrap justify-center flex-col lg:flex-row">
         <li className="flex flex-col">
