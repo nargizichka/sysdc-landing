@@ -49,7 +49,13 @@ function LanguageMenu({ lang, setLang, openMenu, setOpenMenu }) {
           className="flex items-center gap-2 border-0 font-inter text-base font-semibold justify-center"
         >
           {lang}
-       
+          <Image
+            src={currentLang?.flag || "/flags/unknown.png"}
+            alt={lang}
+            width={18}
+            height={12}
+            className="rounded-sm"
+          />
           <ChevronDownIcon
             strokeWidth={2.5}
             className={`h-3.5 w-3.5 transition-transform ${
@@ -128,7 +134,7 @@ function Header() {
 
   React.useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth >= 960) setOpenNav(false);
+      if (window.innerWidth >= 1140) setOpenNav(false);
     };
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
@@ -269,6 +275,10 @@ function Header() {
             )}
           </div>
 
+
+
+
+
           {!isInputFocused &&
             tabsData.slice(1).map(({ label, value }) => (
               <Tab
@@ -334,7 +344,7 @@ function Header() {
         {/* Mobile version */}
         <Collapse open={openNav}>
           {tabsList}
-          <div className="flex w-full flex-nowrap items-center justify-center gap-x-4 lg:hidden mt-4 px-4">
+          <div className="flex w-full bg-red-400 flex-nowrap items-center justify-center gap-x-4 lg:hidden mt-4 px-4">
             <LoginButton />
             <LanguageMenu
               lang={lang}

@@ -82,26 +82,26 @@ const OvalCard = () => {
 const
   Registration = () => {
     return (
-      <div className="max-w-[1440px] mx-auto w-full p-6 lg:px-20 mb-6 lg:mb-[120px]">
+      <div className="relative bg-white p-4 sm:p-6 lg:p-10 rounded-xl shadow-md w-full">
         <Typography
           variant="h1"
-          className="font-semibold text-2xl lg:text-[50px] leading-[100%] mb-[40px] font-outfit"
+          className="w-full grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4 sm:gap-5 lg:gap-8"
         >
           Bepul ro'yxatdan o'tish <br />
           va domenni yangilash
         </Typography>
-        <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div className="z">
           <OvalCard />
           <BigCard
             title="Domen uchun SSL sertifikati"
             desc="Saytingizni himoya qilish va serp pozitsiyalarini yaxshilash uchun SSL-ni domenga o'rnating. Tegishli SSL - ni tanlang — bepul Let's Encrypt-dan Rapid CA tomonidan moliyaviy kafolatlangan sertifikatlargacha."
             subdesc="Va SSL Timeweb Pro sertifikatiga buyurtma berishda biz barcha o'rnatish va sozlashni o'zimizga olamiz."
-            imgSettings={{
-              src: "/images/domain_lock.png",
-              size: 458,
-              position: "-bottom-40 -right-20 scale-[120%]",
-              className: "absolute z-0",
-            }}
+           imgSettings={{
+            src: "/images/domain_lock.png",
+            size: 458, 
+            className: "absolute z-0 w-full max-w-[300px] lg:max-w-[458px] object-contain",
+            position: "-bottom-20 -right-10 lg:-bottom-40 lg:-right-20 scale-[100%] lg:scale-[120%]"
+          }}
             link={{
               href: "#",
               title: "Sertifikatni tanlang",
@@ -113,11 +113,11 @@ const
             title="Universal boshqarish paneli"
             desc="Sizning barcha xizmatlaringiz bitta boshqaruv panelida. Bizning panelimizning qulay interfeysida domenlar, xosting, saytlar, pochta, SSL va boshqa xizmatlar bilan ishlang."
             imgSettings={{
-              src: "/images/domain_folder.png",
-              size: 458,
-              position: "-bottom-32 -right-12",
-
-            }}
+            src: "/images/domain_lock.png",
+            size: 458, 
+            className: "absolute z-0 w-full max-w-[300px] lg:max-w-[458px] object-contain",
+            position: "-bottom-20 -right-10 lg:-bottom-40 lg:-right-20 scale-[100%] lg:scale-[120%]"
+          }}
           />
         </div>
       </div>
