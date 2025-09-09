@@ -66,7 +66,7 @@ function FreeRemoteITTeam() {
           {cards.map((card, index) => (
             <div
               key={index}
-              className="flex flex-col items-start gap-6 p-8 w-full   max-w-[610px] min-h-[415px] bg-[#F5F6FA] rounded-3xl"
+              className="flex flex-col items-start gap-6 px-4 py-8 md:p-8 w-full   max-w-[610px] md:min-h-[415px] bg-[#F5F6FA] rounded-3xl"
             >
               <Image
                 width={80}

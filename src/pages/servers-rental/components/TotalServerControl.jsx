@@ -31,7 +31,7 @@ function TotalServerControl() {
         {/* Карточки */}
         <div className="w-full flex flex-col lg:flex-row items-center lg:items-start justify-center md:justify-between gap-4 flex-wrap">
           {/* Карточка 1 */}
-          <Card className="sm:w-[412px] min-h-[528px] bg-[#F5F6FA] rounded-xl">
+          <Card className="sm:w-[412px] md:min-h-[528px] bg-[#F5F6FA] rounded-xl">
             <CardBody className="max-w-[350px] mx-auto lg:text-left">
               <Typography
                 variant="h2"
@@ -53,7 +53,7 @@ function TotalServerControl() {
           </Card>
 
           {/* Карточка 2 */}
-          <Card className=" sm:w-[412px] min-h-[528px] bg-[#F5F6FA] rounded-xl">
+          <Card className=" sm:w-[412px] md:min-h-[528px] bg-[#F5F6FA] rounded-xl">
             <CardBody className="max-w-[350px] mx-auto lg:text-left">
               <Typography
                 variant="h5"
@@ -79,7 +79,7 @@ function TotalServerControl() {
           </Card>
 
           {/* Карточка 3 */}
-          <Card className=" sm:w-[412px] min-h-[528px] bg-[#F5F6FA] rounded-xl">
+          <Card className=" sm:w-[412px] md:min-h-[528px] bg-[#F5F6FA] rounded-xl">
             <CardBody className="max-w-[350px] mx-auto lg:text-left">
               <Typography
                 variant="h5"

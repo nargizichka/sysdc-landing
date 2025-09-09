@@ -88,7 +88,7 @@ function TrustedEquipment() {
               <Card
                 key={index}
                 shadow={false}
-                className="h-auto w-full max-w-[630px] min-h-[485px] bg-[#F5F6FA] bg-no-repeat bg-right-bottom flex items-start rounded-3xl  p-5"
+                className="h-auto w-full max-w-[630px] min-h-[485px] bg-[#F5F6FA] bg-no-repeat bg-right-bottom flex items-start rounded-3xl py-2 md:p-5"
                 style={{
                   backgroundImage: `url('${card.img}')`,
                   backgroundSize: `clamp(${card.size.base}, 10vw, ${card.size.md})`,

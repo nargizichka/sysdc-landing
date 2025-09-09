@@ -18,7 +18,7 @@ function DataResponsibility() {
 
         {""}
         <div className="flex items-center justify-between flex-wrap gap-4 sm:justify-center">
-          <div className="flex flex-col items-start gap-6 p-8 w-full   max-w-[610px] min-h-[415px] bg-[#F5F6FA] rounded-3xl">
+          <div className="flex flex-col items-start gap-6 px-4 py-8 md:p-8 w-full   max-w-[610px] md:min-h-[415px] bg-[#F5F6FA] rounded-3xl">
             <Image
               width={80}
               height={80}
@@ -43,7 +43,7 @@ function DataResponsibility() {
             </div>
           </div>
 
-          <div className="flex flex-col items-start gap-6 p-8 w-full   max-w-[610px] min-h-[415px] bg-[#F5F6FA] rounded-3xl">
+          <div className="flex flex-col items-start gap-6 px-4 py-8 md:p-8 w-full   max-w-[610px] md:min-h-[415px] bg-[#F5F6FA] rounded-3xl">
             <Image
               width={80}
               height={80}
@@ -56,7 +56,7 @@ function DataResponsibility() {
                 variant="h3"
                 className="text-[28px] sm:text-[30px] md:text-[32px] font-outfit font-medium text-black"
               >
-                Yuqori <br />
+                Yuqori <br className="hidden md:flex"/>
                 ish vaqti
               </Typography>
               <Typography
@@ -112,7 +112,7 @@ function DataResponsibility() {
             ].map((item, index) => (
               <div
                 key={index}
-                className="flex flex-col items-start gap-4 p-5 sm:p-6 bg-[#FFFFFF] rounded-3xl w-full sm:w-[calc(50%-8px)] lg:w-[285px] min-h-[270px]"
+                className="flex flex-col items-start gap-4 p-5 sm:p-6 bg-[#FFFFFF] rounded-3xl w-full sm:w-[calc(50%-8px)] lg:w-[285px] md:min-h-[270px]"
               >
                 <Typography
                   variant="h3"
@@ -185,7 +185,7 @@ function DataResponsibility() {
           ].map(({ img, title, text }, index) => (
             <div
               key={index}
-              className="flex flex-col items-start gap-6 p-8 bg-[#F5F6FA] rounded-3xl min-h-[487px] max-w-[400px] "
+              className="flex flex-col items-start gap-6 px-4 py-8 md:p-8 bg-[#F5F6FA] rounded-3xl md:min-h-[487px] max-w-[400px] "
             >
               <Image
                 width={64}

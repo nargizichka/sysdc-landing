@@ -108,7 +108,7 @@ function ServerIncludes() {
               <Typography
                 variant="h2"
                 color="black"
-                className="mt-6 flex justify-start gap-1 text-4xl font-semibold normal-case font-outfit"
+                className="mt-6 flex justify-start gap-1 text-3xl md:text-4xl font-semibold normal-case font-outfit"
               >
                 Bepul
               </Typography>
@@ -125,7 +125,7 @@ function ServerIncludes() {
                     <span className="rounded-full border border-white/20 bg-white/20 p-1">
                       <CheckIcon />
                     </span>
-                    <Typography className="font-normal text-2xl font-outfit text-black">
+                    <Typography className="font-normal text-xl md:text-2xl font-outfit text-black">
                       {item}
                     </Typography>
                   </li>
@@ -144,7 +144,7 @@ function ServerIncludes() {
               <Typography
                 variant="h2"
                 color="black"
-                className="mt-6 flex justify-start gap-1 font-outfit text-4xl font-semibold normal-case"
+                className="mt-6 flex justify-start gap-1 font-outfit text-3xl md:text-4xl font-semibold normal-case"
               >
                 Ko’proq sotib olishingiz mumkin
               </Typography>
@@ -162,7 +162,7 @@ function ServerIncludes() {
                     <span className="rounded-full border border-white/20 bg-white/20 p-1">
                       <PlusIcon />
                     </span>
-                    <Typography className="font-normal text-2xl font-outfit text-black">
+                    <Typography className="font-normal text-xl md:text-2xl font-outfit text-black">
                       {item}
                     </Typography>
                   </li>
