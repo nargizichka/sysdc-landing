@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 export default function App({ Component, pageProps }) {
   return (
     <ThemeProvider>
-      <div className="container w-[85%] mx-auto ">
+      <div className="w-[85%] mx-auto">
         <Header />
         <Component {...pageProps} />
         <Footer />

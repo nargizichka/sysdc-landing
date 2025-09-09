@@ -126,10 +126,12 @@ function Navigation() {
 
     return (
 
-        <div className="variatButtons sticky top-[120px] z-50 max-w-[660px] w-full sm:w-bg-white border-gray-200 mt-7 mx-auto">
+        <div className="variatButtons fixed bottom-4 left-1/2 transform -translate-x-1/2
+                w-full max-w-[680px] h-[80px] bg-[#F5F6FA]/90  border-[#C7C6D2]
+                rounded-[70px] p-[4px] flex gap-[10px] z-50">
 
             <ThemeProvider value={theme}>
-                <Tabs value={activeTab} className="rounded-full gap-2 w-full border-2 border-gray-300">
+                <Tabs value={activeTab} className="rounded-full  gap-2 w-full border-2 border-gray-300">
                     <TabsHeader className="min-h-[65px] flex flex-row items-center justify-between overflow-x-auto no-scrollbar gap-2">
 
                         {data.map(({ label, value }) => (

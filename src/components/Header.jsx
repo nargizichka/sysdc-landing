@@ -49,7 +49,13 @@ function LanguageMenu({ lang, setLang, openMenu, setOpenMenu }) {
           className="flex items-center gap-2 border-0 font-inter text-base font-semibold justify-center"
         >
           {lang}
-       
+          <Image
+            src={currentLang?.flag || "/flags/unknown.png"}
+            alt={lang}
+            width={18}
+            height={12}
+            className="rounded-sm"
+          />
           <ChevronDownIcon
             strokeWidth={2.5}
             className={`h-3.5 w-3.5 transition-transform ${
@@ -268,6 +274,10 @@ function Header() {
               </button>
             )}
           </div>
+
+
+
+
 
           {!isInputFocused &&
             tabsData.slice(1).map(({ label, value }) => (
