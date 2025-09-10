@@ -20,7 +20,7 @@ function HeroSection() {
             Tezlik, xavfsizlik va uzluksiz ish faoliyati bilan mukammal xizmatni
             tanlang!
           </Typography>
-          <div className="flex flex-wrap gap-[10px] mt-12 lg:mt-20">
+          <div className="flex gap-[10px] mt-12 lg:mt-20 w-full">
             <Button className="font-inter text-xs p-0 lg:text-xl capitalize inline-block w-[114px] lg:w-[160px] h-[44px] lg:h-[64px]  rounded-full bg-custom-pink font-semibold border-none shadow-none">
               <span>Bog'lanish</span>
             </Button>
@@ -33,7 +33,7 @@ function HeroSection() {
           className="
     hidden lg:block
     absolute top-0 right-10
-    w-[414px] h-[438px]
+    w-[375px] h-[392px]
     bg-[url('/images/HeroBack.jpeg')] bg-cover bg-center
     
   "
