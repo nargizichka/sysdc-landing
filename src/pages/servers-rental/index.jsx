@@ -17,6 +17,7 @@ import ReadyToRentServer from "./components/ReadyToRentServer";
 import FAQs from "./components/FAQs";
 import ContactUs from "./components/ContactUs";
 import PartnerBrands from "./components/PartnerBrands";
+import Navigation from "@/components/Navigation";
 
 function ServersRental() {
   return (
@@ -24,6 +25,7 @@ function ServersRental() {
       <ServerRentalButtons />
       <ServerRentalFilters />
       <OrderRequest />
+      <Navigation />
       <UnlimitedDedicatedServers />
       <DeploymentAdvantages />
       <FiveDayFreeTrial />
