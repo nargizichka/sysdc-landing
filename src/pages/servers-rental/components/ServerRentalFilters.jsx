@@ -163,7 +163,7 @@ function ServerRentalFilters() {
   };
 
   return (
-    <div className="bg-[#F5F6FA]   flex justify-between rounded-3xl w-full max-w-[1280px] mx-auto p-4 mt-12 ">
+    <div className="bg-[#F5F6FA] md:flex md:justify-between rounded-3xl w-full max-w-[1280px] mx-auto p-4 mt-12 ">
       <div className="flex flex-col gap-4 w-full max-w-[272px]">
         <Menu open={openMenu} handler={setOpenMenu}>
           <MenuHandler>

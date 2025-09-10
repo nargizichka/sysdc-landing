@@ -8,32 +8,38 @@ function HeroSection() {
         <div className="relative z-10 w-full lg:w-[545px] overflow-hidden flex flex-col items-center justify-center lg:items-start pt-[73px] pb-[90px] px-7  lg:px-0 lg:py-14">
           <Typography
             as="h1"
-            className="font-bold lg:font-extrabold font-outfit text-3xl lg:text-6xl flex flex-col items-center lg:items-start gap-[10px]"
+            className="font-bold lg:font-extrabold font-outfit text-2xl lg:text-6xl flex flex-col items-center lg:items-start gap-[6px]"
           >
             <span>Eng ishonchli</span>
             <span>Hosting Xizmati!</span>
           </Typography>
           <Typography
             as="p"
-            className="font-inter font-semibold text-base lg:text-lg text-center lg:text-start mt-6 lg:mt-[10px]"
+            className="font-inter font-semibold text-sm lg:text-lg text-center lg:text-start mt-6 lg:mt-[10px]"
           >
             Tezlik, xavfsizlik va uzluksiz ish faoliyati bilan mukammal xizmatni
             tanlang!
           </Typography>
-          <div className="flex flex-wrap gap-[10px] mt-12 lg:mt-20">
-            <Button className="font-inter text-xs p-0 lg:text-xl capitalize inline-block w-[114px] lg:w-[160px] h-[44px] lg:h-[64px]  rounded-full bg-custom-pink font-semibold border-none shadow-none">
-              <span>Bog'lanish</span>
+          <div className="flex gap-[12px] mt-10 lg:mt-20">
+            <Button className="font-inter text-xs capitalize inline-block w-[114px] h-[44px] rounded-[22px] bg-custom-pink font-semibold border-none shadow-none opacity-100 p-[13px_22px]" style={{ angle: '0deg' }}>
+              <span className="text-[12px] leading-[16px]">Bog&apos;lanish</span>
+              
             </Button>
-            <Button className="font-inter text-xs p-0 lg:text-xl capitalize inline-block w-[171px] lg:w-[227px] h-[44px] lg:h-[64px]  rounded-full bg-black border border-white font-semibold shadow-none">
-              <span>Ko'proq ma'lumot</span>
-            </Button>
+           <Button
+             className="font-inter text-xs capitalize flex items-center justify-center w-[114px] h-[44px] rounded-[22px] bg-black border border-white font-semibold shadow-none p-[13px_22px]"
+             >
+                 <span className="text-[9px] font-medium whitespace-nowrap">
+                          Ko&apos;proq ma&apos;lumot
+                   </span>
+           </Button>
+
           </div>
         </div>
         <div
           className="
     hidden lg:block
     absolute top-0 right-10
-    w-[414px] h-[438px]
+    w-[375px] h-[392px]
     bg-[url('/images/HeroBack.jpeg')] bg-cover bg-center
     
   "

@@ -22,14 +22,14 @@ function Services() {
   }, []);
 
   return (
-    <div className="max-w-[1440px] mx-auto w-full  mt-7">
+    <div className="max-w-[1440px] mx-auto w-full  mt-6">
       <Typography
         variant="h1"
-        className="font-semibold text-2xl lg:text-[50px] mb-[40px] font-outfit"
+        className="font-semibold text-2xl lg:text-[40px] mb-[20px] font-outfit"
       >
         Bizning xizmatlarimiz
       </Typography>
-      <div className="flex flex-wrap 2xl:flex-nowrap flex-col justify-center gap-5">
+      <div className="flex flex-wrap 2xl:flex-nowrap flex-col justify-center gap-2">
         <ul className="flex justify-center gap-5 flex-col xl:flex-row">
           <li className="flex flex-col items-center">
             <Card
@@ -45,20 +45,20 @@ function Services() {
                 <div className="to-bg-black-10 absolute inset-0 h-full w-full bg-[#020F15]/20" />
               </CardHeader>
 
-              <CardBody className="relative p-3 md:py-14 md:px-12">
-                <Button className="font-inter text-xs mb-9 lg:text-xl capitalize inline-block w-[114px] lg:w-[133px] h-[44px] lg:h-[60px]  rounded-full bg-white text-black font-semibold border-none shadow-none">
+              <CardBody className="relative p-3 md:py-14 md:px-12 mb-4 ml-2 ">
+                <Button className=" font-inter text-xs mb-4 lg:text-xl capitalize inline-block w-[120px] lg:w-[133px] h-[36px] lg:h-[60px]  rounded-full bg-white text-black font-semibold border-none shadow-none">
                   <span>Ko'proq</span>
                 </Button>
                 <Typography
                   variant="h2"
-                  className="mb-4 text-white text-2xl text-[40px]"
+                  className="mb-4 text-white text-2xl text-[20px]"
                 >
                   Server
                 </Typography>
                 <Typography
                   variant="paragraph"
                   color="white"
-                  className=" text-sm lg:text-xl font-extralight leading-[1.5]"
+                  className=" text-md lg:text-xl font-extralight leading-[1.5] "
                 >
                   Bizning serverlarimiz Germaniya, Rossiya va boshqa yirik
                   davlatlarning ishonchli ma'lumot markazlarida joylashgan.
