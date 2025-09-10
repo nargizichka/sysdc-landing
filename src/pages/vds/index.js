@@ -10,6 +10,7 @@ export default function VDS() {
     <div className="align-content">
       <h1 className="lg:text-[70px] lg:leading-[88px]  font-semibold max-w-[787px] w-full mx-auto mb-[63px] text-center">
         SSD disklarida VPS/VDS hosting
+        
       </h1>
       <div className="flex flex-col gap-[120px]">
         <FilterData />
