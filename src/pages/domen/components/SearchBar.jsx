@@ -22,15 +22,36 @@ const SearchBar = ({ subInfo = subDesc() }) => {
     <div className="max-w-[1440px] mx-auto mb-6 lg:mb-[90px] px-4 lg:px-20 w-full flex justify-center flex-col gap-5 md:gap-[30px]">
       <form
         action=""
-        className="w-full flex flex-col sm:flex-row items-center gap-2 sm:gap-[10px] p-2 sm:pr-[30px] border border-[#C7C6D2] focus:!border-b-gray-900 focus:!border-b-2 rounded-[10px] hover:!border-gray-900"
+        className="w-full flex flex-col sm:flex-row items-center gap-2 sm:gap-3 p-2 sm:pr-6 border border-[#C7C6D2] focus:!border-b-gray-900 focus:!border-b-2 rounded-[10px] hover:!border-gray-900"
       >
         <input
           type="text"
-          placeholder="Domen yoki so'zni kiritning"
-          className="h-14 sm:h-16 lg:h-[90px] w-full rounded-[10px] px-[20px] py-[14px] outline-none placeholder:text-[#ADA6A6] placeholder:text-base sm:placeholder:text-lg lg:placeholder:text-2xl text-base sm:text-xl"
+          placeholder="Domen yoki so'zni kiriting"
+          className="
+            h-10 sm:h-11 lg:h-12
+            w-full 
+            rounded-[8px] 
+            px-3 py-1.5 
+            outline-none 
+            placeholder:text-[#ADA6A6] 
+            placeholder:text-sm sm:placeholder:text-base lg:placeholder:text-base 
+            text-sm sm:text-base
+          "
         />
-        <Button className="w-full sm:w-[120px] lg:w-[160px] h-[40px] sm:h-[50px] lg:h-[60px] rounded-[10px] bg-custom-pink font-normal text-sm sm:text-base border-none shadow-none capitalize">
-          <span>Tekshirish</span>
+        <Button
+          className="
+            w-full sm:w-[110px] lg:w-[140px] 
+            h-10 sm:h-11 lg:h-12
+            rounded-[8px] 
+            bg-custom-pink 
+            font-medium 
+            text-sm sm:text-base 
+            border-none 
+            shadow-none 
+            capitalize
+          "
+        >
+          Tekshirish
         </Button>
       </form>
       <>{subInfo}</>
