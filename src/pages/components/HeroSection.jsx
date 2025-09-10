@@ -39,7 +39,7 @@ function HeroSection() {
           className="
     hidden lg:block
     absolute top-0 right-10
-    w-[414px] h-[438px]
+    w-[375px] h-[392px]
     bg-[url('/images/HeroBack.jpeg')] bg-cover bg-center
     
   "
