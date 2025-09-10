@@ -55,20 +55,20 @@ function Inducement() {
     <div className=" max-w-[1440px] mx-auto w-full p-6 lg:px-20 mb-6 lg:mb-[120px]">
       <Typography
         variant="h1"
-        className="font-semibold text-2xl lg:text-[50px] mb-[20px] font-outfit"
+        className="font-semibold  text-2xl md:text-4xl lg:text-6xl mb-[20px] font-outfit"
       >
         Nega biz bilan yaxshi
       </Typography>
       <Typography
         variant="paragraph"
-        className="font-medium lg:text-2xl mb-[40px] font-outfit"
+        className="font-medium text-sm md:text-xl lg:text-2xl mb-[40px] font-outfit"
       >
         Biz bilan siz har qanday murakkablikdagi sayt uchun hostingni sotib
         olishingiz mumkin: <br />
         oddiy tashrif qog'ozidan tortib to murakkabgacha, 1C-Bitrix-ga
         asoslangan dasturlar.
       </Typography>
-      <ul className="flex flex-wrap justify-center gap-5 flex-col lg:flex-row">
+      <ul className="gap-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
         {features.map(({ id, title, description, icon: Icon }) => (
           <li key={id} className="flex flex-col items-center">
             <InducementCard
