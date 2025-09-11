@@ -134,7 +134,7 @@ function Header() {
 
   React.useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth >= 960) setOpenNav(false);
+      if (window.innerWidth >= 1140) setOpenNav(false);
     };
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
@@ -344,7 +344,7 @@ function Header() {
         {/* Mobile version */}
         <Collapse open={openNav}>
           {tabsList}
-          <div className="flex w-full flex-nowrap items-center justify-center gap-x-4 lg:hidden mt-4 px-4">
+          <div className="flex w-full bg-red-400 flex-nowrap items-center justify-center gap-x-4 lg:hidden mt-4 px-4">
             <LoginButton />
             <LanguageMenu
               lang={lang}
