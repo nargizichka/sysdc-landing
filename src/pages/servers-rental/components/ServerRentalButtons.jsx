@@ -17,28 +17,6 @@ function ServerRentalButtons() {
 
   const [activeTab, setActiveTab] = React.useState("hosting");
 
-  const data = [
-    {
-      label: "Home",
-      value: "home",
-    },
-    {
-      label: "Domen",
-      value: "domen",
-    },
-    {
-      label: "Hosting",
-      value: "hosting",
-    },
-    {
-      label: "Server",
-      value: "server",
-    },
-    {
-      label: "VPS/VDS",
-      value: "vps/vds",
-    },
-  ];
 
   const theme = {
     tab: {
@@ -161,21 +139,7 @@ function ServerRentalButtons() {
             className="rounded-full gap-2   w-[660px] border-2 border-gray-300"
           >
             <TabsHeader className=" min-h-[65px]  flex flex-col items-center justify-between mx-auto  sm:flex-row">
-              {data.map(({ label, value }) => (
-                <Tab
-                  key={value}
-                  value={value}
-                  onClick={() => setActiveTab(value)}
-                  className={activeTab === value ? "text-[#292929]" : ""}
-                >
-                  <div
-                    className="flex items-center justify-center gap-2 font-inter font-semibold 
-              text-sm sm:text-base md:text-base lg:text-lg"
-                  >
-                    {label}
-                  </div>
-                </Tab>
-              ))}
+            
 
               <Button
                 className="rounded-full bg-[#EE2F5E] py-1 px-4 

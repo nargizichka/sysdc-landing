@@ -1,3 +1,4 @@
+import Navigation from "@/components/Navigation";
 import Accessory from "./components/Accessory";
 import FilterData from "./components/FilterData";
 import ForBusnes from "./components/ForBusnes";
@@ -15,6 +16,7 @@ export default function VDS() {
       <div className="flex flex-col gap-[120px]">
         <FilterData />
         <Price />
+        <Navigation />
         <ForBusnes />
         <WhyVds />
         <ForProjects />

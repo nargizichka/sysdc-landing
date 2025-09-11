@@ -17,28 +17,7 @@ function TariflarButtons() {
 
   const [activeTab, setActiveTab] = React.useState("hosting");
 
-  const data = [
-    {
-      label: "Home",
-      value: "home",
-    },
-    {
-      label: "Domen",
-      value: "domen",
-    },
-    {
-      label: "Hosting",
-      value: "hosting",
-    },
-    {
-      label: "Server",
-      value: "server",
-    },
-    {
-      label: "VPS/VDS",
-      value: "vps/vds",
-    },
-  ];
+
 
   const isActive = (type, value) => {
     return type === value ? "bg-black text-white" : "bg-white text-black  ";
@@ -225,22 +204,7 @@ function TariflarButtons() {
             className="rounded-full gap-2 max-w-[660px] border-2 border-gray-300"
           >
             <TabsHeader className=" min-h-[65px]  flex flex-col items-center justify-between mx-auto  sm:flex-row">
-              {data.map(({ label, value }) => (
-                <Tab
-                  key={value}
-                  value={value}
-                  onClick={() => setActiveTab(value)}
-                  className={activeTab === value ? "text-gray-900" : ""}
-                >
-                  <div
-                    className="flex items-center justify-center gap-2 font-inter font-semibold 
-              text-sm sm:text-base md:text-base lg:text-lg"
-                  >
-                    {label}
-                  </div>
-                </Tab>
-              ))}
-
+            
               <Button
                 className="rounded-full bg-[#EE2F5E] py-1 px-4 
           w-[90px] sm:w-[100px] md:w-[110px] lg:w-[119px] 
