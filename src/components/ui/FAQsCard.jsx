@@ -10,7 +10,7 @@ const FAQsCard = ({ question, answer, icon: Icon }) => {
 
   return (
     <div
-      className={` border-t-[3px] border-t-[#EAEDF9] cursor-pointer transition-all p-3 lg:py-10 ${
+      className={` border-t-[2px] border-t-[#EAEDF9] cursor-pointer transition-all mb-0 lg:py-3.5 ${
         isExpanded ? "bg-gray-50/50 rounded-b-2xl shadow-sm" : "bg-white"
       }`}
       onClick={toggleExpand}
@@ -18,7 +18,7 @@ const FAQsCard = ({ question, answer, icon: Icon }) => {
       <div className="flex items-center justify-between transition-all duration-300">
         <Typography
           variant="h1"
-          className=" text-xs font-normal lg:text-[28px] font-outfit select-none leading-8"
+          className=" text-xs font-normal lg:text-[30px] font-outfit select-none leading-2"
         >
           {question}
         </Typography>
@@ -32,7 +32,7 @@ const FAQsCard = ({ question, answer, icon: Icon }) => {
       </div>
 
       <p
-        className={`overflow-hidden transition-all duration-500 ease-in-out mt-2 text-[10px] lg:text-base font-normal text-black select-none font-outfit ${
+        className={`overflow-hidden transition-all duration-500 ease-in-out text-[12px] lg:text-base font-normal text-black select-none font-outfit ${
           isExpanded ? "max-h-14 opacity-100" : "max-h-0 opacity-0"
         }`}
       >
