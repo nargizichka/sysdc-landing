@@ -5,7 +5,7 @@ function OrderRequest() {
   return (
     <div className=" mt-12 ">
       <div className="relative overflow-hidden flex flex-col items-center justify-center gap-6 mt-10 mb-5 min-h-[360px] bg-[#F5F6FA] py-8 px-5 sm:px-7 rounded-3xl">
-        <div className="flex items-start justify-between flex-wrap gap-6 sm:gap-7 xl:gap-28 w-full max-w-[1200px] px-9">
+        <div className="flex items-start justify-between flex-wrap gap-6 sm:gap-7 xl:gap-28 w-full max-w-[1200px] md:px-9">
           <div className="flex flex-col items-start justify-between max-w-full lg:max-w-[530px] min-h-[183px] gap-6">
             <Typography
               variant="h2"
@@ -18,8 +18,8 @@ function OrderRequest() {
               variant="lead"
               className="text-base sm:text-lg md:text-xl lg:text-xl font-outfit text-[#292929]"
             >
-              Kerakli serverni topa olmadingizmi? Telegramda <br /> bizning
-              mutaxassisimizga yozing. U siz uchun to'g'ri <br /> echim topadi.
+              Kerakli serverni topa olmadingizmi? Telegramda <br className="hidden md:flex"/> bizning
+              mutaxassisimizga yozing. U siz uchun to'g'ri <br className="hidden md:flex"/> echim topadi.
               Ham kichik, ham yirik loyihalar uchun variantlar mavjud.
             </Typography>
           </div>

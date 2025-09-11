@@ -21,14 +21,14 @@ import Navigation from "@/components/Navigation";
 
 function ServersRental() {
   return (
-    <div className="container w-[85%] mx-auto">
+    <div className="container w-full md:max-w-[1282px] mx-auto">
       <ServerRentalButtons />
       <ServerRentalFilters />
       <OrderRequest />
       <Navigation />
       <UnlimitedDedicatedServers />
       <DeploymentAdvantages />
-      <FiveDayFreeTrial />
+      <FiveDayFreeTrial />{}
       <TotalServerControl />
       <DeploymentHelp />
       <TrustedEquipment />

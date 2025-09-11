@@ -163,8 +163,8 @@ function ServerRentalFilters() {
   };
 
   return (
-    <div className="bg-[#F5F6FA] md:flex md:justify-between rounded-3xl w-full max-w-[1280px] mx-auto p-4 mt-12 ">
-      <div className="flex flex-col gap-4 w-full max-w-[272px]">
+    <div className="bg-[#F5F6FA]   md:flex md:justify-between rounded-3xl w-full max-w-[1280px] mx-auto p-4 mt-12 ">
+      <div className="flex flex-col gap-4 w-full md:max-w-[272px]">
         <Menu open={openMenu} handler={setOpenMenu}>
           <MenuHandler>
             <Button
@@ -203,7 +203,7 @@ function ServerRentalFilters() {
           </MenuList>
         </Menu>
         <div className="flex flex-col gap-10 pt-4">
-          <div className="flex w-96 flex-col gap-3 bg-[#D9D9D94D] max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
+          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] md:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
             <Typography
               variant="variant"
               className="font-outfit font-normal text-lg md:text-xl text-[#292929] leading-6 mb-2"
@@ -215,10 +215,10 @@ function ServerRentalFilters() {
               defaultValue={[30, 70]}
               min={0}
               max={100}
-              className="max-w-[228px] text-[#EE2F5E]"
+              className="md:max-w-[228px] text-[#EE2F5E]"
             />
           </div>
-          <div className="flex w-96 flex-col gap-3 bg-[#D9D9D94D] max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
+          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] md:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
             <Typography
               variant="variant"
               className="font-outfit font-normal text-lg md:text-xl text-[#292929] leading-6 mb-2"
@@ -230,10 +230,10 @@ function ServerRentalFilters() {
               defaultValue={[30, 70]}
               min={0}
               max={100}
-              className="max-w-[228px] text-[#EE2F5E]"
+              className="md:max-w-[228px] text-[#EE2F5E]"
             />
           </div>
-          <div className="flex w-96 flex-col gap-3 bg-[#D9D9D94D] max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
+          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] md:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
             <Typography
               variant="variant"
               className="font-outfit font-normal text-lg md:text-xl text-[#292929] leading-6 mb-2"
@@ -245,10 +245,10 @@ function ServerRentalFilters() {
               defaultValue={[30, 70]}
               min={0}
               max={100}
-              className="max-w-[228px] text-[#EE2F5E]"
+              className="md:max-w-[228px] text-[#EE2F5E]"
             />
           </div>
-          <div className="flex w-96 flex-col gap-3 bg-[#D9D9D94D] max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
+          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] md:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
             <Typography
               variant="variant"
               className="font-outfit font-normal text-lg md:text-xl text-[#292929] leading-6 mb-2"
@@ -260,7 +260,7 @@ function ServerRentalFilters() {
               defaultValue={[30, 70]}
               min={0}
               max={100}
-              className="max-w-[228px] text-[#EE2F5E]"
+              className="md:max-w-[228px] text-[#EE2F5E]"
             />
           </div>
           <Menu open={openMenuCPU} handler={setOpenMenuCPU}>
@@ -358,7 +358,7 @@ function ServerRentalFilters() {
           </div>
 
           <div className="">
-            <Button className="flex items-center justify-center normal-case w-[272px] min-h-14 text-white font-outfit font-medium text-2xl bg-[#EE2F5E] gap-2">
+            <Button className="flex items-center justify-center normal-case w-full md:w-[272px] min-h-14 text-white font-outfit font-medium text-2xl bg-[#EE2F5E] gap-2">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
@@ -382,7 +382,7 @@ function ServerRentalFilters() {
       <div className="months w-full max-w-[954px] ">
         <ThemeProvider value={theme}>
           <Tabs value={activeTab} onChange={(value) => setActiveTab(value)}>
-            <TabsHeader className="h-[60px] flex items-center justify-between w-full max-w-[954px] border-[#C7C6D2]">
+            <TabsHeader className="h-[100px] md:h-[60px] flex items-center justify-between w-full max-w-[954px] overflow-x-auto mt-4 md:mt-0">
               {data.map(({ label, value }) => (
                 <Tab
                   key={value}
