@@ -18,11 +18,6 @@ const linksMiddle = [
   { name: "SSL sertifikat", href: "#" },
 ];
 
-const linksEnd = [
-  { name: "Foydalanuvchi shartlari", href: "#" },
-  { name: "Kompaniya haqida", href: "#" },
-  { name: "Maxfiylik siyosati", href: "#" },
-];
 
 const socialIcons = [TelegramIcon, InstagramIcon, TwitterIcon, FaceBookIcon];
 
@@ -45,7 +40,7 @@ function Footer() {
       <div className="flex flex-col lg:flex-row flex-wrap justify-center px-6 py-8 lg:px-[60px] lg:py-[50px] rounded-[40px] bg-black text-white gap-y-6 gap-x-12 text-center md:justify-between">
         <div className="flex flex-col lg:justify-between items-start gap-y-6">
           <LogoIconBlack isMobile={isMobile} />
-          <div className="w-full flex flex-col items-end lg:items-start gap-y-6 lg:gap-y-5">
+          <div className="w-full  flex flex-col items-end lg:items-start gap-y-6 lg:gap-y-5">
             <Typography
               as="h1"
               className="w-full lg:w-fit font-semibold text-xl font-outfit leading-[100%] lg:text-[30px] flex flex-col items-start"
@@ -70,20 +65,8 @@ function Footer() {
             </li>
           ))}
         </ul>
-        <div className="flex flex-col lg:justify-between gap-y-6">
-          <ul className="flex flex-1 flex-col items-start gap-[14px] lg:gap-y-4 gap-x-8 font-outfit">
-            {linksEnd.map((link) => (
-              <li key={link.name}>
-                <Link
-                  href={link.href}
-                  className="font-normal text-2xl transition-colors hover:text-blue-500 focus:text-blue-500"
-                >
-                  {link.name}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <ul className="mt-[90px] lg:m-0 flex gap-8 lg:gap-[22px] justify-end">
+        <div className="lg:content-end gap-y-6">
+          <ul className="mt-[90px]  lg:m-0 flex items-center gap-8 lg:gap-[22px] justify-end">
             {socialIcons.map((Icon, index) => (
               <Typography
                 key={index}

@@ -17,13 +17,15 @@ import ReadyToRentServer from "./components/ReadyToRentServer";
 import FAQs from "./components/FAQs";
 import ContactUs from "./components/ContactUs";
 import PartnerBrands from "./components/PartnerBrands";
+import Navigation from "@/components/Navigation";
 
 function ServersRental() {
   return (
     <div className="container w-full md:max-w-[1282px] mx-auto">
       <ServerRentalButtons />
       <ServerRentalFilters />
-      <OrderRequest />{}
+      <OrderRequest />
+      <Navigation />
       <UnlimitedDedicatedServers />
       <DeploymentAdvantages />
       <FiveDayFreeTrial />{}

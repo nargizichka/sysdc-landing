@@ -32,30 +32,53 @@ import {
 import Image from "next/image";
 
 function LanguageMenu({ lang, setLang, openMenu, setOpenMenu }) {
+  const languages = [
+    { code: "O'ZB", flag: "/flags/flag.png" },
+    { code: "English", flag: "/flags/united-kingdom.png" },
+    { code: "Spain", flag: "/flags/spain.png" },
+  ];
+
+  const currentLang = languages.find((l) => l.code === lang);
+
   return (
     <Menu open={openMenu} handler={setOpenMenu}>
       <MenuHandler>
         <Button
           size="md"
           variant="text"
-          className="flex items-center gap-2 border-0 font-inter text-base  font-semibold justify-center"
+          className="flex items-center gap-2 border-0 font-inter text-base font-semibold justify-center"
         >
           {lang}
+          <Image
+            src={currentLang?.flag || "/flags/unknown.png"}
+            alt={lang}
+            width={18}
+            height={12}
+            className="rounded-sm"
+          />
           <ChevronDownIcon
             strokeWidth={2.5}
-            className={`h-3.5 w-3.5 transition-transform ${openMenu ? "rotate-180" : ""
-              }`}
+            className={`h-3.5 w-3.5 transition-transform ${
+              openMenu ? "rotate-180" : ""
+            }`}
           />
         </Button>
       </MenuHandler>
-      <MenuList className="max-h-72 w-20">
-        {["O'ZB", "English", "Spain"].map((name) => (
+      <MenuList className="max-h-72 w-32">
+        {languages.map(({ code, flag }) => (
           <MenuItem
-            key={name}
-            onClick={() => setLang(name)}
-            className="flex items-center gap-2"
+            key={code}
+            onClick={() => setLang(code)}
+            className="flex items-center justify-between px-3"
           >
-            {name}
+            <span>{code}</span>
+            <Image
+              src={flag}
+              alt={code}
+              width={18}
+              height={12}
+              className="rounded-sm"
+            />
           </MenuItem>
         ))}
       </MenuList>
@@ -285,7 +308,6 @@ function Header() {
               <Image
                 src="/photos/Logo.svg"
                 alt="Логотип"
-                layout="responsive"
                 width={196}
                 height={60}
               />
