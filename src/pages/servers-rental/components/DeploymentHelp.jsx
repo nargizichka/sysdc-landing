@@ -25,7 +25,7 @@ function DeploymentHelp() {
           </Typography>
         </div>
 
-        <div className="cards mt-9 w-full flex flex-wrap justify-center md:justify-center lg:justify-between gap-y-10 ">
+        <div className="cards mt-9 w-full grid grid-cols-1 gap-y-10 md:grid-cols-2 md:gap-4 md:gap-y-10 md:gap-x-6 lg:grid-cols-3 lg:gap-x-4  ">
           {[1, 2, 3].map((number, index) => {
             const cardData = [
               {
@@ -45,7 +45,7 @@ function DeploymentHelp() {
             const { title, text } = cardData[index];
 
             return (
-              <Card key={number} className="w-80 sm:w-96 bg-[#F5F6FA]">
+              <Card key={number} className="w-full bg-[#F5F6FA] lg:max-w-[414px]">
                 <CardHeader className="mb-4 mx-auto bg-[#EE2F5E] grid h-20 w-20 place-items-center rounded-2xl ">
                   <Typography variant="h3" color="white">
                     {number}

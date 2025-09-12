@@ -24,7 +24,7 @@ function ReadyToRentServer() {
           </Typography>
         </div>
 
-        <div className="cards mt-9 w-full flex flex-wrap justify-center md:justify-center lg:justify-between gap-y-10 ">
+        <div className="cards mt-9 w-full grid grid-cols-1 gap-y-10 lg:grid-cols-2 lg:gap-x-6 lg:gap-y-10 xl:grid-cols-3 xl:gap-6 ">
           {[1, 2, 3].map((number, index) => {
             const cardData = [
               {
@@ -49,7 +49,7 @@ function ReadyToRentServer() {
             return (
               <Card
                 key={number}
-                className="max-w-[400px] bg-[#F5F6FA] flex flex-col  justify-between "
+                className="w-full md:max-w-[80%] md:mx-auto lg:max-w-[100%] xl:max-w-[400px] bg-[#F5F6FA] flex flex-col  justify-between "
               >
                 <div>
                   <CardHeader className="mb-4 mx-auto bg-[#EE2F5E] grid h-20 w-20 place-items-center rounded-2xl ">
@@ -80,7 +80,7 @@ function ReadyToRentServer() {
                 </div>
 
                 <CardFooter className="flex items-center justify-center ">
-                  <div className="bg-white rounded-3xl w-full max-w-[360px] px-4 py-3">
+                  <div className="bg-white rounded-3xl w-full max-w-[360px] md:max-w-[430px] px-4 py-3">
                     <Typography
                       variant="small"
                       color="black"

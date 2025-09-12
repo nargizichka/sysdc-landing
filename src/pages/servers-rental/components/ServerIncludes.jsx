@@ -97,8 +97,8 @@ function ServerIncludes() {
           </Typography>
         </div>
 
-        <div className="flex flex-col justify-between w-full sm:flex-row  sm:justify-center md:justify-center lg:justify-between flex-wrap gap-4">
-          <Card className="  max-w-[630px] min-h-[415px] p-8 bg-[#F5F6FA]">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <Card className=" w-full lg:max-w-[630px] min-h-[415px] p-8 bg-[#F5F6FA]">
             <CardHeader
               floated={false}
               shadow={false}
@@ -134,7 +134,7 @@ function ServerIncludes() {
             </CardBody>
           </Card>
 
-          <Card className=" max-w-[630px] min-h-[415px] p-8 bg-[#F5F6FA]">
+          <Card className=" w-full lg:max-w-[630px] min-h-[415px] p-8 bg-[#F5F6FA]">
             <CardHeader
               floated={false}
               shadow={false}

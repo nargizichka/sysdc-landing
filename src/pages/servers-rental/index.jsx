@@ -28,7 +28,7 @@ function ServersRental() {
       <Navigation />
       <UnlimitedDedicatedServers />
       <DeploymentAdvantages />
-      <FiveDayFreeTrial />{}
+      <FiveDayFreeTrial />
       <TotalServerControl />
       <DeploymentHelp />
       <TrustedEquipment />

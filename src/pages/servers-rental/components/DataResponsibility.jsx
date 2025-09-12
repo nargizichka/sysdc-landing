@@ -17,8 +17,8 @@ function DataResponsibility() {
         </div>
 
         {""}
-        <div className="flex items-center justify-between flex-wrap gap-4 sm:justify-center">
-          <div className="flex flex-col items-start gap-6 px-4 py-8 md:p-8 w-full   max-w-[610px] md:min-h-[415px] bg-[#F5F6FA] rounded-3xl">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div className="flex flex-col items-start gap-6 px-4 py-8 md:px-8 md:py-10 w-full  lg:max-w-[610px] bg-[#F5F6FA] rounded-3xl">
             <Image
               width={80}
               height={80}
@@ -43,7 +43,7 @@ function DataResponsibility() {
             </div>
           </div>
 
-          <div className="flex flex-col items-start gap-6 px-4 py-8 md:p-8 w-full   max-w-[610px] md:min-h-[415px] bg-[#F5F6FA] rounded-3xl">
+          <div className="flex flex-col items-start gap-6 px-4 py-8 md:px-8 md:py-10 w-full lg:max-w-[610px] bg-[#F5F6FA] rounded-3xl">
             <Image
               width={80}
               height={80}
@@ -56,7 +56,7 @@ function DataResponsibility() {
                 variant="h3"
                 className="text-[28px] sm:text-[30px] md:text-[32px] font-outfit font-medium text-black"
               >
-                Yuqori <br className="hidden md:flex"/>
+                Yuqori <br className="hidden lg:flex"/>
                 ish vaqti
               </Typography>
               <Typography
@@ -91,7 +91,7 @@ function DataResponsibility() {
             </div>
           </div>
 
-          <div className="flex items-center justify-center flex-wrap gap-4 w-full">
+          <div className=" w-full grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-4 xl:grid-cols-4">
             {[
               {
                 text: "152-FZ",
@@ -112,7 +112,7 @@ function DataResponsibility() {
             ].map((item, index) => (
               <div
                 key={index}
-                className="flex flex-col items-start gap-4 p-5 sm:p-6 bg-[#FFFFFF] rounded-3xl w-full sm:w-[calc(50%-8px)] lg:w-[285px] md:min-h-[270px]"
+                className="flex flex-col items-start gap-4 p-5 sm:p-6 bg-[#FFFFFF] rounded-3xl w-full  md:w-full xl:max-w-[285px] md:min-h-[270px]"
               >
                 <Typography
                   variant="h3"
@@ -150,7 +150,7 @@ function DataResponsibility() {
           </div>
         </div>
         {""}
-        <div className="cards flex items-center justify-between md:justify-center flex-wrap  gap-4 ">
+        <div className="cards grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3  gap-4 ">
           {[
             {
               img: "/photos/servers-rental-photos/arxitektura.svg",
@@ -185,7 +185,7 @@ function DataResponsibility() {
           ].map(({ img, title, text }, index) => (
             <div
               key={index}
-              className="flex flex-col items-start gap-6 px-4 py-8 md:p-8 bg-[#F5F6FA] rounded-3xl md:min-h-[487px] max-w-[400px] "
+              className="flex flex-col items-start gap-6 px-4 py-8 md:p-8 bg-[#F5F6FA] rounded-3xl lg:min-h-[427px] xl:min-h-[487px] xl:max-w-[400px] "
             >
               <Image
                 width={64}

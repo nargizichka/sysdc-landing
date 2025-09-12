@@ -62,11 +62,11 @@ function FreeRemoteITTeam() {
         </div>
 
         {""}
-        <div className="flex items-center justify-between flex-wrap gap-4 sm:justify-center">
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2  ">
           {cards.map((card, index) => (
             <div
               key={index}
-              className="flex flex-col items-start gap-6 px-4 py-8 md:p-8 w-full   max-w-[610px] md:min-h-[415px] bg-[#F5F6FA] rounded-3xl"
+              className="flex flex-col items-start gap-6 px-4 py-8 md:p-8 w-full   lg:max-w-[610px] md:min-h-[335px] lg:min-h-[415px] bg-[#F5F6FA] rounded-3xl"
             >
               <Image
                 width={80}
@@ -84,7 +84,7 @@ function FreeRemoteITTeam() {
                 </Typography>
                 <Typography
                   variant="lead"
-                  className="text-xl sm:text-2xl font-outfit font-normal max-w-[482px] text-black"
+                  className="text-xl sm:text-2xl font-outfit font-normal lg:max-w-[482px] text-black"
                 >
                   {card.text}
                 </Typography>
