@@ -83,18 +83,18 @@ function TrustedEquipment() {
         </div>
 
         <div className="w-full py-8">
-          <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 justify-items-center">
+          <div className="grid gap-6 grid-cols-1 lg:grid-cols-2 justify-items-center">
             {cards.map((card, index) => (
               <Card
                 key={index}
                 shadow={false}
-                className="h-auto w-full max-w-[630px] min-h-[485px] bg-[#F5F6FA] bg-no-repeat bg-right-bottom flex items-start rounded-3xl py-2 md:p-5"
+                className="h-auto w-full lg:max-w-[630px] min-h-[545px] sm:min-h-[455px] md:min-h-[405px] lg:min-h-[592px] xl:min-h-[545px] bg-[#F5F6FA] bg-no-repeat bg-right-bottom flex items-start rounded-3xl py-2 md:p-5"
                 style={{
                   backgroundImage: `url('${card.img}')`,
                   backgroundSize: `clamp(${card.size.base}, 10vw, ${card.size.md})`,
                 }}
               >
-                <div className="flex flex-col">
+                <div className="flex flex-col mt-4">
                   <CardHeader
                     floated={false}
                     shadow={false}

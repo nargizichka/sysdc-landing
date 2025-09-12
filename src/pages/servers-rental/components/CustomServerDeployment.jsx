@@ -41,7 +41,7 @@ function CustomServerDeployment() {
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 mx-auto">
+        <div className="flex flex-wrap items-center justify-center gap-4 mx-auto">
           {[
             "wordpress",
             "1C",

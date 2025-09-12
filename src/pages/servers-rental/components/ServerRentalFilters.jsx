@@ -163,14 +163,14 @@ function ServerRentalFilters() {
   };
 
   return (
-    <div className="bg-[#F5F6FA]   md:flex md:justify-between rounded-3xl w-full max-w-[1280px] mx-auto p-4 mt-12 ">
-      <div className="flex flex-col gap-4 w-full md:max-w-[272px]">
+    <div className="bg-[#F5F6FA] flex flex-col xl:flex-row xl:justify-between rounded-3xl w-full max-w-[1280px] mx-auto p-4 mt-12 ">
+      <div className="flex flex-col gap-4 w-full xl:max-w-[272px]">
         <Menu open={openMenu} handler={setOpenMenu}>
           <MenuHandler>
             <Button
               size="sm"
               variant="outlined"
-              className="flex items-center justify-between w-full h-[60px] border-[#7D7D7D] text-lg sm:text-xl md:text-2xl font-medium font-outfit normal-case px-4"
+              className="flex items-center justify-between md:max-w-[272px] mx-auto w-full h-[60px] border-[#7D7D7D] text-lg sm:text-xl md:text-2xl font-medium font-outfit normal-case px-4"
             >
               <div className="flex items-center gap-2">
                 <img
@@ -202,8 +202,8 @@ function ServerRentalFilters() {
             ))}
           </MenuList>
         </Menu>
-        <div className="flex flex-col gap-10 pt-4">
-          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] md:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-4 lg:gap-6 pt-4 lg:grid-cols-3 xl:flex xl:flex-col xl:gap-8">
+          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] xl:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
             <Typography
               variant="variant"
               className="font-outfit font-normal text-lg md:text-xl text-[#292929] leading-6 mb-2"
@@ -215,10 +215,10 @@ function ServerRentalFilters() {
               defaultValue={[30, 70]}
               min={0}
               max={100}
-              className="md:max-w-[228px] text-[#EE2F5E]"
+              className="w-full lg:max-w-[228px] text-[#EE2F5E]"
             />
           </div>
-          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] md:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
+          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] xl:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
             <Typography
               variant="variant"
               className="font-outfit font-normal text-lg md:text-xl text-[#292929] leading-6 mb-2"
@@ -230,13 +230,13 @@ function ServerRentalFilters() {
               defaultValue={[30, 70]}
               min={0}
               max={100}
-              className="md:max-w-[228px] text-[#EE2F5E]"
+              className="w-full lg:max-w-[228px] text-[#EE2F5E]"
             />
           </div>
-          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] md:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
+          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] xl:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
             <Typography
               variant="variant"
-              className="font-outfit font-normal text-lg md:text-xl text-[#292929] leading-6 mb-2"
+              className="font-outfit font-normal text-lg lg:text-xl text-[#292929] leading-6 mb-2"
             >
               240 - 8 192
             </Typography>
@@ -245,10 +245,10 @@ function ServerRentalFilters() {
               defaultValue={[30, 70]}
               min={0}
               max={100}
-              className="md:max-w-[228px] text-[#EE2F5E]"
+              className="w-full lg:max-w-[228px] text-[#EE2F5E]"
             />
           </div>
-          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] md:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
+          <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] xl:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
             <Typography
               variant="variant"
               className="font-outfit font-normal text-lg md:text-xl text-[#292929] leading-6 mb-2"
@@ -260,7 +260,7 @@ function ServerRentalFilters() {
               defaultValue={[30, 70]}
               min={0}
               max={100}
-              className="md:max-w-[228px] text-[#EE2F5E]"
+              className="w-full lg:max-w-[228px] text-[#EE2F5E]"
             />
           </div>
           <Menu open={openMenuCPU} handler={setOpenMenuCPU}>
@@ -357,8 +357,8 @@ function ServerRentalFilters() {
             />
           </div>
 
-          <div className="">
-            <Button className="flex items-center justify-center normal-case w-full md:w-[272px] min-h-14 text-white font-outfit font-medium text-2xl bg-[#EE2F5E] gap-2">
+          <div className="md:col-span-2 lg:col-span-3">
+            <Button className="flex items-center justify-center normal-case w-full md:max-w-[272px] xl:max-w-[272px] mx-auto min-h-14 text-white font-outfit font-medium text-xl xl:text-2xl bg-[#EE2F5E] gap-2">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
@@ -379,7 +379,7 @@ function ServerRentalFilters() {
         </div>
       </div>
 
-      <div className="months w-full max-w-[954px] ">
+      <div className="months w-full lg:max-w-[954px] md:mt-6 lg:mt-8 xl:mt-0 xl:mx-2">
         <ThemeProvider value={theme}>
           <Tabs value={activeTab} onChange={(value) => setActiveTab(value)}>
             <TabsHeader className="h-[100px] md:h-[60px] flex items-center justify-between w-full max-w-[954px] overflow-x-auto mt-4 md:mt-0">

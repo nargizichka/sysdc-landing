@@ -21,7 +21,7 @@ function UnlimitedDedicatedServers() {
           </Typography>
         </div>
 
-        <div className="flex items-center justify-center md:justify-center flex-wrap  gap-4 ">
+        <div className="grid grid-cols-1 lg:grid-cols-2  gap-4 xl:grid-cols-3">
           {[
             {
               img: "/photos/servers-rental-photos/isolation.svg",
@@ -66,7 +66,7 @@ function UnlimitedDedicatedServers() {
           ].map(({ img, title, text }, index) => (
             <div
               key={index}
-              className="flex flex-col items-start gap-6 px-4 py-6 md:p-5 bg-[#F5F6FA] rounded-3xl w-full md:h-[294px] md:w-[414px] "
+              className="flex flex-col items-start gap-6 px-4 py-6 md:p-5 bg-[#F5F6FA] rounded-3xl w-full xl:max-w-[414px] "
             >
               <Image
                 width={64}

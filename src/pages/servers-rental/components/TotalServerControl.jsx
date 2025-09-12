@@ -29,10 +29,10 @@ function TotalServerControl() {
         </div>
 
         {/* Карточки */}
-        <div className="w-full flex flex-col lg:flex-row items-center lg:items-start justify-center md:justify-between gap-4 flex-wrap">
+        <div className="w-full grid grid-cols-1 gap-x-4 gap-y-6 lg:grid-cols-2 xl:grid-cols-3">
           {/* Карточка 1 */}
-          <Card className="sm:w-[412px] md:min-h-[528px] bg-[#F5F6FA] rounded-xl">
-            <CardBody className="max-w-[350px] mx-auto lg:text-left">
+          <Card className="xl:max-w-[412px] md:py-6 bg-[#F5F6FA] rounded-xl">
+            <CardBody className="w-full xl:max-w-[350px] mx-auto lg:text-left">
               <Typography
                 variant="h2"
                 color="black"
@@ -42,7 +42,7 @@ function TotalServerControl() {
               </Typography>
               <Typography
                 color="black"
-                className="font-outfit font-normal text-lg sm:text-xl md:text-2xl"
+                className="font-outfit md:mt-4 lg:mt-6 font-normal text-lg sm:text-xl md:text-2xl"
               >
                 - Server konfiguratsiyasini o’zgartirish, tarmoq drayvlarini
                 o’rnatish yoki o’tkazish qobiliyatini oshirish uchun so’rovlarni
@@ -53,8 +53,8 @@ function TotalServerControl() {
           </Card>
 
           {/* Карточка 2 */}
-          <Card className=" sm:w-[412px] md:min-h-[528px] bg-[#F5F6FA] rounded-xl">
-            <CardBody className="max-w-[350px] mx-auto lg:text-left">
+          <Card className="xl:max-w-[412px] md:py-6 bg-[#F5F6FA] rounded-xl">
+            <CardBody className="w-full xl:max-w-[350px] mx-auto lg:text-left">
               <Typography
                 variant="h5"
                 color="black"
@@ -64,23 +64,23 @@ function TotalServerControl() {
               </Typography>
               <Typography
                 color="black"
-                className="font-outfit font-normal text-lg sm:text-xl md:text-2xl"
+                className="font-outfit md:mt-4 lg:mt-6  font-normal text-lg sm:text-xl md:text-2xl"
               >
                 Har qanday modul qurilmaga to’liq moslashtirilgan boshqaruv
                 paneli. Uni uy ekraniga o’rnating, har qanday mobil brauzerdan
                 foydalaning yoki ilovani o’rnating.
               </Typography>
             </CardBody>
-            <CardFooter className="pt-0 text-center">
-              <Typography className="text-[#EE2F5E] font-outfit font-medium text-xl sm:text-2xl">
+            <CardFooter className="pt-0 text-center sm:text-start lg:text-center">
+              <Typography className="text-[#EE2F5E]  font-outfit font-medium text-xl sm:text-2xl">
                 Dasturlar do’koni Google Play Ilovalar galereyasi RuStore’
               </Typography>
             </CardFooter>
           </Card>
 
           {/* Карточка 3 */}
-          <Card className=" sm:w-[412px] md:min-h-[528px] bg-[#F5F6FA] rounded-xl">
-            <CardBody className="max-w-[350px] mx-auto lg:text-left">
+          <Card className="xl:max-w-[412px] md:py-6 bg-[#F5F6FA] rounded-xl">
+            <CardBody className="w-full xl:max-w-[350px] mx-auto lg:text-left">
               <Typography
                 variant="h5"
                 color="black"
@@ -90,7 +90,7 @@ function TotalServerControl() {
               </Typography>
               <Typography
                 color="black"
-                className="font-outfit font-normal text-lg sm:text-xl md:text-2xl"
+                className="font-outfit md:mt-4 lg:mt-6  font-normal text-lg sm:text-xl md:text-2xl"
               >
                 Serverlarni masofadan boshqarish uchun, shuningdek operatsion
                 tizimni va loyihangizning ishlashi uchun zarur bo’lgan boshqa

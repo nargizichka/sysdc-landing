@@ -132,30 +132,6 @@ function ServerRentalButtons() {
         </Typography>
       </div>
 
-      <div className="variatButtons mt-16 mx-auto flex items-center justify-center px-4  ">
-        <ThemeProvider value={theme}>
-          <Tabs
-            value={activeTab}
-            className="rounded-full gap-2   w-[660px] border-2 border-gray-300"
-          >
-            <TabsHeader className=" min-h-[65px]  flex flex-col items-center justify-between mx-auto  sm:flex-row">
-            
-
-              <Button
-                className="rounded-full bg-[#EE2F5E] py-1 px-4 
-          w-[90px] sm:w-[100px] md:w-[110px] lg:w-[119px] 
-          h-[45px] sm:h-[50px] md:h-[55px] lg:h-[57px] 
-          text-sm sm:text-base md:text-base 
-          font-inter font-semibold normal-case 
-          flex items-center justify-center tracking-wide"
-              >
-                Bog'lanish
-              </Button>
-            </TabsHeader>
-          </Tabs>
-        </ThemeProvider>
-      </div>
-
       <div className="buttons flex justify-center items-center mt-8 gap-4">
         <div className="two-buttons flex flex-col sm:flex-row gap-5">
           <Button
