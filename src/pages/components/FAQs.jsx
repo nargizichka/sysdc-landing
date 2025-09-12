@@ -27,10 +27,10 @@ const faqData = [
 
 const FAQs = () => {
   return (
-    <div className="max-w-[1440px] mx-auto w-full py-2  mt-2">
+    <div className="max-w-[1440px] mx-auto w-full py-3  mt-3">
       <Typography
         variant="h1"
-        className="font-semibold text-2xl lg:text-[50px] mb-[35px] font-outfit"
+        className="font-semibold text-2xl lg:text-[40px] mb-[35px] font-outfit"
       >
         Ko&apos;p so&apos;raladigan savollar
       </Typography>
