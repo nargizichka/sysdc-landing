@@ -175,7 +175,7 @@ function FilterData() {
   const [selected, setSelected] = useState(initialSelected)
 
   return (
-    <div className="px-10 bg-[#F5F6FA] pt-[26px] flex pb-[46px] justify-between rounded-[30px]">
+    <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-4 lg:grid-cols-3 lg:gap-4 xl:grid-cols-5 xl:gap-6 px-10 bg-[#F5F6FA] pt-[26px] pb-[46px] rounded-[30px]">
       {filters.map((filter, idx) => {
         if (filter.type === "select") {
           return (
