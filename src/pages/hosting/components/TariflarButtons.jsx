@@ -134,12 +134,12 @@ function TariflarButtons() {
           Har qanday saytlar uchun universal yaratish va joylashtirish xizmati.
         </Typography>
       </div>
-      <div className="buttons bg-[#F5F6FA] rounded-3xl py-10 px-5 min-h-[155px] flex flex-wrap lg:flex-wrap items-center justify-center lg:justify-center gap-20 mt-6">
+      <div className="buttons bg-[#F5F6FA] rounded-3xl py-5 px-4 min-h-[155px] flex flex-wrap lg:flex-wrap items-center justify-center lg:justify-center gap-7 mt-4">
         {/* Tariflar */}
-        <div className="two-buttons flex flex-col sm:flex-row gap-5">
+        <div className="two-buttons flex flex-col sm:flex-row gap-3">
           <Button
             onClick={() => setSelectedPlan("standard")}
-            className={`flex items-center gap-3 normal-case font-outfit font-medium text-base w-40 h-12 ${isActive(
+            className={`flex items-center gap-3  normal-case font-outfit font-medium text-base w-40 h-12 ${isActive(
               selectedPlan,
               "standard"
             )}`}
@@ -160,7 +160,7 @@ function TariflarButtons() {
         </div>
 
         {/* Davomiylik */}
-        <div className="three-buttons flex flex-col sm:flex-row gap-5">
+        <div className="three-buttons flex flex-col sm:flex-row gap-3">
           <Button
             onClick={() => setSelectedDuration("yillik")}
             className={`normal-case font-outfit font-medium text-base w-40 h-12 ${isActive(
@@ -203,7 +203,7 @@ function TariflarButtons() {
             value={activeTab}
             className="rounded-full gap-2 max-w-[660px] border-2 border-gray-300"
           >
-            <TabsHeader className=" min-h-[65px]  flex flex-col items-center justify-between mx-auto  sm:flex-row">
+            <TabsHeader className=" min-h-[55px]  flex flex-col items-center justify-between mx-auto  sm:flex-row">
             
               <Button
                 className="rounded-full bg-[#EE2F5E] py-1 px-4 
