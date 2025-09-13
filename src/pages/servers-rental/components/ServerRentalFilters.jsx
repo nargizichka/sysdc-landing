@@ -16,10 +16,13 @@ import {
   Typography,
   Avatar,
   IconButton,
-  Slider,
+  // Slider,
   Switch,
 } from "@material-tailwind/react";
 import React from "react";
+import { Slider } from "antd";
+import "antd/dist/reset.css"; // yangi versiyalarda shart
+
 
 import { Cog6ToothIcon } from "@heroicons/react/24/solid";
 
@@ -211,11 +214,14 @@ function ServerRentalFilters() {
               3 294 - 152 900
             </Typography>
             <Slider
-              size="sm"
-              defaultValue={[30, 70]}
+              range
               min={0}
               max={100}
-              className="w-full lg:max-w-[228px] text-[#EE2F5E]"
+              defaultValue={[20, 70]}
+              tooltip={{ open: false }}
+              styles={{
+                track: { backgroundColor: "#EE2F5E" },  
+              }}
             />
           </div>
           <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] xl:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
@@ -226,11 +232,15 @@ function ServerRentalFilters() {
               2 - 96
             </Typography>
             <Slider
-              size="sm"
-              defaultValue={[30, 70]}
+              range
               min={0}
               max={100}
-              className="w-full lg:max-w-[228px] text-[#EE2F5E]"
+              defaultValue={[20, 70]}
+              tooltip={{ open: false }}
+              styles={{
+                track: { backgroundColor: "#EE2F5E" },  
+              }}
+              
             />
           </div>
           <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] xl:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
@@ -241,11 +251,15 @@ function ServerRentalFilters() {
               240 - 8 192
             </Typography>
             <Slider
-              size="sm"
-              defaultValue={[30, 70]}
+              range
               min={0}
               max={100}
-              className="w-full lg:max-w-[228px] text-[#EE2F5E]"
+              defaultValue={[20, 70]}
+              tooltip={{ open: false }}
+              styles={{
+                track: { backgroundColor: "#EE2F5E" },  
+              }}
+              
             />
           </div>
           <div className="flex w-full flex-col gap-3 bg-[#D9D9D94D] xl:max-w-[272px] min-h-[60px] rounded-xl pt-3 px-4">
@@ -256,11 +270,15 @@ function ServerRentalFilters() {
               8 - 2 048
             </Typography>
             <Slider
-              size="sm"
-              defaultValue={[30, 70]}
+              range
               min={0}
               max={100}
-              className="w-full lg:max-w-[228px] text-[#EE2F5E]"
+              defaultValue={[20, 70]}
+              tooltip={{ open: false }}
+              styles={{
+                track: { backgroundColor: "#EE2F5E" },  
+              }}
+              
             />
           </div>
           <Menu open={openMenuCPU} handler={setOpenMenuCPU}>
