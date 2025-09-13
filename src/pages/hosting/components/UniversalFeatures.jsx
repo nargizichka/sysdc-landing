@@ -4,8 +4,8 @@ import React from "react";
 
 function UniversalFeatures() {
   return (
-    <div className="pt-4 mt-24   ">
-      <div className=" flex flex-col gap-9">
+    <div className="pt-4 mt-24">
+      <div className="flex flex-col gap-7">
         <Typography
           variant="h2"
           className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-outfit font-semibold text-black text-center lg:text-left"
@@ -13,7 +13,19 @@ function UniversalFeatures() {
           Har qanday tarifda sizga quyidagilar mavjud.
         </Typography>
 
-        <div className="flex items-center lg:justify-between  sm:justify-center md:justify-center flex-wrap  gap-4 ">
+        {/* Grid container */}
+        <div
+          className="
+            grid
+            grid-cols-1     
+            sm:grid-cols-2  
+            lg:grid-cols-3   
+            gap-3          
+            sm:gap-5        
+            lg:gap-7        
+            justify-center
+          "
+        >
           {[
             {
               img: "/photos/mail.svg",
@@ -48,7 +60,7 @@ function UniversalFeatures() {
           ].map(({ img, title, text }, index) => (
             <div
               key={index}
-              className="flex flex-col items-start gap-6 p-7 bg-[#F5F6FA] rounded-3xl w-full min-h-[200px] md:w-[413px] md:min-h-[269px]"
+              className="flex flex-col items-start gap-6 p-7 bg-[#F5F6FA] rounded-3xl w-full min-h-[200px] md:min-h-[269px]"
             >
               <Image
                 width={65}
