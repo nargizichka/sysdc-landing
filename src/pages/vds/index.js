@@ -8,7 +8,7 @@ import SpecialServer from "./components/SpecialServer";
 import WhyVds from "./components/WhyVds";
 export default function VDS() {
   return (
-    <div className="align-content">
+    <div>
       <h1 className="lg:text-[70px] lg:leading-[88px]  font-semibold max-w-[787px] w-full mx-auto mb-[63px] text-center">
         SSD disklarida VPS/VDS hosting
         

@@ -25,3 +25,34 @@ body {
   font-weight: 400;
   color: black  ;
 }
+
+.ant-slider-handle::after {
+  box-shadow: 0 0 0 2px #EE2F5E !important
+}
+
+.ant-slider-handle::after:hover {
+    animation: none !important; 
+
+}
+
+/* .ant-slider:hover .ant-slider-handle::after,
+.ant-slider-handle:focus::after {
+  box-shadow: 0 0 0 2px #EE2F5E !important;
+} */
+
+
+/* Removes the border/outline on hover and focus */
+/* .ant-slider-handle:hover,
+.ant-slider-handle:focus,
+.ant-slider-handle:focus-visible {
+  border-color: initial !important;
+  box-shadow: none !important; 
+  outline: none !important; 
+} */
+
+/* Removes the ripple/ring animation effect */
+/* .ant-slider-handle::after { */
+  /* animation: none !important;  */
+  /* box-shadow: none !important;  */
+  /* opacity: 0 !important;  */
+/* } */

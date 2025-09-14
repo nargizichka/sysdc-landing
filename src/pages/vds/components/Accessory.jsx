@@ -32,12 +32,12 @@ function Accessory() {
   return (
     <div>
       <Title text={"Biz bozordagi eng yaxshi uskunadan foydalanamiz"} />
-      <div className="grid grid-cols-2 gap-5 ">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5 ">
         {data.map((box, index) => {
           return (
-            <Card key={index} className="bg-[#F5F6FA] pt-[6px] pl-[6px] pr-[210px] rounded-[30px] shadow-none text-black ">
+            <Card key={index} className="bg-[#F5F6FA] pt-[6px] px-[6px] pb-4 md:pb-6 lg:pb-8 xl:pr-[110px] rounded-[30px] shadow-none text-black">
               <CardBody>
-                <Typography variant="h5" className=" text-5xl mb-5">
+                <Typography variant="h5" className="text-[32px] mb-5">
                   {box.title}
                 </Typography>
                 <Typography variant="paragraph" className="text-lg">

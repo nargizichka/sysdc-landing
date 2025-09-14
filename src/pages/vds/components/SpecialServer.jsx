@@ -1,7 +1,7 @@
 import { Card, CardBody, Typography, Button } from "@material-tailwind/react";
 function SpecialServer() {
   return (
-    <Card className=" bg-black flex flex-row items-center justify-between p-[60px] w-full mx-auto rounded-[30px]">
+    <Card className=" bg-black flex flex-col items-center justify-between py-8 md:flex-row md:p-[60px] w-full mx-auto rounded-[30px]">
       <CardBody className="flex flex-col">
         <Typography
           variant="h5"
