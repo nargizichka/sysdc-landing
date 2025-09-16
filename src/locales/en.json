@@ -56,5 +56,16 @@
   "faqs_3_q": "Can I connect my existing domain to SYSDC.uz services?",
   "faqs_3_a": "Yes, you can connect your domain to SYSDC.uz hosting services. Just update your domain's DNS settings to the required values.",
   "faqs_4_q": "How do I know if my hosting is secure?",
-  "faqs_4_a": "To check hosting security, look for SSL certificates, data backup, DDoS protection, and security monitoring services."
+  "faqs_4_a": "To check hosting security, look for SSL certificates, data backup, DDoS protection, and security monitoring services.",
+  "see_all": "See all",
+  "blog_title": "Blog",
+  "blog_loading": "Loading...",
+  "blog_empty": "No news found",
+  "blog_author": "Author",
+  "blog_views": "Views",
+  "blog_category": "Category",
+  "blog_date": "Date",
+  "blog_tags": "Tags",
+  "blog_popular": "Popular posts",
+  "blog_not_found": "Blog not found"
 }

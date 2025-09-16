@@ -56,5 +56,16 @@
   "faqs_3_q": "Mavjud domenimni SYSDC.uz xizmatlariga ulashim mumkinmi?",
   "faqs_3_a": "Ha, mavjud domeningizni SYSDC.uz hosting xizmatlariga ulashingiz mumkin. Buning uchun domeningiz DNS sozlamalarini kerakli ma'lumotlarga moslab o'zgartirishingiz kifoya.",
   "faqs_4_q": "Xostingim xavfsiz ekanligini qanday bilsam bo'ladi?",
-  "faqs_4_a": "Xosting xavfsizligini tekshirish uchun SSL sertifikati, fayl va ma'lumotlar zaxiralash, DDoS himoyasi, va xavfsizlik monitoringi kabi xizmatlar mavjudligiga e'tibor bering."
+  "faqs_4_a": "Xosting xavfsizligini tekshirish uchun SSL sertifikati, fayl va ma'lumotlar zaxiralash, DDoS himoyasi, va xavfsizlik monitoringi kabi xizmatlar mavjudligiga e'tibor bering.",
+  "see_all": "Barchasini ko'rish",
+  "blog_title": "Blog",
+  "blog_loading": "Yuklanmoqda...",
+  "blog_empty": "Yangiliklar topilmadi",
+  "blog_author": "Muallif",
+  "blog_views": "Ko'rishlar",
+  "blog_category": "Kategoriya",
+  "blog_date": "Sana",
+  "blog_tags": "Teglar",
+  "blog_popular": "Mashhur maqolalar",
+  "blog_not_found": "Blog topilmadi"
 }

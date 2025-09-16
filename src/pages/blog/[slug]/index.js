@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { useRouter } from "next/router";
 import { getBlogDetail, getPopularPosts } from "../../../services/blogApi";
+import Image from "next/image";
+import { useTranslation } from "react-i18next";
 
 const BlogDetail = () => {
   const router = useRouter();
@@ -9,6 +11,7 @@ const BlogDetail = () => {
   const [loading, setLoading] = useState(true);
   const [popular, setPopular] = useState([]);
   const lang = router.locale || 'ru';
+  const { t } = useTranslation();
 
   useEffect(() => {
     if (!slug) return;
@@ -33,45 +36,45 @@ const BlogDetail = () => {
     fetchPopular();
   }, []);
 
-  if (loading) return <div className="max-w-7xl mx-auto px-4 py-8">Загрузка...</div>;
-  if (!blog) return <div className="max-w-7xl mx-auto px-4 py-8">Blog topilmadi</div>;
+  if (loading) return <div className="max-w-7xl mx-auto px-4 py-8">{t('blog_loading')}</div>;
+  if (!blog) return <div className="max-w-7xl mx-auto px-4 py-8">{t('blog_not_found')}</div>;
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         <div className="lg:col-span-2">
           <article className="bg-white rounded-xl shadow-sm overflow-hidden">
             <div className="p-8 pb-0">
               <div className="mb-4">
-                <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-[rgb(250,137,107)]/10 text-[rgb(250,137,107)]">
+                <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-[rgb(239,48,94)]/10 text-[rgb(239,48,94)]">
                   {blog.category?.name}
                 </span>
               </div>
               <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6 leading-tight">{blog.title}</h1>
               <div className="flex flex-wrap items-center gap-6 text-sm text-gray-600 mb-6">
                 <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 bg-[rgb(250,137,107)] rounded-full flex items-center justify-center">
+                  <div className="w-8 h-8 bg-[rgb(239,48,94)] rounded-full flex items-center justify-center">
                     <i className="ri-user-fill text-white text-sm"></i>
                   </div>
-                  <span className="font-medium">{blog.author?.first_name} {blog.author?.last_name}</span>
+                  <span className="font-medium">{t('blog_author')}: {blog.author?.first_name} {blog.author?.last_name}</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <div className="w-5 h-5 flex items-center justify-center">
                     <i className="ri-calendar-line text-gray-400"></i>
                   </div>
-                  <span>{blog.created_at ? blog.created_at.slice(0, 10).split('-').reverse().join('/') : ''}</span>
+                  <span>{t('blog_date')}: {blog.created_at ? blog.created_at.slice(0, 10).split('-').reverse().join('/') : ''}</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <div className="w-5 h-5 flex items-center justify-center">
                     <i className="ri-eye-line text-gray-400"></i>
                   </div>
-                  <span>{blog.view_count} ko'rishlar</span>
+                  <span>{t('blog_views')}: {blog.view_count}</span>
                 </div>
               </div>
             </div>
             <div className="px-8 mb-8">
               <div className="aspect-[16/9] rounded-xl overflow-hidden bg-gray-100">
-                <img alt={blog.title} className="w-full h-full object-cover object-top" src={blog.featured_image} />
+                <Image alt={blog.title} className="w-full h-full object-cover object-top" src={blog.featured_image} width={800} height={450} priority={false} />
               </div>
             </div>
             <div className="px-8 pb-8">
@@ -79,7 +82,7 @@ const BlogDetail = () => {
                 '--tw-prose-body': 'rgb(55, 65, 81)',
                 '--tw-prose-headings': 'rgb(17, 24, 39)',
                 '--tw-prose-lead': 'rgb(75, 85, 99)',
-                '--tw-prose-links': 'rgb(250, 137, 107)',
+                '--tw-prose-links': 'rgb(239, 48, 94)',
                 '--tw-prose-bold': 'rgb(17, 24, 39)',
                 '--tw-prose-counters': 'rgb(107, 114, 128)',
                 '--tw-prose-bullets': 'rgb(209, 213, 219)',
@@ -96,10 +99,10 @@ const BlogDetail = () => {
                 <div dangerouslySetInnerHTML={{ __html: blog.full_content }} />
               </div>
               <div className="border-t pt-6">
-                <h3 className="text-lg font-semibold text-gray-900 mb-4">Teglar</h3>
+                <h3 className="text-lg font-semibold text-gray-900 mb-4">{t('blog_tags')}</h3>
                 <div className="flex flex-wrap gap-2">
                   {blog.hashtags?.map((tag) => (
-                    <span key={tag.id} className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-gray-100 text-gray-700 hover:bg-[rgb(250,137,107)]/10 hover:text-[rgb(250,137,107)] transition-colors cursor-pointer">
+                    <span key={tag.id} className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-gray-100 text-gray-700 hover:bg-[rgb(239,48,94)]/10 hover:text-[rgb(239,48,94)] transition-colors cursor-pointer">
                       #{tag.name}
                     </span>
                   ))}
@@ -112,9 +115,9 @@ const BlogDetail = () => {
           <div className="bg-white rounded-xl shadow-sm p-6">
             <h3 className="text-xl font-bold text-gray-900 mb-6 flex items-center">
               <div className="w-6 h-6 flex items-center justify-center mr-2">
-                <i className="ri-time-line text-[rgb(250,137,107)]"></i>
+                <i className="ri-time-line text-[rgb(239,48,94)]"></i>
               </div>
-              Popular maqolalar
+              {t('blog_popular')}
             </h3>
             <div className="space-y-4">
               {popular.map((item) => (
@@ -122,14 +125,14 @@ const BlogDetail = () => {
                   <div className="flex gap-4">
                     <div className="flex-shrink-0">
                       <div className="w-16 h-16 rounded-lg overflow-hidden bg-gray-100">
-                        <img alt={item.title} className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300" src={item.featured_image} />
+                        <Image alt={item.title} className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300" src={item.featured_image} width={64} height={64} priority={false} />
                       </div>
                     </div>
                     <div className="flex-1 min-w-0">
-                      <h4 className="text-sm font-semibold text-gray-900 group-hover:text-[rgb(250,137,107)] transition-colors mb-2 leading-snug">{item.title}</h4>
+                      <h4 className="text-sm font-semibold text-gray-900 group-hover:text-[rgb(239,48,94)] transition-colors mb-2 leading-snug">{item.title}</h4>
                       <div className="flex items-center gap-3 text-xs text-gray-500">
-                        <span className="flex items-center gap-1"><i className="ri-calendar-line"></i>{item.created_at ? item.created_at.slice(0, 10).split('-').reverse().join('/') : ''}</span>
-                        <span className="flex items-center gap-1"><i className="ri-eye-line"></i>{item.view_count}</span>
+                        <span className="flex items-center gap-1"><i className="ri-calendar-line"></i>{t('blog_date')}: {item.created_at ? item.created_at.slice(0, 10).split('-').reverse().join('/') : ''}</span>
+                        <span className="flex items-center gap-1"><i className="ri-eye-line"></i>{t('blog_views')}: {item.view_count}</span>
                       </div>
                     </div>
                   </div>
@@ -137,7 +140,9 @@ const BlogDetail = () => {
               ))}
             </div>
             <div className="mt-6 pt-4 border-t">
-              <button className="w-full bg-[rgb(250,137,107)] text-white px-4 py-2 rounded-lg hover:bg-[rgb(240,127,97)] transition-colors font-medium text-sm whitespace-nowrap cursor-pointer" onClick={() => router.push('/blog')}>Barcha maqolalarni ko'rish</button>
+              <button className="w-full bg-[rgb(239,48,94)] text-white px-4 py-2 rounded-lg hover:bg-[rgb(240,127,97)] transition-colors font-medium text-sm whitespace-nowrap cursor-pointer" onClick={() => router.push('/blog')}>
+                {t('see_all')}
+              </button>
             </div>
           </div>
         </div>
