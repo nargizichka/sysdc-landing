@@ -30,15 +30,29 @@ import {
 } from "@heroicons/react/24/solid";
 
 import Image from "next/image";
+import { useTranslation } from "react-i18next";
 
 function LanguageMenu({ lang, setLang, openMenu, setOpenMenu }) {
+  const { i18n } = useTranslation();
+  
   const languages = [
-    { code: "O'ZB", flag: "/flags/flag.png" },
-    { code: "English", flag: "/flags/united-kingdom.png" },
-    { code: "Spain", flag: "/flags/spain.png" },
+    { code: "uz", display: "O'zbek", flag: "/flags/uzbekistan.svg" },
+    { code: "uzc", display: "O'zbek (krill)", flag: "/flags/uzbekistan.svg" },
+    { code: "en", display: "English", flag: "/flags/united-states.svg" },
+    { code: "ru", display: "Русский", flag: "/flags/russia.svg" },
   ];
 
-  const currentLang = languages.find((l) => l.code === lang);
+  const currentLang = languages.find((l) => l.code === lang) || languages[0];
+
+  const handleLanguageChange = (langCode) => {
+    setLang(langCode);
+    i18n.changeLanguage(langCode);
+    
+    // Store language preference in localStorage
+    if (typeof window !== 'undefined') {
+      localStorage.setItem('lang', langCode);
+    }
+  };
 
   return (
     <Menu open={openMenu} handler={setOpenMenu}>
@@ -46,35 +60,34 @@ function LanguageMenu({ lang, setLang, openMenu, setOpenMenu }) {
         <Button
           size="md"
           variant="text"
-          className="flex items-center gap-2 border-0 font-inter text-base font-semibold justify-center"
+          className="flex items-center gap-2 border-0 font-inter text-base font-semibold justify-center
+            sm:text-xs sm:py-1 sm:px-2 sm:h-8"
         >
-          {lang}
+          {currentLang.display}
           <Image
             src={currentLang?.flag || "/flags/unknown.png"}
-            alt={lang}
+            alt={currentLang.display}
             width={18}
             height={12}
-            className="rounded-sm"
+            className="rounded-sm sm:w-4 sm:h-3"
           />
           <ChevronDownIcon
             strokeWidth={2.5}
-            className={`h-3.5 w-3.5 transition-transform ${
-              openMenu ? "rotate-180" : ""
-            }`}
+            className={`h-3.5 w-3.5 transition-transform ${openMenu ? "rotate-180" : ""} sm:w-3 sm:h-3`}
           />
         </Button>
       </MenuHandler>
       <MenuList className="max-h-72 w-32">
-        {languages.map(({ code, flag }) => (
+        {languages.map(({ code, display, flag }) => (
           <MenuItem
             key={code}
-            onClick={() => setLang(code)}
+            onClick={() => handleLanguageChange(code)}
             className="flex items-center justify-between px-3"
           >
-            <span>{code}</span>
+            <span>{display}</span>
             <Image
               src={flag}
-              alt={code}
+              alt={display}
               width={18}
               height={12}
               className="rounded-sm"
@@ -87,19 +100,45 @@ function LanguageMenu({ lang, setLang, openMenu, setOpenMenu }) {
 }
 
 function LoginButton() {
+  const { t } = useTranslation();
+  const handleLogin = () => {
+    window.location.href = "https://my.sysdc.uz";
+  };
   return (
-    <Button className="rounded-full w-[125px] h-[59px] bg-[#EE2F5E] py-2 px-8 text-base font-inter font-semibold normal-case flex items-center justify-center tracking-wider">
-      Kirish
-    </Button>
+      <Button
+          className="
+    rounded-full
+    bg-[#EE2F5E]
+    font-inter font-semibold
+    normal-case
+    flex items-center justify-center tracking-wider
+    transition-all duration-300 ease-in-out
+    hover:bg-[#d62851] hover:scale-105
+    active:scale-95
+    text-white
+
+    w-[80px] h-[32px] text-[10px] px-2 py-1     /* xs (default) */
+    sm:w-[90px] sm:h-[36px] sm:text-xs sm:px-3 sm:py-1
+    md:w-[110px] md:h-[45px] md:text-sm md:px-5 md:py-2
+    lg:w-[125px] lg:h-[55px] lg:text-base lg:px-7 lg:py-2
+    xl:w-[140px] xl:h-[60px] xl:text-lg xl:px-8 xl:py-3
+  "
+          onClick={handleLogin}
+      >
+        {t('login')}
+      </Button>
+
   );
 }
 
 function Header() {
+  const { t, i18n } = useTranslation();
   const [openMenuDesktop, setOpenMenuDesktop] = React.useState(false);
   const [openMenuMobile, setOpenMenuMobile] = React.useState(false);
 
   const [openNav, setOpenNav] = React.useState(false);
-  const [lang, setLang] = React.useState("O'ZB");
+  // Initialize with default language to avoid hydration errors
+  const [lang, setLang] = React.useState("uz");
   const [activeTab, setActiveTab] = React.useState("");
   const [isInputFocused, setIsInputFocused] = React.useState(false);
   const inputRef = useRef(null);
@@ -131,6 +170,17 @@ function Header() {
     setIsInputFocused(false);
   };
 
+
+  // Load language from localStorage after component mount to avoid hydration errors
+  React.useEffect(() => {
+    if (typeof window !== 'undefined') {
+      const storedLang = localStorage.getItem('lang');
+      if (storedLang) {
+        setLang(storedLang);
+        i18n.changeLanguage(storedLang);
+      }
+    }
+  }, [i18n]);
 
   React.useEffect(() => {
     const handleResize = () => {
@@ -301,24 +351,20 @@ function Header() {
 
   return (
     <ThemeProvider>
-      <Navbar className=" sticky z-50 top-0 mx-auto w-full border-none shadow-none font-inter px-0 mt-2">
-        <div className="mx-auto flex max-w-[1280px] items-center justify-between  text-blue-gray-900">
-          <Typography as="a" href="/" className="font-medium block w-[120px] sm:w-[150px] md:w-[180px] lg:w-[196px]">
+      <Navbar className="sticky z-50 top-0 w-full border-none shadow-none font-inter px-0 mt-2 bg-white">
+        <div className="flex w-[85%] mx-auto items-center justify-between text-blue-gray-900">
+          <Typography as="a" href="/" className="font-medium block w-[120px] sm:w-24 md:w-[180px] lg:w-[196px]">
             <div className="relative w-full h-auto">
               <Image
                 src="/photos/Logo.svg"
                 alt="Логотип"
                 width={196}
                 height={60}
+                className="sm:w-24 sm:h-8"
               />
             </div>
           </Typography>
-
-
-          <div className="hidden lg:block">{tabsList}</div>
-
-          {/* Desktop version */}
-          <div className="hidden items-center gap-2 lg:flex">
+          <div className="flex items-center gap-2">
             <LanguageMenu
               lang={lang}
               setLang={setLang}
@@ -327,24 +373,12 @@ function Header() {
             />
             <LoginButton />
           </div>
-
-          <IconButton
-            variant="text"
-            className="lg:hidden"
-            onClick={() => setOpenNav(!openNav)}
-          >
-            {openNav ? (
-              <XMarkIcon className="h-6 w-6" strokeWidth={2} />
-            ) : (
-              <Bars3Icon className="h-6 w-6" strokeWidth={2} />
-            )}
-          </IconButton>
         </div>
 
         {/* Mobile version */}
         <Collapse open={openNav}>
-          {tabsList}
-          <div className="flex w-full bg-red-400 flex-nowrap items-center justify-center gap-x-4 lg:hidden mt-4 px-4">
+          {/*{tabsList}*/}
+          <div className="flex w-full flex-nowrap items-center justify-center gap-x-4 mt-4 px-4">
             <LoginButton />
             <LanguageMenu
               lang={lang}

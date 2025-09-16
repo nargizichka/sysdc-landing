@@ -1,7 +1,9 @@
 import { Button, Typography } from "@material-tailwind/react";
 import Image from "next/image";
+import { useTranslation } from "react-i18next";
 
 function HeroSection() {
+  const { t } = useTranslation();
   return (
     <div className="max-w-[1440px] mx-auto mb-6 lg:mb-8  w-full bg-white">
       <div className="relative flex items-center justify-center lg:justify-between lg:pl-[90px] lg:pr-[103px] lg:rounded-[40px] bg-transparent lg:bg-black text-white md:justify-between">
@@ -10,28 +12,30 @@ function HeroSection() {
             as="h1"
             className="font-bold lg:font-extrabold font-outfit text-2xl lg:text-6xl flex flex-col items-center lg:items-start gap-[6px]"
           >
-            <span>Eng ishonchli</span>
-            <span>Hosting Xizmati!</span>
+            <span>{t('hero_title1')}</span>
+            <span>{t('hero_title2')}</span>
           </Typography>
           <Typography
             as="p"
             className="font-inter font-semibold text-sm lg:text-lg text-center lg:text-start mt-6 lg:mt-[10px]"
           >
-            Tezlik, xavfsizlik va uzluksiz ish faoliyati bilan mukammal xizmatni
-            tanlang!
+            {t('hero_desc')}
           </Typography>
           <div className="flex gap-[12px] mt-10 lg:mt-20">
-            <Button className="font-inter text-xs capitalize inline-block w-[114px] h-[44px] rounded-[22px] bg-custom-pink font-semibold border-none shadow-none opacity-100 p-[13px_22px]" style={{ angle: '0deg' }}>
-              <span className="text-[12px] leading-[16px]">Bog&apos;lanish</span>
-              
+            <Button
+              className="font-inter text-xs capitalize inline-block w-[114px] h-[44px] rounded-[22px] bg-custom-pink font-semibold border-none shadow-none opacity-100 p-[13px_22px]"
+              style={{ angle: '0deg' }}
+              onClick={() => window.open('https://t.me/SYSDC_HelpBot', '_blank')}
+            >
+              <span className="text-[12px] leading-[16px]">{t('hero_contact')}</span>
             </Button>
-           <Button
-             className="font-inter text-xs capitalize flex items-center justify-center w-[114px] h-[44px] rounded-[22px] bg-black border border-white font-semibold shadow-none p-[13px_22px]"
-             >
-                 <span className="text-[9px] font-medium whitespace-nowrap">
-                          Ko&apos;proq ma&apos;lumot
-                   </span>
-           </Button>
+           {/*<Button*/}
+           {/*  className="font-inter text-xs capitalize flex items-center justify-center w-[114px] h-[44px] rounded-[22px] bg-black border border-white font-semibold shadow-none p-[13px_22px]"*/}
+           {/*  >*/}
+           {/*      <span className="text-[9px] font-medium whitespace-nowrap">*/}
+           {/*               {t('hero_more')}*/}
+           {/*        </span>*/}
+           {/*</Button>*/}
 
           </div>
         </div>
@@ -41,10 +45,8 @@ function HeroSection() {
     absolute top-0 right-10
     w-[375px] h-[392px]
     bg-[url('/images/HeroBack.jpeg')] bg-cover bg-center
-    
   "
         ></div>
-
         <div
           className="block lg:hidden w-full h-full absolute bg-cover blur-sm bg-center bg-no-repeat"
           style={{ backgroundImage: "url('/images/HeroBack.jpeg')" }}

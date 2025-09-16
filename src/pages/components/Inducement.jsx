@@ -1,36 +1,34 @@
 import { Typography } from "@material-tailwind/react";
 import InducementCard from "@/components/ui/InducementCard";
 import { LoyaltyIcon, SpeedIcon, BudgetIcon } from "./icons";
-
-const constants = [
-  {
-    title: "Ishonchlilik",
-    description:
-      "Biz 99,9% ish vaqti va ma'lumotlar xavfsizligibilan serverlar va Internetning barqaror ishlashini ta'minlaymiz.",
-    icon: LoyaltyIcon,
-  },
-  {
-    title: "Yuqori tezlik",
-    description:
-      "Bizning serverlarimiz yuqori tezlik va ishonchlilikni kafolatlaydi,mijozlarimizga uzluksiz xizmat ko'rsatadi.",
-    icon: SpeedIcon,
-  },
-  {
-    title: "Qulay narx",
-    description:
-      "Biz sizning ehtiyojlaringiz va budjetingizga mos keladigan raqobatbardosh tariflarni taklif qilamiz.",
-    icon: BudgetIcon,
-  },
-];
+import { useTranslation } from "react-i18next";
 
 function Inducement() {
+  const { t } = useTranslation();
+  const constants = [
+    {
+      title: t("inducement_1_title"),
+      description: t("inducement_1_desc"),
+      icon: LoyaltyIcon,
+    },
+    {
+      title: t("inducement_2_title"),
+      description: t("inducement_2_desc"),
+      icon: SpeedIcon,
+    },
+    {
+      title: t("inducement_3_title"),
+      description: t("inducement_3_desc"),
+      icon: BudgetIcon,
+    },
+  ];
   return (
     <div className=" max-w-[1440px] mx-auto w-full   mt-7">
       <Typography
         variant="h1"
         className="font-semibold text-2xl lg:text-[50px] mb-[40px] font-outfit"
       >
-        Nega aynan biz?
+        {t("inducement_title")}
       </Typography>
       <ul className="flex 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
         {constants.map(({ title, description, icon: Icon }, index) => (

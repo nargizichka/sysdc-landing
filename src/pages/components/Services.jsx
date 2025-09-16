@@ -7,7 +7,9 @@ import {
 } from "@material-tailwind/react";
 import { useEffect, useState } from "react";
 import { UpArrowIcon } from "./icons";
+import { useTranslation } from "react-i18next";
 function Services() {
+  const { t } = useTranslation();
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -27,14 +29,15 @@ function Services() {
         variant="h1"
         className="font-semibold text-2xl lg:text-[40px] mb-[20px] font-outfit"
       >
-        Bizning xizmatlarimiz
+        {t('services_title')}
       </Typography>
       <div className="flex flex-wrap 2xl:flex-nowrap flex-col justify-center gap-2">
         <ul className="flex justify-center gap-5 flex-col xl:flex-row">
           <li className="flex flex-col items-center">
             <Card
               shadow={false}
-              className="relative grid h-[375px] lg:h-[600px] w-full xl:max-w-[522px] items-end justify-center overflow-hidden rounded-[40px]"
+              className="relative grid h-[375px] lg:h-[600px] w-full xl:max-w-[522px] items-end justify-center overflow-hidden rounded-[40px] cursor-pointer"
+              onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
             >
               <CardHeader
                 floated={false}
@@ -46,29 +49,30 @@ function Services() {
               </CardHeader>
 
               <CardBody className="relative p-3 md:py-14 md:px-12 mb-4 ml-2 ">
-                <Button className=" font-inter text-xs mb-4 lg:text-xl capitalize inline-block w-[120px] lg:w-[133px] h-[36px] lg:h-[60px]  rounded-full bg-white text-black font-semibold border-none shadow-none">
-                  <span>Ko'proq</span>
-                </Button>
+                {/*<Button className=" font-inter text-xs mb-4 lg:text-xl capitalize inline-block w-[120px] lg:w-[133px] h-[36px] lg:h-[60px]  rounded-full bg-white text-black font-semibold border-none shadow-none">*/}
+                {/*  <span>{t('services_more')}</span>*/}
+                {/*</Button>*/}
                 <Typography
                   variant="h2"
                   className="mb-4 text-white text-2xl text-[20px]"
                 >
-                  Server
+                  {t('services_server_title')}
                 </Typography>
                 <Typography
                   variant="paragraph"
                   color="white"
                   className=" text-md lg:text-xl font-extralight leading-[1.5] "
                 >
-                  Bizning serverlarimiz Germaniya, Rossiya va boshqa yirik
-                  davlatlarning ishonchli ma'lumot markazlarida joylashgan.
+                  {t('services_server_desc')}
                 </Typography>
               </CardBody>
             </Card>
           </li>
           <ul className="flex flex-col items-center gap-5">
             <div className="flex gap-5 w-full xl:w-fit">
-              <Card className="lg:max-w-[414px] xl:max-w-[738px]  2xl:max-w-[414px] min-h-[138px] xl:h-[290px]  shadow-none bg-custom-pink group rounded-[40px]">
+              <Card className="lg:max-w-[414px] xl:max-w-[738px]  2xl:max-w-[414px] min-h-[138px] xl:h-[290px]  shadow-none bg-custom-pink group rounded-[40px] cursor-pointer"
+                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+              >
                 <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
                   <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
                     <UpArrowIcon
@@ -80,19 +84,19 @@ function Services() {
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
                   >
-                    VPS/VDS
+                    {t('services_vps_title')}
                   </Typography>
                   <Typography
                     variant="paragraph"
                     className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
-                    Resurslarni to'liq boshqarish imkonini beruvchi virtual
-                    serverlar. Kuchli texnik infratuzilmamiz bilan qulaylik va
-                    barqarorlikni ta'minlaymiz.
+                    {t('services_vps_desc')}
                   </Typography>
                 </CardBody>
               </Card>
-              <Card className="xl:hidden 2xl:block 2xl:max-w-[305px] min-w-[134px] max-h-[290px] shadow-none bg-milky-white group rounded-[40px]">
+              <Card className="xl:hidden 2xl:block 2xl:max-w-[305px] min-w-[134px] max-h-[290px] shadow-none bg-milky-white group rounded-[40px] cursor-pointer"
+                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+              >
                 <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
                   <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
                     <UpArrowIcon
@@ -104,18 +108,20 @@ function Services() {
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
                   >
-                    Hosting
+                    {t('services_hosting_title')}
                   </Typography>
                   <Typography
                     variant="paragraph"
                     className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
-                    Saytingiz uchun qulay va tezkor xosting xizmatlari.
+                    {t('services_hosting_desc')}
                   </Typography>
                 </CardBody>
               </Card>
             </div>
-            <Card className="xl:max-w-[738px] h-full max-h-[290px] shadow-none bg-milky-white group rounded-[40px]">
+            <Card className="xl:max-w-[738px] h-full max-h-[290px] shadow-none bg-milky-white group rounded-[40px] cursor-pointer"
+              onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+            >
               <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
                 <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
                   <UpArrowIcon
@@ -127,15 +133,13 @@ function Services() {
                   variant="h1"
                   className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
                 >
-                  Domen
+                  {t('services_domen_title')}
                 </Typography>
                 <Typography
                   variant="paragraph"
                   className="text-xs lg:text-xl font-outfit"
                 >
-                  Brendingiz uchun eng mos va esda qolarli domenni tanlashga
-                  yordam beramiz. Sizga kerakli domenni tez va qulay tarzda
-                  ro'yxatdan o'tkazing!
+                  {t('services_domen_desc')}
                 </Typography>
               </CardBody>
             </Card>
@@ -143,7 +147,9 @@ function Services() {
         </ul>
         <ul className="flex justify-center gap-5 flex-col lg:flex-row">
           <li className="flex items-center gap-5">
-            <Card className="max-w-[414px] flex-1 h-full shadow-none bg-milky-white group rounded-[40px]">
+            <Card className="max-w-[414px] flex-1 h-full shadow-none bg-milky-white group rounded-[40px] cursor-pointer"
+              onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+            >
               <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
                 <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
                   <UpArrowIcon
@@ -155,19 +161,20 @@ function Services() {
                   variant="h1"
                   className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
                 >
-                  SSL <br /> sertifikati
+                  {t('services_ssl_title')}
                 </Typography>
                 <Typography
                   variant="paragraph"
                   className="text-xs lg:text-xl font-outfit line-clamp-2"
                 >
-                  Saytingiz xavfsizligini oshiring va foydalanuvchilaringiz
-                  ishonchini qozoning.
+                  {t('services_ssl_desc')}
                 </Typography>
               </CardBody>
             </Card>
             {isMobile && (
-              <Card className="flex-1 h-full shadow-none bg-black group rounded-[40px]">
+              <Card className="flex-1 h-full shadow-none bg-black group rounded-[40px] cursor-pointer"
+                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+              >
                 <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
                   <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
                     <UpArrowIcon
@@ -179,21 +186,22 @@ function Services() {
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
                   >
-                    Qo'llab <br /> quvvatlash
+                    {t('services_support_title')}
                   </Typography>
                   <Typography
                     variant="paragraph"
                     className="text-xs lg:text-xl font-outfit line-clamp-2"
                   >
-                    24/7 texnik yordam! Biz sizning barcha muammolaringizni tez
-                    va sifatli hal qilishga tayyormiz.
+                    {t('services_support_desc')}
                   </Typography>
                 </CardBody>
               </Card>
             )}
           </li>
           <li className="flex flex-col items-center">
-            <Card className="lg:max-w-[414px] h-full shadow-none bg-milky-white group rounded-[40px]">
+            <Card className="lg:max-w-[414px] h-full shadow-none bg-milky-white group rounded-[40px] cursor-pointer"
+              onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+            >
               <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
                 <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
                   <UpArrowIcon
@@ -205,22 +213,22 @@ function Services() {
                   variant="h1"
                   className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
                 >
-                  SMS
+                  {t('services_sms_title')}
                 </Typography>
                 <Typography
                   variant="paragraph"
                   className="text-xs lg:text-xl font-outfit line-clamp-4"
                 >
-                  Mijozlaringizga tez va oson aloqa yo'llarini taqdim eting.
-                  Bizning SMS xizmatlarimiz orqali xabarlaringizni istalgan
-                  vaqtda va joyda yetkazing.
+                  {t('services_sms_desc')}
                 </Typography>
               </CardBody>
             </Card>
           </li>
           {!isMobile && (
             <li className="flex flex-col items-center">
-              <Card className="max-w-[414px] h-full shadow-none bg-black group rounded-[40px]">
+              <Card className="max-w-[414px] h-full shadow-none bg-black group rounded-[40px] cursor-pointer"
+                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+              >
                 <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
                   <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
                     <UpArrowIcon
@@ -232,14 +240,13 @@ function Services() {
                     variant="h1"
                     className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
                   >
-                    Qo'llab quvvatlash
+                    {t('services_support_title')}
                   </Typography>
                   <Typography
                     variant="paragraph"
                     className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
-                    24/7 texnik yordam! Biz sizning barcha muammolaringizni tez
-                    va sifatli hal qilishga tayyormiz.
+                    {t('services_support_desc')}
                   </Typography>
                 </CardBody>
               </Card>

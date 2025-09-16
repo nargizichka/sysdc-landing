@@ -1,38 +1,24 @@
 import { Typography } from "@material-tailwind/react";
 import { DownArrowIcon } from "./icons";
 import FAQsCard from "@/components/ui/FAQsCard";
-
-const faqData = [
-  {
-    question: "Web-hosting nima va u qanday ishlaydi?",
-    answer:
-      "Web-hosting bu sizning veb-saytingiz fayllarini serverda saqlab, internet orqali foydalanuvchilarga ulanishni ta'minlaydigan xizmatdir. Saytga kirgan foydalanuvchi brauzer orqali serverdagi ma'lumotlarga murojaat qiladi.",
-  },
-  {
-    question: "Shared hosting bizning saytimiz uchun to'g'ri tanlovmi?",
-    answer:
-      "Agar siz kichik yoki o'rta hajmdagi saytga ega bo'lsangiz va yuqori trafik talab qilinmasa, shared hosting arzon va qulay tanlov bo'lishi mumkin. Ammo resurslar boshqa saytlar bilan bo'lishiladi.",
-  },
-  {
-    question: "Mavjud domenimni SYSDC.uz xizmatlariga ulashim mumkinmi?",
-    answer:
-      "Ha, mavjud domeningizni SYSDC.uz hosting xizmatlariga ulashingiz mumkin. Buning uchun domeningiz DNS sozlamalarini kerakli ma'lumotlarga moslab o'zgartirishingiz kifoya.",
-  },
-  {
-    question: "Xostingim xavfsiz ekanligini qanday bilsam bo'ladi?",
-    answer:
-      "Xosting xavfsizligini tekshirish uchun SSL sertifikati, fayl va ma'lumotlar zaxiralash, DDoS himoyasi, va xavfsizlik monitoringi kabi xizmatlar mavjudligiga e'tibor bering.",
-  },
-];
+import { useTranslation } from "react-i18next";
 
 const FAQs = () => {
+  const { t } = useTranslation();
+  const faqData = [
+    { question: t('faqs_1_q'), answer: t('faqs_1_a') },
+    { question: t('faqs_2_q'), answer: t('faqs_2_a') },
+    { question: t('faqs_3_q'), answer: t('faqs_3_a') },
+    { question: t('faqs_4_q'), answer: t('faqs_4_a') },
+  ];
+
   return (
     <div className="max-w-[1440px] mx-auto w-full py-3  mt-3">
       <Typography
         variant="h1"
         className="font-semibold text-2xl lg:text-[40px] mb-[35px] font-outfit"
       >
-        Ko&apos;p so&apos;raladigan savollar
+        {t('faqs_title')}
       </Typography>
       <ul className="flex 2xl:flex-nowrap justify-center flex-col lg:flex-row">
         <li className="flex flex-col">
