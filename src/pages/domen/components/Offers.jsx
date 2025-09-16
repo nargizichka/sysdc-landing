@@ -28,7 +28,7 @@ const Offers = () => {
   const handleFilterClick = (id) => {
     const updatedFilterBy = filterBy.map((link) => ({
       ...link,
-      isActive: link.id == id,
+      isActive: link.id === id,
     }));
     setFilterBy(updatedFilterBy);
   };
@@ -54,7 +54,7 @@ const Offers = () => {
         <Menu open={openMenu} handler={setOpenMenu}>
           <MenuHandler>
             <Button className="flex-1 min-w-28 flex items-center justify-center bg-milky-white p-[10px] font-medium text-outfit text-lg transition-all rounded-[10px] capitalize shadow-none">
-              <span>Ko'proq</span>
+              <span>Ko&apos;proq</span>
               <div className={`${openMenu ? "rotate-180" : ""} transition-all`}>
                 <DownArrowIcon />
               </div>
@@ -77,7 +77,7 @@ const Offers = () => {
               priceRubl={domain.price_rub}
               priceSom={domain.price_som}
             />
-            {domain.id == 10 && <AddsCard />}
+            {domain.id === 10 && <AddsCard />}
           </div>
         ))}
       </div>
