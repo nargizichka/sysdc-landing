@@ -6,7 +6,7 @@ import {
   FaceBookIcon,
   TelegramIcon,
 } from "./icons";
-import Link from "next/link";
+// import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const linksMiddle = [
@@ -53,18 +53,18 @@ function Footer() {
             </Button>
           </div>
         </div>
-        <ul className="flex flex-col flex-wrap items-start gap-[14px] lg:gap-y-4 font-outfit">
-          {linksMiddle.map((link) => (
-            <li key={link.name}>
-              <Link
-                href={link.href}
-                className="font-normal text-2xl transition-colors hover:text-blue-500 focus:text-blue-500"
-              >
-                {link.name}
-              </Link>
-            </li>
-          ))}
-        </ul>
+        {/*<ul className="flex flex-col flex-wrap items-start gap-[14px] lg:gap-y-4 font-outfit">*/}
+        {/*  {linksMiddle.map((link) => (*/}
+        {/*    <li key={link.name}>*/}
+        {/*      <Link*/}
+        {/*        href={link.href}*/}
+        {/*        className="font-normal text-2xl transition-colors hover:text-blue-500 focus:text-blue-500"*/}
+        {/*      >*/}
+        {/*        {link.name}*/}
+        {/*      </Link>*/}
+        {/*    </li>*/}
+        {/*  ))}*/}
+        {/*</ul>*/}
         <div className="lg:content-end gap-y-6">
           <ul className="mt-[90px]  lg:m-0 flex items-center gap-8 lg:gap-[22px] justify-end">
             {socialIcons.map((Icon, index) => (

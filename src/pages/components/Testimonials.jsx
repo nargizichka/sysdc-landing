@@ -96,7 +96,7 @@ function Testimonials() {
   }, []);
 
   return (
-    <div className="max-w-[1440px] mx-auto w-full py-6  mt-7">
+    <div className="mx-auto w-full py-6  mt-7">
       <Typography
         variant="h1"
         className="font-semibold px-6 lg:px-0 text-2xl lg:text-[50px] mb-[40px] font-outfit"
@@ -104,37 +104,32 @@ function Testimonials() {
         Nega aynan biz?
       </Typography>
       {isMobile ? (
-        <Swiper
-          modules={[Autoplay]}
-          spaceBetween={12}
-          slidesPerView={1.5}
-          centeredSlides={true}
-          loop={true}
-          speed={4000}
-          autoplay={{
-            delay: 0,
-            disableOnInteraction: false,
-          }}
-          breakpoints={{
-            640: {
-              slidesPerView: 2,
-              spaceBetween: 20,
-            },
-            960: {
-              slidesPerView: 3,
-              spaceBetween: 30,
-            },
-          }}
-          className="h-[296px] touch-pan-y"
-        >
-          {constants.map((item, index) => (
-            <SwiperSlide key={index} className="h-full">
-              {card(item)}
-            </SwiperSlide>
-          ))}
-        </Swiper>
+          <Swiper
+              modules={[Autoplay]}
+              spaceBetween={20}
+              slidesPerView={1.2} /* mobil uchun */
+              loop={true}
+              centeredSlides={false}
+              speed={3000}
+              autoplay={{
+                delay: 0,
+                disableOnInteraction: false,
+              }}
+              breakpoints={{
+                640: { slidesPerView: 2, spaceBetween: 20 },
+                960: { slidesPerView: 3, spaceBetween: 30 }, // 🟢 desktopda faqat 3 ta ko‘rinadi
+                1280: { slidesPerView: 3, spaceBetween: 40 }, // xl ekran ham 3 ta
+              }}
+              className="h-[296px] touch-pan-y"
+          >
+            {constants.map((item, index) => (
+                <SwiperSlide key={index} className="h-full">
+                  {card(item)}
+                </SwiperSlide>
+            ))}
+          </Swiper>
       ) : (
-        <ul className="flex flex-wrap md:flex-nowrap 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
+        <ul className="flex  md:flex-nowrap 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
           {constants.map(
             (item, index) =>
               index !== 3 && (

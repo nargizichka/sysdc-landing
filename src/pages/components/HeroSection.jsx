@@ -1,5 +1,5 @@
 import { Button, Typography } from "@material-tailwind/react";
-import Image from "next/image";
+// import Image from "next/image";
 import { useTranslation } from "react-i18next";
 
 function HeroSection() {
@@ -23,13 +23,32 @@ function HeroSection() {
           </Typography>
           <div className="flex gap-[12px] mt-10 lg:mt-20">
             <Button
-              className="font-inter text-xs capitalize inline-block w-[114px] h-[44px] rounded-[22px] bg-custom-pink font-semibold border-none shadow-none opacity-100 p-[13px_22px]"
-              style={{ angle: '0deg' }}
-              onClick={() => window.open('https://t.me/SYSDC_HelpBot', '_blank')}
+                className="
+    font-inter
+    text-sm
+    capitalize
+    inline-block
+    w-[140px] h-[50px]
+    rounded-[25px]
+    bg-custom-pink
+    font-semibold
+    border-none
+    shadow-md
+    opacity-100
+    p-[14px_26px]
+    transition-all duration-300 ease-in-out
+    hover:scale-105 hover:shadow-lg
+    active:scale-95
+  "
+                style={{ angle: '0deg' }}
+                onClick={() => window.open('https://t.me/SYSDC_HelpBot', '_blank')}
             >
-              <span className="text-[12px] leading-[16px]">{t('hero_contact')}</span>
+  <span className="text-[14px] leading-[18px]">
+    {t('hero_contact')}
+  </span>
             </Button>
-           {/*<Button*/}
+
+            {/*<Button*/}
            {/*  className="font-inter text-xs capitalize flex items-center justify-center w-[114px] h-[44px] rounded-[22px] bg-black border border-white font-semibold shadow-none p-[13px_22px]"*/}
            {/*  >*/}
            {/*      <span className="text-[9px] font-medium whitespace-nowrap">*/}

@@ -10,7 +10,7 @@ export default function App({ Component, pageProps }) {
       <div className="">
         <Header />
         <Component {...pageProps} />
-        {/*<Footer />*/}
+        <Footer />
       </div>
     </ThemeProvider>
   );

@@ -7,7 +7,6 @@ import {
   Collapse,
   Typography,
   Button,
-  IconButton,
   Menu,
   MenuHandler,
   MenuList,
@@ -18,14 +17,9 @@ import {
 } from "@material-tailwind/react";
 
 import {
-  Bars3Icon,
   ChevronDownIcon,
-  XMarkIcon,
 } from "@heroicons/react/24/outline";
 import {
-  Square3Stack3DIcon,
-  UserCircleIcon,
-  Cog6ToothIcon,
   MagnifyingGlassIcon,
 } from "@heroicons/react/24/solid";
 
@@ -117,11 +111,11 @@ function LoginButton() {
     active:scale-95
     text-white
 
-    w-[80px] h-[32px] text-[10px] px-2 py-1     /* xs (default) */
-    sm:w-[90px] sm:h-[36px] sm:text-xs sm:px-3 sm:py-1
-    md:w-[110px] md:h-[45px] md:text-sm md:px-5 md:py-2
-    lg:w-[125px] lg:h-[55px] lg:text-base lg:px-7 lg:py-2
-    xl:w-[140px] xl:h-[60px] xl:text-lg xl:px-8 xl:py-3
+    w-[70px] h-[28px] text-[10px] px-2 py-1     /* xs (default) */
+    sm:w-[85px] sm:h-[32px] sm:text-xs sm:px-3 sm:py-1
+    md:w-[100px] md:h-[38px] md:text-sm md:px-4 md:py-1.5
+    lg:w-[115px] lg:h-[45px] lg:text-sm lg:px-5 lg:py-2
+    xl:w-[125px] xl:h-[50px] xl:text-base xl:px-6 xl:py-2
   "
           onClick={handleLogin}
       >
@@ -132,7 +126,7 @@ function LoginButton() {
 }
 
 function Header() {
-  const { t, i18n } = useTranslation();
+  const {  i18n } = useTranslation();
   const [openMenuDesktop, setOpenMenuDesktop] = React.useState(false);
   const [openMenuMobile, setOpenMenuMobile] = React.useState(false);
 
@@ -356,12 +350,19 @@ function Header() {
           <Typography as="a" href="/" className="font-medium block w-[120px] sm:w-24 md:w-[180px] lg:w-[196px]">
             <div className="relative w-full h-auto">
               <Image
-                src="/photos/Logo.svg"
-                alt="Логотип"
-                width={196}
-                height={60}
-                className="sm:w-24 sm:h-8"
+                  src="/photos/Logo.svg"
+                  alt="Логотип"
+                  width={196}
+                  height={60}
+                  className="
+    w-[90px] h-auto             /* default (xs) */
+    sm:w-[110px] sm:h-auto      /* ≥640px */
+    md:w-[130px] md:h-auto      /* ≥768px */
+    lg:w-[150px] lg:h-auto      /* ≥1024px */
+    xl:w-[170px] xl:h-auto      /* ≥1280px */
+  "
               />
+
             </div>
           </Typography>
           <div className="flex items-center gap-2">

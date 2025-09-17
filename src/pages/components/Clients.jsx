@@ -30,7 +30,7 @@ function Clients() {
     <div>
       <Typography
         variant="h1"
-        className="font-semibold px-6 lg:px-0 text-2xl lg:text-[50px] mb-[40px] font-outfit"
+        className="font-semibold mt-6 px-6 lg:px-0 text-2xl lg:text-[50px] mb-[40px] font-outfit"
       >
         {t('clients_title')}
       </Typography>
