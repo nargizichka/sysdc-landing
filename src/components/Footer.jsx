@@ -6,6 +6,8 @@ import {
   FaceBookIcon,
   TelegramIcon,
 } from "./icons";
+import { useTranslation } from "react-i18next";
+
 // import Link from "next/link";
 import { useEffect, useState } from "react";
 
@@ -34,6 +36,7 @@ function Footer() {
 
     return () => window.removeEventListener("resize", handleResize);
   }, []);
+  const { t, i18n } = useTranslation();
 
   return (
     <footer className="max-w-[1440px] mx-auto mt-[120px] lg:mb-[90px] lg:px-20 w-full bg-white">
@@ -46,10 +49,15 @@ function Footer() {
               className="w-full lg:w-fit font-semibold text-xl font-outfit leading-[100%] lg:text-[30px] flex flex-col items-start"
             >
               <span>200K mijozlar bizga ishonishgan.</span>
-              <span>Siz ham bizga qo'shiling!</span>
+              <span>Siz ham bizga qo&apos;shiling!</span>
             </Typography>
-            <Button className="text-xs p-0 font-inter lg:text-base inline-block w-[86px] h-[44px]  lg:w-[125px] lg:h-[59px]  rounded-full bg-white text-black font-semibold border-none shadow-none">
-              <span>Kirish</span>
+            <Button className="text-xs p-0 font-inter lg:text-base inline-block w-[86px] rounded-full bg-white text-black font-semibold border-none shadow-none
+            w-[70px] h-[28px] text-[10px] px-2 py-1     /* xs (default) */
+    sm:w-[85px] sm:h-[32px] sm:text-xs sm:px-3 sm:py-1
+    md:w-[100px] md:h-[38px] md:text-sm md:px-4 md:py-1.5
+    lg:w-[115px] lg:h-[45px] lg:text-sm lg:px-5 lg:py-2
+    xl:w-[125px] xl:h-[59px] xl:text-base xl:px-6 xl:py-2">
+              <span>   {t('login')}</span>
             </Button>
           </div>
         </div>

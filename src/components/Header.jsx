@@ -55,16 +55,21 @@ function LanguageMenu({ lang, setLang, openMenu, setOpenMenu }) {
           size="md"
           variant="text"
           className="flex items-center gap-2 border-0 font-inter text-base font-semibold justify-center
-            sm:text-xs sm:py-1 sm:px-2 sm:h-8"
+            sm:text-xs sm:py-1 sm:px-2 sm:h-8
+            w-[70px] h-[28px] text-[10px] px-2 py-1     /* xs (default) */
+    sm:w-[85px] sm:h-[32px] sm:text-xs sm:px-3 sm:py-1
+    md:w-[100px] md:h-[38px] md:text-sm md:px-4 md:py-1.5
+    lg:w-[115px] lg:h-[45px] lg:text-sm lg:px-5 lg:py-2
+    xl:w-[125px] xl:h-[59px] xl:text-base xl:px-6 xl:py-2"
         >
-          {currentLang.display}
-          <Image
-            src={currentLang?.flag || "/flags/unknown.png"}
-            alt={currentLang.display}
-            width={18}
-            height={12}
-            className="rounded-sm sm:w-4 sm:h-3"
-          />
+          {currentLang.code}
+          {/*<Image*/}
+          {/*  src={currentLang?.flag || "/flags/unknown.png"}*/}
+          {/*  alt={currentLang.display}*/}
+          {/*  width={18}*/}
+          {/*  height={12}*/}
+          {/*  className="rounded-sm sm:w-4 sm:h-3"*/}
+          {/*/>*/}
           <ChevronDownIcon
             strokeWidth={2.5}
             className={`h-3.5 w-3.5 transition-transform ${openMenu ? "rotate-180" : ""} sm:w-3 sm:h-3`}
@@ -115,7 +120,7 @@ function LoginButton() {
     sm:w-[85px] sm:h-[32px] sm:text-xs sm:px-3 sm:py-1
     md:w-[100px] md:h-[38px] md:text-sm md:px-4 md:py-1.5
     lg:w-[115px] lg:h-[45px] lg:text-sm lg:px-5 lg:py-2
-    xl:w-[125px] xl:h-[50px] xl:text-base xl:px-6 xl:py-2
+    xl:w-[125px] xl:h-[59px] xl:text-base xl:px-6 xl:py-2
   "
           onClick={handleLogin}
       >

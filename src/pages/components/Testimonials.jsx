@@ -57,7 +57,7 @@ const card = (item, isMobile) => {
         <div
           className={
             (isMobile ? "w-[30px] h-[30px]" : "w-[63px] h-[63px]") +
-            " flex items-center justify-center rounded-full bg-gradient-to-br from-[#A7BFE8] to-[#6190E8] text-white font-bold text-lg lg:text-2xl select-none"
+            " flex items-center justify-center shrink-0 rounded-full bg-gradient-to-br from-[#A7BFE8] to-[#6190E8] text-white font-bold text-lg lg:text-2xl select-none"
           }
           style={{
             width: isMobile ? "30px" : "63px",
@@ -103,43 +103,48 @@ function Testimonials() {
       >
         Nega aynan biz?
       </Typography>
-      {isMobile ? (
-          <Swiper
-              modules={[Autoplay]}
-              spaceBetween={20}
-              slidesPerView={1.2} /* mobil uchun */
-              loop={true}
-              centeredSlides={false}
-              speed={3000}
-              autoplay={{
-                delay: 0,
-                disableOnInteraction: false,
-              }}
-              breakpoints={{
-                640: { slidesPerView: 2, spaceBetween: 20 },
-                960: { slidesPerView: 3, spaceBetween: 30 }, // 🟢 desktopda faqat 3 ta ko‘rinadi
-                1280: { slidesPerView: 3, spaceBetween: 40 }, // xl ekran ham 3 ta
-              }}
-              className="h-[296px] touch-pan-y"
-          >
+      {/*{isMobile ? (*/}
+      <Swiper
+          modules={[Autoplay]}
+          spaceBetween={12}
+          slidesPerView={1.5}
+          centeredSlides={true}
+          loop={true}
+          speed={4000}
+          autoplay={{
+            delay: 0,
+            disableOnInteraction: false,
+          }}
+          breakpoints={{
+            640: {
+              slidesPerView: 2,
+              spaceBetween: 20,
+            },
+            960: {
+              slidesPerView: 3,
+              spaceBetween: 30,
+            },
+          }}
+          className="touch-pan-y"
+      >
             {constants.map((item, index) => (
                 <SwiperSlide key={index} className="h-full">
                   {card(item)}
                 </SwiperSlide>
             ))}
           </Swiper>
-      ) : (
-        <ul className="flex  md:flex-nowrap 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
-          {constants.map(
-            (item, index) =>
-              index !== 3 && (
-                <li key={index} className="flex flex-col items-center">
-                  {card(item)}
-                </li>
-              )
-          )}
-        </ul>
-      )}
+      {/*) : (*/}
+      {/*  <ul className="flex  md:flex-nowrap 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">*/}
+      {/*    {constants.map(*/}
+      {/*      (item, index) =>*/}
+      {/*        index !== 3 && (*/}
+      {/*          <li key={index} className="flex flex-col items-center">*/}
+      {/*            {card(item)}*/}
+      {/*          </li>*/}
+      {/*        )*/}
+      {/*    )}*/}
+      {/*  </ul>*/}
+      {/*)}*/}
     </div>
   );
 }
