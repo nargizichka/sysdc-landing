@@ -67,5 +67,8 @@
   "blog_date": "Date",
   "blog_tags": "Tags",
   "blog_popular": "Popular posts",
-  "blog_not_found": "Blog not found"
+  "blog_not_found": "Blog not found",
+  "footer.trust": "200K customers trusted us.",
+  "footer.join": "Join us today!",
+  "footer.login": "Login"
 }

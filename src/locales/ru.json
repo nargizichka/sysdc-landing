@@ -67,5 +67,8 @@
   "blog_date": "Дата",
   "blog_tags": "Теги",
   "blog_popular": "Популярные статьи",
-  "blog_not_found": "Блог не найден"
+  "blog_not_found": "Блог не найден",
+  "footer.trust": "200К клиентов доверяют нам.",
+  "footer.join": "Присоединяйтесь к нам!",
+  "footer.login": "Войти"
 }

@@ -9,6 +9,8 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Quotation } from "./icons";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";
+import { useTranslation } from "react-i18next";
+
 const constants = [
   {
     name: "Oybek",
@@ -33,7 +35,9 @@ const constants = [
 
   // Karusel kutilganidek ishlashi uchun eng kamida 4 ta karta kerak, shuning uchun
 ];
+
 const card = (item, isMobile) => {
+
   return (
     <Card
       color="transparent"
@@ -94,6 +98,7 @@ function Testimonials() {
 
     return () => window.removeEventListener("resize", handleResize);
   }, []);
+  const { t } = useTranslation();
 
   return (
     <div className="mx-auto w-full py-6  mt-7">
@@ -101,7 +106,8 @@ function Testimonials() {
         variant="h1"
         className="font-semibold px-6 lg:px-0 text-2xl lg:text-[50px] mb-[40px] font-outfit"
       >
-        Nega aynan biz?
+        {t('testimonials_title')}
+
       </Typography>
       {/*{isMobile ? (*/}
       <Swiper

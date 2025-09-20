@@ -67,5 +67,10 @@
   "blog_date": "Sana",
   "blog_tags": "Teglar",
   "blog_popular": "Mashhur maqolalar",
-  "blog_not_found": "Blog topilmadi"
+  "blog_not_found": "Blog topilmadi",
+  "footer.trust": "200K mijozlar bizga ishonishgan.",
+  "footer.join": "Siz ham bizga qo'shiling!",
+  "footer.login": "Kirish"
+
+
 }

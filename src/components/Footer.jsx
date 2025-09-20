@@ -48,8 +48,8 @@ function Footer() {
               as="h1"
               className="w-full lg:w-fit font-semibold text-xl font-outfit leading-[100%] lg:text-[30px] flex flex-col items-start"
             >
-              <span>200K mijozlar bizga ishonishgan.</span>
-              <span>Siz ham bizga qo&apos;shiling!</span>
+              <span>{t("footer.trust")}</span>
+              <span>{t("footer.join")}</span>
             </Typography>
             <Button className="text-xs p-0 font-inter lg:text-base inline-block w-[86px] rounded-full bg-white text-black font-semibold border-none shadow-none
             w-[70px] h-[28px] text-[10px] px-2 py-1     /* xs (default) */
