@@ -38,11 +38,11 @@ function HeroSection() {
     transition-all duration-300 ease-in-out
     hover:scale-105 hover:shadow-lg
     active:scale-95
-    w-[70px] h-[28px] text-[10px] px-2 py-1     /* xs (default) */
-    sm:w-[85px] sm:h-[32px] sm:text-xs sm:px-3 sm:py-1
-    md:w-[100px] md:h-[38px] md:text-sm md:px-4 md:py-1.5
-    lg:w-[115px] lg:h-[45px] lg:text-sm lg:px-5 lg:py-2
-    xl:w-[125px] xl:h-[59px] xl:text-base xl:px-6 xl:py-2
+    min-w-[70px] h-[28px] text-[10px] px-2 py-1     /* xs (default) */
+    sm:min-w-[85px] sm:h-[32px] sm:text-xs sm:px-3 sm:py-1
+    md:min-w-[100px] md:h-[38px] md:text-sm md:px-4 md:py-1.5
+    lg:min-w-[115px] lg:h-[45px] lg:text-sm lg:px-5 lg:py-2
+    xl:min-w-[150px] xl:h-[59px] xl:text-base xl:px-6 xl:py-2
   "
                 style={{ angle: '0deg' }}
                 onClick={() => window.open('https://t.me/SYSDC_HelpBot', '_blank')}

@@ -2,7 +2,7 @@ import { Card, CardBody, Typography } from "@material-tailwind/react";
 
 const InducementCard = ({title, description, icon: Icon}) => {
   return (
-    <Card className="w-full lg:max-w-[413px] h-[269px] shadow-none bg-milky-white rounded-[50px]">
+    <Card className="w-full lg:max-w-[500px] h-[269px] shadow-none bg-milky-white rounded-[50px]">
       <CardBody className="text-black p-6 lg:p-[30px]">
         <Icon />
         <Typography

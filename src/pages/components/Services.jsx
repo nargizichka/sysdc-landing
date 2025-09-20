@@ -1,5 +1,4 @@
 import {
-  Button,
   Card,
   CardBody,
   CardHeader,
@@ -24,7 +23,7 @@ function Services() {
   }, []);
 
   return (
-    <div className="max-w-[1440px] mx-auto w-full  mt-6">
+    <div className="mx-auto w-full  mt-6">
       <Typography
         variant="h1"
         className="font-semibold text-2xl lg:text-[40px] mb-[20px] font-outfit"
@@ -36,7 +35,7 @@ function Services() {
           <li className="flex flex-col items-center">
             <Card
               shadow={false}
-              className="relative grid h-[375px] lg:h-[600px] w-full xl:max-w-[522px] items-end justify-center overflow-hidden rounded-[40px] cursor-pointer"
+              className="relative grid h-[375px] lg:h-[600px] w-full xl:max-w-[600px] items-end justify-center overflow-hidden rounded-[40px] cursor-pointer"
               onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
             >
               <CardHeader
@@ -68,189 +67,287 @@ function Services() {
               </CardBody>
             </Card>
           </li>
-          <ul className="flex flex-col items-center gap-5">
-            <div className="flex gap-5 w-full xl:w-fit">
-              <Card className="lg:max-w-[414px] xl:max-w-[738px]  2xl:max-w-[414px] min-h-[138px] xl:h-[290px]  shadow-none bg-custom-pink group rounded-[40px] cursor-pointer"
-                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+          <ul className="flex flex-col items-center gap-3 xl:gap-5">
+            <div className="flex gap-3 xl:gap-5 w-full xl:w-fit">
+              <Card
+                  className="lg:max-w-[500px] xl:max-w-[738px] 2xl:max-w-[414px]
+    min-h-[138px] xl:h-[290px] shadow-none bg-custom-pink group
+    cursor-pointer rounded-[25px] lg:rounded-[40px]"
+                  onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
               >
-                <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+                <CardBody
+                    className="h-full text-white p-3 lg:p-[40px] flex flex-col
+      items-center justify-center text-center
+      lg:items-start lg:justify-end lg:text-left relative"
+                >
+                  {/* UpArrowIcon */}
+                  <div
+                      className="absolute right-0 top-0 lg:right-7 lg:top-7
+        group-hover:translate-x-1 group-hover:-translate-y-1
+        lg:group-hover:translate-x-3 lg:group-hover:-translate-y-3
+        transition-all"
+                  >
                     <UpArrowIcon
-                      color="white"
-                      classNmae="scale-50 lg:scale-100"
+                        color="#020F15"
+                        classNmae="scale-50 lg:scale-100"
                     />
                   </div>
+
                   <Typography
-                    variant="h1"
-                    className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                      variant="h1"
+                      className="mb-2.5 mt-[25px] font-semibold
+        text-base lg:text-[40px] font-outfit leading-[100%]"
                   >
                     {t('services_vps_title')}
                   </Typography>
                   <Typography
-                    variant="paragraph"
-                    className="text-xs lg:text-xl font-outfit line-clamp-3"
+                      variant="paragraph"
+                      className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
                     {t('services_vps_desc')}
                   </Typography>
                 </CardBody>
               </Card>
-              <Card className="xl:hidden 2xl:block 2xl:max-w-[305px] min-w-[134px] max-h-[290px] shadow-none bg-milky-white group rounded-[40px] cursor-pointer"
-                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+
+              <Card
+                  className="min-w-[100px] lg:max-w-[500px] min-h-[138px] h-full shadow-none bg-milky-white group
+    cursor-pointer rounded-[25px] lg:rounded-[40px]"
+                  onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
               >
-                <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+                <CardBody
+                    className="relative p-3 lg:p-[40px] h-full
+    flex flex-col
+    items-center justify-center text-center
+    lg:items-start lg:justify-end lg:text-left"
+                >
+                  {/* UpArrowIcon */}
+                  <div className="absolute right-0 top-0 lg:right-7 lg:top-7
+      group-hover:translate-x-1 group-hover:-translate-y-1 lg:group-hover:translate-x-3 lg:group-hover:-translate-y-3
+      transition-all">
                     <UpArrowIcon
-                      color="#020F15"
-                      classNmae="scale-50 lg:scale-100"
+                        color="#020F15"
+                        classNmae="scale-50 lg:scale-100"
                     />
                   </div>
+
                   <Typography
-                    variant="h1"
-                    className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                      variant="h1"
+                      className="mb-2 mt-[25px] font-semibold
+        text-base lg:text-[40px] font-outfit leading-[100%]"
                   >
                     {t('services_hosting_title')}
                   </Typography>
                   <Typography
-                    variant="paragraph"
-                    className="text-xs lg:text-xl font-outfit line-clamp-3"
+                      variant="paragraph"
+                      className="text-xs lg:text-xl font-outfit line-clamp-3"
                   >
                     {t('services_hosting_desc')}
                   </Typography>
                 </CardBody>
               </Card>
+
             </div>
-            <Card className="xl:max-w-[738px] h-full max-h-[290px] shadow-none bg-milky-white group rounded-[40px] cursor-pointer"
-              onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+            <Card
+                className="xl:max-w-[800px] h-full max-h-[290px] shadow-none
+    bg-milky-white group cursor-pointer
+    rounded-[25px] lg:rounded-[40px]"
+                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
             >
-              <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
-                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+              <CardBody
+                  className="h-full text-black p-3 lg:p-[40px] flex flex-col
+      items-center justify-center text-center
+      lg:items-start lg:justify-end lg:text-left relative"
+              >
+                {/* UpArrowIcon */}
+                <div
+                    className="absolute right-0 top-0 lg:right-7 lg:top-7
+        group-hover:translate-x-1 group-hover:-translate-y-1
+        lg:group-hover:translate-x-3 lg:group-hover:-translate-y-3
+        transition-all"
+                >
                   <UpArrowIcon
-                    color="#020F15"
-                    classNmae="scale-50 lg:scale-100"
+                      color="#020F15"
+                      classNmae="scale-50 lg:scale-100"
                   />
                 </div>
+
                 <Typography
-                  variant="h1"
-                  className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                    variant="h1"
+                    className="mb-2.5 mt-[25px] font-semibold
+        text-base lg:text-[40px] font-outfit leading-[100%]"
                 >
                   {t('services_domen_title')}
                 </Typography>
                 <Typography
-                  variant="paragraph"
-                  className="text-xs lg:text-xl font-outfit"
+                    variant="paragraph"
+                    className="text-xs lg:text-xl font-outfit"
                 >
                   {t('services_domen_desc')}
                 </Typography>
               </CardBody>
             </Card>
+
           </ul>
         </ul>
-        <ul className="flex justify-center gap-5 flex-col lg:flex-row">
-          <li className="flex items-center gap-5">
-            <Card className="max-w-[414px] flex-1 h-full shadow-none bg-milky-white group rounded-[40px] cursor-pointer"
-              onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+        <ul className="flex justify-center gap-3 xl:gap-5 flex-col lg:flex-row">
+          <li className="flex items-center gap-3 xl:gap-5">
+            {/* SSL Card */}
+            <Card
+                className="max-w-[500px] flex-1 h-full shadow-none bg-milky-white group
+        cursor-pointer rounded-[25px] lg:rounded-[40px]"
+                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
             >
-              <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
-                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+              <CardBody
+                  className="h-full text-black p-3 lg:p-[40px] flex flex-col
+          items-center justify-center text-center
+          lg:items-start lg:justify-end lg:text-left relative"
+              >
+                <div
+                    className="absolute right-0 top-0 lg:right-7 lg:top-7
+            group-hover:translate-x-1 group-hover:-translate-y-1
+            lg:group-hover:translate-x-3 lg:group-hover:-translate-y-3
+            transition-all"
+                >
                   <UpArrowIcon
-                    color="#020F15"
-                    classNmae="scale-50 lg:scale-100"
-                  />
-                </div>
+                      color="#020F15"
+                      classNmae="scale-50 lg:scale-100"
+                  />                </div>
+
                 <Typography
-                  variant="h1"
-                  className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
+                    variant="h1"
+                    className="mb-2.5 mt-[25px] font-semibold
+            text-base lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
                 >
                   {t('services_ssl_title')}
                 </Typography>
                 <Typography
-                  variant="paragraph"
-                  className="text-xs lg:text-xl font-outfit line-clamp-2"
+                    variant="paragraph"
+                    className="text-xs lg:text-xl font-outfit line-clamp-2"
                 >
                   {t('services_ssl_desc')}
                 </Typography>
               </CardBody>
             </Card>
+
+            {/* Support Card - faqat mobile */}
             {isMobile && (
-              <Card className="flex-1 h-full shadow-none bg-black group rounded-[40px] cursor-pointer"
-                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
-              >
-                <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
-                    <UpArrowIcon
-                      color="white"
-                      classNmae="scale-50 lg:scale-100"
-                    />
-                  </div>
-                  <Typography
-                    variant="h1"
-                    className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                <Card
+                    className="flex-1 h-full shadow-none bg-black group
+          cursor-pointer rounded-[25px] lg:rounded-[40px]"
+                    onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+                >
+                  <CardBody
+                      className="h-full text-white p-3 lg:p-[40px] flex flex-col
+            items-center justify-center text-center
+            lg:items-start lg:justify-end lg:text-left relative"
                   >
-                    {t('services_support_title')}
-                  </Typography>
-                  <Typography
-                    variant="paragraph"
-                    className="text-xs lg:text-xl font-outfit line-clamp-2"
-                  >
-                    {t('services_support_desc')}
-                  </Typography>
-                </CardBody>
-              </Card>
+                    <div
+                        className="absolute right-0 top-0 lg:right-7 lg:top-7
+              group-hover:translate-x-1 group-hover:-translate-y-1
+              lg:group-hover:translate-x-3 lg:group-hover:-translate-y-3
+              transition-all"
+                    >
+                      <UpArrowIcon
+                          color="#020F15"
+                          classNmae="scale-50 lg:scale-100"
+                      />                    </div>
+
+                    <Typography
+                        variant="h1"
+                        className="mb-2.5 mt-[25px] font-semibold
+              text-base lg:text-[40px] font-outfit leading-[100%]"
+                    >
+                      {t('services_support_title')}
+                    </Typography>
+                    <Typography
+                        variant="paragraph"
+                        className="text-xs lg:text-xl font-outfit line-clamp-2"
+                    >
+                      {t('services_support_desc')}
+                    </Typography>
+                  </CardBody>
+                </Card>
             )}
           </li>
+
+          {/* SMS Card */}
           <li className="flex flex-col items-center">
-            <Card className="lg:max-w-[414px] h-full shadow-none bg-milky-white group rounded-[40px] cursor-pointer"
-              onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+            <Card
+                className="lg:max-w-[500px] h-full shadow-none bg-milky-white group
+        cursor-pointer rounded-[25px] lg:rounded-[40px]"
+                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
             >
-              <CardBody className="h-full text-black p-3 flex flex-col justify-end lg:p-[40px] relative">
-                <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
+              <CardBody
+                  className="h-full text-black p-3 lg:p-[40px] flex flex-col
+          items-center justify-center text-center
+          lg:items-start lg:justify-end lg:text-left relative"
+              >
+                <div
+                    className="absolute right-0 top-0 lg:right-7 lg:top-7
+            group-hover:translate-x-1 group-hover:-translate-y-1
+            lg:group-hover:translate-x-3 lg:group-hover:-translate-y-3
+            transition-all"
+                >
                   <UpArrowIcon
-                    color="#020F15"
-                    classNmae="scale-50 lg:scale-100"
-                  />
-                </div>
+                      color="#020F15"
+                      classNmae="scale-50 lg:scale-100"
+                  />                </div>
+
                 <Typography
-                  variant="h1"
-                  className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%]"
+                    variant="h1"
+                    className="mb-2.5 mt-[25px] font-semibold
+            text-base lg:text-[40px] font-outfit leading-[100%]"
                 >
                   {t('services_sms_title')}
                 </Typography>
                 <Typography
-                  variant="paragraph"
-                  className="text-xs lg:text-xl font-outfit line-clamp-4"
+                    variant="paragraph"
+                    className="text-xs lg:text-xl font-outfit line-clamp-4"
                 >
                   {t('services_sms_desc')}
                 </Typography>
               </CardBody>
             </Card>
           </li>
+
+          {/* Support Card - faqat desktop */}
           {!isMobile && (
-            <li className="flex flex-col items-center">
-              <Card className="max-w-[414px] h-full shadow-none bg-black group rounded-[40px] cursor-pointer"
-                onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
-              >
-                <CardBody className="h-full text-white p-3 flex flex-col justify-end lg:p-[40px] relative">
-                  <div className="absolute right-7 top-7 group-hover:translate-x-3 group-hover:-translate-y-3 transition-all">
-                    <UpArrowIcon
-                      color="white"
-                      classNmae="scale-50 lg:scale-100"
-                    />
-                  </div>
-                  <Typography
-                    variant="h1"
-                    className="mb-2.5 mt-[25px] font-semibold text-lg lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
+              <li className="flex flex-col items-center">
+                <Card
+                    className="max-w-[500px] h-full shadow-none bg-black group
+          cursor-pointer rounded-2xl lg:rounded-[40px]"
+                    onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
+                >
+                  <CardBody
+                      className="h-full text-white p-3 lg:p-[40px] flex flex-col
+            items-center justify-center text-center
+            lg:items-start lg:justify-end lg:text-left relative"
                   >
-                    {t('services_support_title')}
-                  </Typography>
-                  <Typography
-                    variant="paragraph"
-                    className="text-xs lg:text-xl font-outfit line-clamp-3"
-                  >
-                    {t('services_support_desc')}
-                  </Typography>
-                </CardBody>
-              </Card>
-            </li>
+                    <div
+                        className="absolute right-3 top-3 lg:right-7 lg:top-7
+              group-hover:translate-x-1 group-hover:-translate-y-1
+              lg:group-hover:translate-x-3 lg:group-hover:-translate-y-3
+              transition-all"
+                    >
+                      <UpArrowIcon color="white" className="w-4 h-4 lg:w-7 lg:h-7" />
+                    </div>
+
+                    <Typography
+                        variant="h1"
+                        className="mb-2.5 mt-[25px] font-semibold
+              text-base lg:text-[40px] font-outfit leading-[100%] line-clamp-2"
+                    >
+                      {t('services_support_title')}
+                    </Typography>
+                    <Typography
+                        variant="paragraph"
+                        className="text-xs lg:text-xl font-outfit line-clamp-3"
+                    >
+                      {t('services_support_desc')}
+                    </Typography>
+                  </CardBody>
+                </Card>
+              </li>
           )}
         </ul>
       </div>

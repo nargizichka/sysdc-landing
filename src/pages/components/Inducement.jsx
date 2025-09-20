@@ -23,7 +23,7 @@ function Inducement() {
     },
   ];
   return (
-    <div className=" max-w-[1440px] mx-auto w-full   mt-7">
+    <div className="mx-auto w-full   mt-7">
       <Typography
         variant="h1"
         className="font-semibold text-2xl lg:text-[50px] mb-[40px] font-outfit"

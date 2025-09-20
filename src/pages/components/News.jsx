@@ -90,54 +90,56 @@ const News = () => {
       ) : blogs.length === 0 ? (
         <div>Нет новостей</div>
       ) : isMobile ? (
-        <Swiper
-          modules={[Autoplay]}
-          spaceBetween={12}
-          slidesPerView={1.5}
-          centeredSlides={true}
-          loop={true}
-          speed={4000}
-          autoplay={{
-            delay: 0,
-            disableOnInteraction: false,
-          }}
-          breakpoints={{
-            640: {
-              slidesPerView: 2,
-              spaceBetween: 20,
-            },
-            960: {
-              slidesPerView: 3,
-              spaceBetween: 30,
-            },
-          }}
-          className="touch-pan-y"
-        >
-          {blogs.map((item) => (
-            <SwiperSlide key={item.id} className="h-full ">
-              <div className="scale-[60%] md:scale-100">
-                <Card className="max-w-[24rem] lg:flex-1 overflow-hidden shadow-none rounded-[30px]">
-                  <CardHeader
-                    floated={false}
-                    shadow={false}
-                    className="m-0 rounded-[30px]"
-                  >
-                    <img src={item.featured_image} alt={item.title} className="w-full h-[200px] object-cover rounded-[30px]" />
-                  </CardHeader>
-                  <CardBody>
-                    <Typography
-                      variant="lead"
-                      color="black"
-                      className="mt-3 font-semibold text-lg"
+          <Swiper
+              modules={[Autoplay]}
+              spaceBetween={12} // mobil uchun yetarli
+              slidesPerView={1.5}
+              centeredSlides={true}
+              loop={true}
+              speed={4000}
+              autoplay={{
+                delay: 0,
+                disableOnInteraction: false,
+              }}
+              breakpoints={{
+                640: {
+                  slidesPerView: 2,
+                  spaceBetween: 12, // gap-3 ga teng
+                },
+                960: {
+                  slidesPerView: 3,
+                  spaceBetween: 12,
+                },
+              }}
+              className="touch-pan-y"
+          >
+            {blogs.map((item) => (
+                <SwiperSlide key={item.id} className="h-full">
+                  <Card className="max-w-[24rem] lg:flex-1 overflow-hidden shadow-none rounded-[20px] sm:rounded-[25px] lg:rounded-[30px]">
+                    <CardHeader
+                        floated={false}
+                        shadow={false}
+                        className="m-0 rounded-[20px] sm:rounded-[25px] lg:rounded-[30px]"
                     >
-                      {item.title}
-                    </Typography>
-                  </CardBody>
-                </Card>
-              </div>
-            </SwiperSlide>
-          ))}
-        </Swiper>
+                      <img
+                          src={item.featured_image}
+                          alt={item.title}
+                          className="w-full h-[200px] object-cover rounded-[20px] sm:rounded-[25px] lg:rounded-[30px]"
+                      />
+                    </CardHeader>
+                    <CardBody>
+                      <Typography
+                          variant="lead"
+                          color="black"
+                          className="mt-3 font-semibold text-sm sm:text-base lg:text-lg"
+                      >
+                        {item.title}
+                      </Typography>
+                    </CardBody>
+                  </Card>
+                </SwiperSlide>
+            ))}
+          </Swiper>
       ) : (
         <ul className="flex flex-wrap 2xl:flex-nowrap justify-center gap-5 flex-col lg:flex-row">
           {blogs.map((item) => (
