@@ -126,9 +126,9 @@ function Header() {
       <ThemeProvider>
         {/* 🔹 NAVBAR styled exactly like your example */}
         <div
-            className="sticky top-0 z-50 w-full px-10 mt-2
+            className="sticky top-0 z-50 w-full lg:px-10 mt-2
         bg-white/80 backdrop-saturate-200 backdrop-blur-2xl
-        border border-white/80 rounded-xl
+        border border-white/80 rounded-b-lg md:rounded-xl
         font-inter py-4"
         >
           <div className="w-[85%] max-w-[1440px] mx-auto flex items-center justify-between text-blue-gray-900">

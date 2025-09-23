@@ -40,7 +40,7 @@ function Footer() {
 
   return (
     <footer className="max-w-[1440px] mx-auto mt-[120px] lg:mb-[90px] w-full bg-white">
-      <div className="flex flex-col lg:flex-row flex-wrap justify-center px-6 py-8 lg:px-[60px] lg:py-[50px] rounded-t-[20px] sm:rounded-[40px] bg-black text-white gap-y-6 gap-x-12 text-center md:justify-between">
+      <div className="flex flex-col lg:flex-row flex-wrap justify-center px-6 py-8 lg:px-[60px] lg:py-[50px] rounded-t-[20px] lg:rounded-[40px] bg-black text-white gap-y-6 gap-x-12 text-center md:justify-between">
         <div className="flex flex-col lg:justify-between items-start gap-y-6">
           <LogoIconBlack isMobile={isMobile} />
           <div className="w-full  flex flex-col items-end lg:items-start gap-y-6 lg:gap-y-5">

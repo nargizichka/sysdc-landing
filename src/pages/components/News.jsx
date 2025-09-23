@@ -8,17 +8,10 @@ import { useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import { useTranslation } from "react-i18next";
-import { getBlogPosts } from "../../serives/blogAPi";
+import { getBlogPosts } from "@/serives/blogAPi";
 
 const News = () => {
   const { t } = useTranslation();
-  const constants = [
-    { description: t('news_1') },
-    { description: t('news_2') },
-    { description: t('news_3') },
-    { description: t('news_4') },
-  ];
-
   const card = (item) => {
     return (
       <Card className="max-w-[24rem] lg:flex-1 overflow-hidden shadow-none rounded-[30px]">
@@ -133,7 +126,7 @@ const News = () => {
                           color="black"
                           className="mt-3 font-semibold text-sm sm:text-base lg:text-lg"
                       >
-                        {item.title}
+                        {item.short_content}
                       </Typography>
                     </CardBody>
                   </Card>

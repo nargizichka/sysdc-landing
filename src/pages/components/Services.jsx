@@ -70,15 +70,14 @@ function Services() {
           <ul className="flex flex-col items-center gap-3 xl:gap-5">
             <div className="flex gap-3 xl:gap-5 w-full xl:w-fit">
               <Card
-                  className="lg:max-w-[500px] xl:max-w-[738px] 2xl:max-w-[414px]
+                  className="max-w-[520px] lg:max-w-[500px] xl:max-w-[738px] 2xl:max-w-[414px]
     min-h-[138px] xl:h-[290px] shadow-none bg-custom-pink group
     cursor-pointer rounded-[25px] lg:rounded-[40px]"
                   onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
               >
                 <CardBody
                     className="h-full text-white p-3 lg:p-[40px] flex flex-col
-      items-center justify-center text-center
-      lg:items-start lg:justify-end lg:text-left relative"
+      items-start relative"
                 >
                   {/* UpArrowIcon */}
                   <div
@@ -110,15 +109,14 @@ function Services() {
               </Card>
 
               <Card
-                  className="min-w-[100px] lg:max-w-[500px] min-h-[138px] h-full shadow-none bg-milky-white group
+                  className="min-w-[120px] lg:max-w-[500px] min-h-[138px] h-full shadow-none bg-milky-white group
     cursor-pointer rounded-[25px] lg:rounded-[40px]"
                   onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
               >
                 <CardBody
                     className="relative p-3 lg:p-[40px] h-full
     flex flex-col
-    items-center justify-center text-center
-    lg:items-start lg:justify-end lg:text-left"
+   items-start justify-end lg:text-left"
                 >
                   {/* UpArrowIcon */}
                   <div className="absolute right-0 top-0 lg:right-7 lg:top-7
@@ -148,15 +146,14 @@ function Services() {
 
             </div>
             <Card
-                className="xl:max-w-[800px] h-full max-h-[290px] shadow-none
+                className="max-w-[900px] w-full h-full max-h-[290px] shadow-none
     bg-milky-white group cursor-pointer
     rounded-[25px] lg:rounded-[40px]"
                 onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
             >
               <CardBody
                   className="h-full text-black p-3 lg:p-[40px] flex flex-col
-      items-center justify-center text-center
-      lg:items-start lg:justify-end lg:text-left relative"
+      items-start lg:text-left relative"
               >
                 {/* UpArrowIcon */}
                 <div
@@ -199,8 +196,7 @@ function Services() {
             >
               <CardBody
                   className="h-full text-black p-3 lg:p-[40px] flex flex-col
-          items-center justify-center text-center
-          lg:items-start lg:justify-end lg:text-left relative"
+          items-start lg:text-left relative"
               >
                 <div
                     className="absolute right-0 top-0 lg:right-7 lg:top-7
@@ -238,8 +234,7 @@ function Services() {
                 >
                   <CardBody
                       className="h-full text-white p-3 lg:p-[40px] flex flex-col
-            items-center justify-center text-center
-            lg:items-start lg:justify-end lg:text-left relative"
+           items-start lg:text-left relative"
                   >
                     <div
                         className="absolute right-0 top-0 lg:right-7 lg:top-7
@@ -273,14 +268,13 @@ function Services() {
           {/* SMS Card */}
           <li className="flex flex-col items-center">
             <Card
-                className="lg:max-w-[500px] h-full shadow-none bg-milky-white group
+                className="max-w-[1000px] w-full h-full shadow-none bg-milky-white group
         cursor-pointer rounded-[25px] lg:rounded-[40px]"
                 onClick={() => window.open('https://my.sysdc.uz/', '_blank')}
             >
               <CardBody
                   className="h-full text-black p-3 lg:p-[40px] flex flex-col
-          items-center justify-center text-center
-          lg:items-start lg:justify-end lg:text-left relative"
+          items-start lg:text-left relative"
               >
                 <div
                     className="absolute right-0 top-0 lg:right-7 lg:top-7
