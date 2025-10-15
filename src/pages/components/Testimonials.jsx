@@ -6,7 +6,7 @@ import {
 } from "@material-tailwind/react";
 import { useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Quotation } from "./icons";
+import { Quotation } from "../../main-components/icons";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";
 import { useTranslation } from "react-i18next";

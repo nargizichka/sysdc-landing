@@ -1,5 +1,5 @@
 import { Typography } from "@material-tailwind/react";
-import { DownArrowIcon } from "./icons";
+import { DownArrowIcon } from "../../main-components/icons";
 import FAQsCard from "@/components/ui/FAQsCard";
 import { useTranslation } from "react-i18next";
 

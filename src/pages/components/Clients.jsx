@@ -5,7 +5,7 @@ import {
     UpayIcon,
     UzumIcon,
     ClickIcon,
-} from "./icons";
+} from "../../main-components/icons";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";

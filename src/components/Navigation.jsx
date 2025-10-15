@@ -77,7 +77,6 @@ function Navigation() {
                         color: "text-white",
                         borderRadius: "rounded-full",
                         boxShadow: "shadow",
-                        borderRadius: "rounded-full",
                         border: "border-2 border-gray-300",
                     },
                 },
@@ -161,7 +160,7 @@ function Navigation() {
                font-inter font-semibold normal-case 
                flex items-center justify-center tracking-wide"
                             >
-                                Bog'lanish
+                                Bog&apos;lanish
                             </Button>
                         </Link>
 

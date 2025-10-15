@@ -5,7 +5,7 @@ import {
   Typography,
 } from "@material-tailwind/react";
 import { useEffect, useState } from "react";
-import { UpArrowIcon } from "./icons";
+import { UpArrowIcon } from "../../main-components/icons";
 import { useTranslation } from "react-i18next";
 function Services() {
   const { t } = useTranslation();

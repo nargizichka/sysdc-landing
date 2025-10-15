@@ -1,6 +1,6 @@
 import { Typography } from "@material-tailwind/react";
 import InducementCard from "@/components/ui/InducementCard";
-import { LoyaltyIcon, SpeedIcon, BudgetIcon } from "./icons";
+import { LoyaltyIcon, SpeedIcon, BudgetIcon } from "../../main-components/icons";
 import { useTranslation } from "react-i18next";
 
 function Inducement() {
