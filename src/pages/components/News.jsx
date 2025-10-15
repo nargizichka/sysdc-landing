@@ -9,6 +9,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import { useTranslation } from "react-i18next";
 import { getBlogPosts } from "@/serives/blogAPi";
+import Image from "next/image";
 
 const News = () => {
   const { t } = useTranslation();
@@ -114,10 +115,13 @@ const News = () => {
                         shadow={false}
                         className="m-0 rounded-[20px] sm:rounded-[25px] lg:rounded-[30px]"
                     >
-                      <img
+                      <Image
                           src={item.featured_image}
                           alt={item.title}
+                          width={500}       // Desired width
+                          height={200}      // Desired height
                           className="w-full h-[200px] object-cover rounded-[20px] sm:rounded-[25px] lg:rounded-[30px]"
+                          priority={true}   // Optional: for important images (above-the-fold)
                       />
                     </CardHeader>
                     <CardBody>
@@ -143,7 +147,14 @@ const News = () => {
                   shadow={false}
                   className="m-0 rounded-[30px]"
                 >
-                  <img src={item.featured_image} alt={item.title} className="w-full h-[200px] object-cover rounded-[30px]" />
+                  <Image
+                      src={item.featured_image}
+                      alt={item.title}
+                      width={400} // approximate width
+                      height={200} // keep same height ratio
+                      className="w-full h-[200px] object-cover rounded-[30px]"
+                      layout="responsive"
+                  />
                 </CardHeader>
                 <CardBody>
                   <Typography
